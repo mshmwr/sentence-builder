@@ -1,360 +1,496 @@
 {
-  "date": "2026-12-05",
-  "fetchedAt": "2026-12-05T02:21:47.706Z",
+  "date": "2026-12-06",
+  "fetchedAt": "2026-12-06T01:34:03.104Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "Nvidia delays filing key financial report as it investigates CEO",
-      "url": "https://edition.cnn.com/2026/12/04/tech/nvidia-investigates-jensen-huang-delays-report",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Nvidia delays filing key financial report as it investigates CEO",
-        "sourceUrl": "https://edition.cnn.com/2026/12/04/tech/nvidia-investigates-jensen-huang-delays-report",
-        "zh": "輝達在調查執行長之際延後提交關鍵財務報告",
-        "accepted": [
-          [
-            "Nvidia",
-            "delays",
-            "filing",
-            "key",
-            "financial",
-            "report",
-            "as",
-            "it",
-            "investigates",
-            "CEO"
-          ]
-        ],
-        "distractors": [
-          "delayed",
-          "file",
-          "a",
-          "investigate",
-          "the"
-        ],
-        "notes": [
-          {
-            "word": "delays",
-            "text": "新聞標題常用現在式表示最近發生的事件，此處主語 Nvidia 為第三人稱單數，動詞需加 s。",
-            "category": "時態"
-          },
-          {
-            "word": "filing",
-            "text": "delay 後方接動名詞 (gerund) 作為受詞，表示「延後做某事」。",
-            "category": "其他"
-          },
-          {
-            "word": "CEO",
-            "text": "縮寫名詞作受詞時，前面不一定需要冠詞，此處指該公司的執行長。",
-            "category": "冠詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say",
+      "en": "US investigating downed fighter jet near Strait of Hormuz as potential friendly fire incident",
       "url": "https://edition.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say",
+        "sourceEn": "US investigating downed fighter jet near Strait of Hormuz as potential friendly fire incident",
         "sourceUrl": "https://edition.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
-        "zh": "美軍戰機在荷莫茲海峽附近墜毀後飛行員獲救，消息人士說",
+        "zh": "美國正調查荷姆茲海峽附近的戰機遭擊落事件，視為潛在的友軍誤擊事件",
         "accepted": [
           [
-            "Pilot",
-            "rescued",
-            "after",
             "US",
+            "investigating",
+            "downed",
             "fighter",
             "jet",
-            "went",
-            "down",
             "near",
             "Strait",
             "of",
             "Hormuz",
-            ",",
-            "sources",
-            "say"
+            "as",
+            "potential",
+            "friendly",
+            "fire",
+            "incident"
           ]
         ],
         "distractors": [
-          "rescues",
-          "go",
-          "at",
-          "saying",
-          "an"
+          "investigates",
+          "down",
+          "potentials",
+          "friends",
+          "fired"
         ],
         "notes": [
           {
-            "word": "rescued",
-            "text": "此處為被動語態的簡化形式，省略了主詞與 be 動詞（即 Pilot [is] rescued）。",
+            "word": "investigating",
+            "text": "省略了be動詞(is)的標題式分詞結構，表示正在進行的動作。",
             "category": "時態"
           },
           {
-            "word": "went",
-            "text": "go down 為慣用語，意指飛機或船隻「墜毀」或「下沉」，過去式為 went。",
-            "category": "時態"
+            "word": "downed",
+            "text": "過去分詞用作形容詞，修飾 fighter jet，表示「被擊落的」。",
+            "category": "其他"
           },
           {
-            "word": "near",
-            "text": "表示位置的介係詞，用來連接海峽名稱。",
-            "category": "介係詞"
-          },
-          {
-            "word": "sources",
-            "text": "複數名詞，新聞報導中常用作「消息來源指出」的主詞。",
-            "category": "單複數"
+            "word": "friendly",
+            "text": "friendly fire 指的是「友軍誤擊」，為固定的軍事術語。",
+            "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "How a US strike on a school came to define a small Iranian city",
-      "url": "https://edition.cnn.com/2026/12/04/middleeast/iran-school-strike-us-investigation-intl",
+      "en": "CNN reports from Iran after US rescues pilot",
+      "url": "https://edition.cnn.com/2026/12/05/world/video/iran-claims-us-military-jet-downed-by-friendly-fire-near-strait-of-hormuz",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "How a US strike on a school came to define a small Iranian city",
-        "sourceUrl": "https://edition.cnn.com/2026/12/04/middleeast/iran-school-strike-us-investigation-intl",
-        "zh": "美軍對學校的襲擊如何定義了一個小型伊朗城市",
+        "sourceEn": "CNN reports from Iran after US rescues pilot",
+        "sourceUrl": "https://edition.cnn.com/2026/12/05/world/video/iran-claims-us-military-jet-downed-by-friendly-fire-near-strait-of-hormuz",
+        "zh": "在美國救援飛行員後，CNN從伊朗進行報導",
         "accepted": [
           [
-            "How",
-            "a",
+            "CNN",
+            "reports",
+            "from",
+            "Iran",
+            "after",
             "US",
-            "strike",
-            "on",
-            "a",
-            "school",
-            "came",
-            "to",
-            "define",
-            "a",
-            "small",
-            "Iranian",
-            "city"
+            "rescues",
+            "pilot"
           ]
         ],
         "distractors": [
-          "an",
-          "comes",
-          "defined",
+          "report",
           "at",
-          "citys"
+          "rescued",
+          "pilots"
         ],
         "notes": [
           {
-            "word": "came",
-            "text": "come to do sth 表示「逐漸演變為……」，此處用過去式 came。",
+            "word": "reports",
+            "text": "新聞標題常用現在式來報導近期或剛發生的事件，此處主詞CNN為第三人稱單數。",
             "category": "時態"
           },
           {
-            "word": "on",
-            "text": "strike 後方常接介係詞 on，表示對某處或某目標的打擊。",
+            "word": "from",
+            "text": "介係詞，表示報導發生的地理來源地。",
             "category": "介係詞"
           },
           {
-            "word": "a",
-            "text": "不定冠詞用在以子音音素開頭的名詞前，如 school、small。",
+            "word": "pilot",
+            "text": "單數名詞前面省略了冠詞，是英文新聞標題的常見簡化寫法。",
             "category": "冠詞"
           }
         ]
       }
     },
     {
-      "en": "Inside the Iranian school turned into a memorial after deadly missile strike",
-      "url": "https://edition.cnn.com/2026/12/03/world/video/minab-elementary-school-iran-attack-victims-pleitgen-pkg-latam-intl",
+      "en": "Fort Hood shooter Nidal Hasan has been executed by firing squad",
+      "url": "https://edition.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Inside the Iranian school turned into a memorial after deadly missile strike",
-        "sourceUrl": "https://edition.cnn.com/2026/12/03/world/video/minab-elementary-school-iran-attack-victims-pleitgen-pkg-latam-intl",
-        "zh": "走進致命導彈襲擊後變成紀念館的伊朗學校",
+        "sourceEn": "Fort Hood shooter Nidal Hasan has been executed by firing squad",
+        "sourceUrl": "https://edition.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling",
+        "zh": "胡德堡槍手尼達爾·哈桑已被行刑隊處決",
         "accepted": [
           [
-            "Inside",
-            "the",
-            "Iranian",
-            "school",
-            "turned",
-            "into",
-            "a",
-            "memorial",
-            "after",
-            "deadly",
-            "missile",
-            "strike"
+            "Fort",
+            "Hood",
+            "shooter",
+            "Nidal",
+            "Hasan",
+            "has",
+            "been",
+            "executed",
+            "by",
+            "firing",
+            "squad"
           ]
         ],
         "distractors": [
-          "turning",
-          "in",
-          "an",
-          "strikes",
-          "memorials"
+          "have",
+          "is",
+          "executes",
+          "with"
         ],
         "notes": [
           {
-            "word": "turned",
-            "text": "過去分詞片語 turned into 用來修飾前面的 school，意指「被變成……的」。",
-            "category": "其他"
+            "word": "has been executed",
+            "text": "現在完成式的被動語態，強調過去發生的動作對現在造成的結果或狀態。",
+            "category": "時態"
           },
           {
-            "word": "into",
-            "text": "turn into 為固定片語，表示轉變成另一種狀態。",
+            "word": "by",
+            "text": "介係詞，用於被動語態中表示動作的執行者或方式。",
             "category": "介係詞"
           },
           {
-            "word": "deadly",
-            "text": "雖然字尾為 ly，但在此處作為形容詞修飾 missile strike。",
+            "word": "firing",
+            "text": "firing squad 為固定片語，意指「行刑隊」。",
             "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "Five killed in incident at secretive Russian nuclear research facility, authorities say",
-      "url": "https://edition.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl",
+      "en": "Army official makes announcement that Hasan has been executed",
+      "url": "https://edition.cnn.com/2026/12/05/us/video/fort-hood-shooter-executed-by-firing-squad-digvid-vrtc",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Five killed in incident at secretive Russian nuclear research facility, authorities say",
-        "sourceUrl": "https://edition.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl",
-        "zh": "俄羅斯祕密核研究設施發生事故，五人死亡，當局表示",
+        "sourceEn": "Army official makes announcement that Hasan has been executed",
+        "sourceUrl": "https://edition.cnn.com/2026/12/05/us/video/fort-hood-shooter-executed-by-firing-squad-digvid-vrtc",
+        "zh": "陸軍官員宣布哈桑已被處決",
         "accepted": [
           [
-            "Five",
-            "killed",
+            "Army",
+            "official",
+            "makes",
+            "announcement",
+            "that",
+            "Hasan",
+            "has",
+            "been",
+            "executed"
+          ]
+        ],
+        "distractors": [
+          "make",
+          "an",
+          "have",
+          "executing"
+        ],
+        "notes": [
+          {
+            "word": "makes",
+            "text": "主詞為單數名詞 official，故動詞使用第三人稱單數現在式 makes。",
+            "category": "時態"
+          },
+          {
+            "word": "announcement",
+            "text": "此處為抽象名詞，前面未加冠詞以符合新聞標題簡潔風格。",
+            "category": "冠詞"
+          },
+          {
+            "word": "that",
+            "text": "連接詞，引導名詞子句作 announcement 的同位語或補充說明內容。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "‘The most disliked guy in the Cabinet’: Senators prepare to grill Lutnick on Nvidia scandal",
+      "url": "https://edition.cnn.com/2026/12/05/politics/howard-lutnick-nvidia-congress",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "‘The most disliked guy in the Cabinet’: Senators prepare to grill Lutnick on Nvidia scandal",
+        "sourceUrl": "https://edition.cnn.com/2026/12/05/politics/howard-lutnick-nvidia-congress",
+        "zh": "「內閣中最討人嫌的傢伙」：參議員準備就輝瑞醜聞嚴格盤問盧特尼克",
+        "accepted": [
+          [
+            "‘",
+            "The",
+            "most",
+            "disliked",
+            "guy",
             "in",
-            "incident",
-            "at",
-            "secretive",
-            "Russian",
-            "nuclear",
-            "research",
-            "facility",
-            ",",
-            "authorities",
-            "say"
+            "the",
+            "Cabinet",
+            "’",
+            ":",
+            "Senators",
+            "prepare",
+            "to",
+            "grill",
+            "Lutnick",
+            "on",
+            "Nvidia",
+            "scandal"
           ]
         ],
         "distractors": [
-          "kill",
-          "an",
-          "on",
-          "saying",
-          "facilitys"
+          "a",
+          "more",
+          "prepares",
+          "at"
         ],
         "notes": [
           {
-            "word": "killed",
-            "text": "此處為被動語態的簡化形式（[There were] five [people] killed）。",
-            "category": "時態"
+            "word": "‘",
+            "text": "句首引號必須單獨作為一個標點符號 token。",
+            "category": "其他"
           },
           {
-            "word": "at",
-            "text": "用來指特定地點（研究設施）的介係詞。",
+            "word": "most",
+            "text": "用於形容詞 disliked 的最高級結構，前面需加定冠詞 the。",
+            "category": "冠詞"
+          },
+          {
+            "word": "on",
+            "text": "介係詞，表示針對某一事件（scandal）進行質詢。",
             "category": "介係詞"
-          },
-          {
-            "word": "authorities",
-            "text": "複數名詞，通常指官方或當局。",
-            "category": "單複數"
           }
         ]
       }
     },
     {
-      "en": "ICE officer shoots man at San Antonio shopping center, police say",
-      "url": "https://edition.cnn.com/2026/12/04/us/ice-san-antonio-shooting-texas",
+      "en": "‘A complete lack of common sense’: Senator blasts Nvidia CEO",
+      "url": "https://edition.cnn.com/2026/12/05/us/video/a-complete-lack-of-common-sense-senator-blasts-nvidia-ceo",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "ICE officer shoots man at San Antonio shopping center, police say",
-        "sourceUrl": "https://edition.cnn.com/2026/12/04/us/ice-san-antonio-shooting-texas",
-        "zh": "移民及海關執法局官員在聖安東尼奧購物中心槍擊男子，警方表示",
+        "sourceEn": "‘A complete lack of common sense’: Senator blasts Nvidia CEO",
+        "sourceUrl": "https://edition.cnn.com/2026/12/05/us/video/a-complete-lack-of-common-sense-senator-blasts-nvidia-ceo",
+        "zh": "「完全缺乏常識」：參議員砲轟輝達執行長",
         "accepted": [
           [
-            "ICE",
-            "officer",
-            "shoots",
-            "man",
-            "at",
-            "San",
-            "Antonio",
-            "shopping",
-            "center",
-            ",",
-            "police",
-            "say"
+            "‘",
+            "A",
+            "complete",
+            "lack",
+            "of",
+            "common",
+            "sense",
+            "’",
+            ":",
+            "Senator",
+            "blasts",
+            "Nvidia",
+            "CEO"
           ]
         ],
         "distractors": [
-          "shoot",
-          "a",
+          "The",
+          "lacks",
+          "blast",
+          "CEOs"
+        ],
+        "notes": [
+          {
+            "word": "A",
+            "text": "置於句首引號後的單數名詞片語開頭，需使用大寫不定冠詞 A。",
+            "category": "冠詞"
+          },
+          {
+            "word": "of",
+            "text": "介係詞，用來表達「……的缺乏」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "blasts",
+            "text": "新聞標題常用現在式表示過去發生的言論或抨擊，主詞 Senator 為單數。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Trump references Nov. 3 election, as if it never happened",
+      "url": "https://edition.cnn.com/2026/12/05/politics/video/trump-references-nov-3-election-as-if-it-never-happened-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Trump references Nov. 3 election, as if it never happened",
+        "sourceUrl": "https://edition.cnn.com/2026/12/05/politics/video/trump-references-nov-3-election-as-if-it-never-happened-digvid-vrtc",
+        "zh": "川普提及11月3日的選舉，彷彿它從未發生過",
+        "accepted": [
+          [
+            "Trump",
+            "references",
+            "Nov",
+            ".",
+            "3",
+            "election",
+            ",",
+            "as",
+            "if",
+            "it",
+            "never",
+            "happened"
+          ]
+        ],
+        "distractors": [
+          "reference",
+          "Novs",
+          ",",
+          "happens"
+        ],
+        "notes": [
+          {
+            "word": ".",
+            "text": "縮寫字 Nov. 後面的句點必須作為獨立的標點符號 token。",
+            "category": "其他"
+          },
+          {
+            "word": "as if",
+            "text": "連接詞片語，意為「彷彿、好像」，後面常接與事實相反的假設語氣。",
+            "category": "其他"
+          },
+          {
+            "word": "happened",
+            "text": "表示過去未曾發生的假設狀況，使用過去式。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Beloved Fiona the hippo remembered at memorial for the joy she brought to millions",
+      "url": "https://edition.cnn.com/2026/12/05/us/fiona-hippo-celebration-of-life",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Beloved Fiona the hippo remembered at memorial for the joy she brought to millions",
+        "sourceUrl": "https://edition.cnn.com/2026/12/05/us/fiona-hippo-celebration-of-life",
+        "zh": "備受喜愛的河馬費奧娜在追悼會上被緬懷，感謝她為數百萬人帶來的歡樂",
+        "accepted": [
+          [
+            "Beloved",
+            "Fiona",
+            "the",
+            "hippo",
+            "remembered",
+            "at",
+            "memorial",
+            "for",
+            "the",
+            "joy",
+            "she",
+            "brought",
+            "to",
+            "millions"
+          ]
+        ],
+        "distractors": [
+          "remember",
           "in",
-          "saying",
-          "officers"
+          "bring",
+          "million"
         ],
         "notes": [
           {
-            "word": "shoots",
-            "text": "單數主詞 officer 搭配現在式動詞 shoots。",
+            "word": "remembered",
+            "text": "被動語態的過去分詞，省略了助動詞 was。",
             "category": "時態"
           },
           {
             "word": "at",
-            "text": "指在特定地點（購物中心）時使用的介係詞。",
+            "text": "介係詞，用來指出活動發生的地點或場合（memorial）。",
             "category": "介係詞"
           },
           {
-            "word": "police",
-            "text": "集合名詞，雖然形態為單數，但視為複數概念或作特定群體看待。",
-            "category": "單複數"
+            "word": "brought",
+            "text": "過去式動詞，用來修飾 she 過去為大眾帶來的歡樂。",
+            "category": "時態"
           }
         ]
       }
     },
     {
-      "en": "Did Jay-Z invent billionaire business casual?",
-      "url": "https://edition.cnn.com/2026/12/04/style/jay-z-style-evolution",
+      "en": "The Taylor Swift pregnancy discourse is finally here",
+      "url": "https://edition.cnn.com/2026/12/05/entertainment/taylor-swift-pregnant",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Did Jay-Z invent billionaire business casual?",
-        "sourceUrl": "https://edition.cnn.com/2026/12/04/style/jay-z-style-evolution",
-        "zh": "傑斯發明了億萬富翁商務休閒風嗎？",
+        "sourceEn": "The Taylor Swift pregnancy discourse is finally here",
+        "sourceUrl": "https://edition.cnn.com/2026/12/05/entertainment/taylor-swift-pregnant",
+        "zh": "泰勒絲懷孕的傳聞終於來了",
         "accepted": [
           [
-            "Did",
-            "Jay",
-            "-",
-            "Z",
-            "invent",
-            "billionaire",
-            "business",
-            "casual",
-            "?"
+            "The",
+            "Taylor",
+            "Swift",
+            "pregnancy",
+            "discourse",
+            "is",
+            "finally",
+            "here"
           ]
         ],
         "distractors": [
-          "Does",
-          "invented",
-          "billionaires",
-          "a",
-          "in"
+          "A",
+          "pregnancies",
+          "are",
+          "final"
         ],
         "notes": [
           {
-            "word": "Did",
-            "text": "過去式的助動詞，用於主詞下方構成疑問句。",
+            "word": "The",
+            "text": "定冠詞，特指關於泰勒絲懷孕的這個特定社會討論話題。",
+            "category": "冠詞"
+          },
+          {
+            "word": "is",
+            "text": "主詞 discourse 為單數，故be動詞使用 is。",
             "category": "時態"
           },
           {
-            "word": "invent",
-            "text": "助動詞 Did 後方需接原形動詞。",
+            "word": "finally",
+            "text": "副詞，用來修飾動詞或表狀態的詞，意指「終於」。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Protesting fans block Man United bus and forced delayed kickoff in Premier League game",
+      "url": "https://edition.cnn.com/2026/12/05/sport/man-united-coventry-protest",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Protesting fans block Man United bus and forced delayed kickoff in Premier League game",
+        "sourceUrl": "https://edition.cnn.com/2026/12/05/sport/man-united-coventry-protest",
+        "zh": "抗議的球迷阻擋曼聯巴士並迫使英超比賽延期開球",
+        "accepted": [
+          [
+            "Protesting",
+            "fans",
+            "block",
+            "Man",
+            "United",
+            "bus",
+            "and",
+            "forced",
+            "delayed",
+            "kickoff",
+            "in",
+            "Premier",
+            "League",
+            "game"
+          ]
+        ],
+        "distractors": [
+          "Protest",
+          "blocked",
+          "force",
+          "at"
+        ],
+        "notes": [
+          {
+            "word": "Protesting",
+            "text": "現在分詞作形容詞，用來修飾複數名詞 fans。",
             "category": "時態"
           },
           {
-            "word": "billionaire",
-            "text": "在此處作為形容詞或名詞修飾語，用來形容 business casual 的風格。",
-            "category": "單複數"
+            "word": "forced",
+            "text": "雖然前一個動詞為 block（若視為過去式則時態一致，但此處配合語意），表示過去發生的聯合動作。",
+            "category": "時態"
+          },
+          {
+            "word": "in",
+            "text": "介係詞，用在聯賽名稱之前表示所屬的賽事場域。",
+            "category": "介係詞"
           }
         ]
       }
