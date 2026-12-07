@@ -161,6 +161,7 @@ TASK, for EACH sentence independently:
 2. Break the sentence into individual word tokens for a tile-assembly puzzle, using the EXACT wording given — do not rewrite, complete, or rephrase it, even if it reads as a fragment or drops articles/verbs headline-style. Every token must be a word that appears in that sentence.
 3. If the sentence contains a comma, period, colon, semicolon, question mark, or exclamation mark, each one MUST also appear as its own separate token in accepted, in its correct position — never silently drop it. Example: "Storm hits coast, officials warn" tokenizes as ["Storm","hits","coast",",","officials","warn"], not ["Storm","hits","coast","officials","warn"].
 4. A possessive ('s) or contraction (don't, it's, won't) is ONE token, never split apart — "World's" tokenizes as one tile "World's", not three tiles "World"+"'"+"s". This is different from an actual quotation mark, which IS its own token: in "'Do not ignore this': World's biggest tech firms urge...", the two quote marks around the quoted phrase are separate tokens, but the possessive 's in "World's" stays attached.
+5. zh must be written ENTIRELY in Traditional Chinese characters and standard punctuation, plus Latin letters/digits only for untranslated acronyms or proper nouns (FAA, AI, CNN). Never include a character from another script (Hebrew, Cyrillic, Arabic, Bopomofo/注音, Hangul, etc.) — always transliterate a foreign name into Chinese characters instead, e.g. "Gadi Eisenkot" becomes "加迪·艾森科特", never half-transliterated with a stray foreign letter mixed in.
 
 Output ONLY a JSON array (no markdown, no commentary) with exactly one object per input sentence, IN THE SAME ORDER as given:
 [{"zh":"Traditional Chinese translation","accepted":[["EnglishWord1","EnglishWord2",...]],"distractors":["WrongWord1"],"notes":[{"word":"EnglishWord","text":"Traditional Chinese grammar note","category":"時態"}]}, ...]
@@ -175,7 +176,8 @@ RULES:
 7. Every note's category is exactly one of: 時態, 冠詞, 介係詞, 單複數, 其他.
 8. Punctuation (",", ".", ":", ";", "?", "!") in the source sentence must be preserved as its own token per rule 3 above — this is checked and entries that drop it are discarded.
 9. A split possessive/contraction (a lone "'" token next to a bare suffix like "s"/"d"/"t"/"ll"/"re"/"ve") per rule 4 above is also checked, and entries with one are discarded.
-10. Return ONLY the JSON array. Nothing else — no markdown fences, no per-item commentary.`;
+10. A stray character from a foreign script in zh, per rule 5 above, is also checked, and entries with one are discarded.
+11. Return ONLY the JSON array. Nothing else — no markdown fences, no per-item commentary.`;
 
 // Output grows linearly with input count, unlike the ~1024-token single-
 // sentence budget above — 12 headlines' worth of zh/accepted/distractors/
@@ -252,6 +254,25 @@ export function hasSplitContraction(acceptedTokens) {
   );
 }
 
+// Scripts that never legitimately appear in a Traditional Chinese sentence
+// in this app — a foreign proper noun gets transliterated into Chinese
+// characters, never written in its origin script. Deliberately excludes
+// Latin (acronyms like "FAA"/"CNN" are legitimate) and CJK/standard
+// punctuation.
+const FOREIGN_SCRIPT_RE =
+  /[֐-׿؀-ۿЀ-ӿㄅ-ㄯㆠ-ㆿ가-힣ᄀ-ᇿऀ-ॿ฀-๿]/;
+
+// Gemini sometimes hallucinates a stray character from an unrelated script
+// when transliterating a foreign proper noun — seen live: Hebrew "די"
+// (dalet-yod) injected into "加迪·艾森科特" in place of the Chinese
+// character 迪, while translating a headline about "Gadi Eisenkot". Such a
+// character is never legitimate in zh under SYSTEM_EN_BATCH rule 5, so its
+// presence is a safe, false-positive-free signal to reject the entry on.
+// exported for tests/generate-punctuation.test.js
+export function hasForeignScript(zh) {
+  return FOREIGN_SCRIPT_RE.test(zh);
+}
+
 // sentences: [{en, url}]. One Gemini call for the whole batch — returns only
 // the entries that parsed into a usable puzzle, each shaped like
 // generatePuzzleFromEnglish's return value plus the original {en, url}, so
@@ -286,6 +307,10 @@ export async function generatePuzzlesBatch(sentences, apiKey) {
     }
     if (hasSplitContraction(r.accepted[0])) {
       console.error(`Skipping "${s.en}": tile set split a possessive/contraction apart from its word`);
+      return;
+    }
+    if (hasForeignScript(r.zh)) {
+      console.error(`Skipping "${s.en}": zh contains a stray character from a foreign script`);
       return;
     }
     withPuzzles.push({

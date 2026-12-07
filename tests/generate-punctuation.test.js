@@ -7,8 +7,12 @@
 // hasSplitContraction(): 2026-12-04's bug report — "World's" got split into
 // three tiles ("World" + "'" + "s") instead of staying one tile, even though
 // other instances ("man's") correctly kept a possessive attached.
+//
+// hasForeignScript(): 2026-12-07's bug report — translating "Gadi Eisenkot"
+// produced "加די·艾森科特", with the Hebrew letters "די" (dalet-yod) injected
+// in place of the Chinese character 迪.
 import assert from "node:assert/strict";
-import { punctuationMatches, hasSplitContraction } from "../src/generate.js";
+import { punctuationMatches, hasSplitContraction, hasForeignScript } from "../src/generate.js";
 
 // --- case 1: comma present in both source and tiles -> matches ---
 {
@@ -90,6 +94,28 @@ import { punctuationMatches, hasSplitContraction } from "../src/generate.js";
   const splitTiles = ["Trump", "says", "he", "won", "'", "t", "let"];
   assert.equal(hasSplitContraction(splitTiles), true);
   console.log("case 9 OK: a split contraction (won't -> won+'+t) is also caught");
+}
+
+// --- case 10: Hebrew letters injected into a transliteration -> the actual bug ---
+{
+  const zh = "尼坦雅胡即將被趕下台，因加די·艾森科特表示他準備好組建新政府";
+  assert.equal(hasForeignScript(zh), true);
+  console.log("case 10 OK: Hebrew letters injected into a transliteration are caught");
+}
+
+// --- case 11: a clean Traditional Chinese translation with a legitimate acronym -> not flagged ---
+{
+  const zh = "美國聯邦航空總署（FAA）的調查鎖定全國性停飛的原因，但該機構仍面臨嚴峻問題。";
+  assert.equal(hasForeignScript(zh), false);
+  console.log("case 11 OK: a legitimate Latin acronym (FAA) inside zh is not flagged");
+}
+
+// --- case 12: other foreign scripts (Cyrillic, Bopomofo) are also caught ---
+{
+  assert.equal(hasForeignScript("他是普京的盟友"), false); // 普京 is the correct Chinese transliteration
+  assert.equal(hasForeignScript("他是путин的盟友"), true); // Cyrillic "путин" instead
+  assert.equal(hasForeignScript("加ㄉ艾森科特"), true); // a Bopomofo letter instead of 迪
+  console.log("case 12 OK: Cyrillic and Bopomofo intrusions are also caught, correct zh is not flagged");
 }
 
 console.log("\nALL generate-punctuation TESTS PASSED");
