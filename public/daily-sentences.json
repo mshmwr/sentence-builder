@@ -1,496 +1,601 @@
 {
-  "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T01:34:03.104Z",
+  "date": "2026-12-07",
+  "fetchedAt": "2026-12-07T01:48:08.880Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "US investigating downed fighter jet near Strait of Hormuz as potential friendly fire incident",
-      "url": "https://edition.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
+      "en": "Netanyahu on course to be ousted as Gadi Eisenkot says he’s ready to form a new government",
+      "url": "https://edition.cnn.com/2026/12/06/middleeast/israel-coalition-government-netanyahu-eisenkot-intl",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "US investigating downed fighter jet near Strait of Hormuz as potential friendly fire incident",
-        "sourceUrl": "https://edition.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
-        "zh": "美國正調查荷姆茲海峽附近的戰機遭擊落事件，視為潛在的友軍誤擊事件",
+        "sourceEn": "Netanyahu on course to be ousted as Gadi Eisenkot says he’s ready to form a new government",
+        "sourceUrl": "https://edition.cnn.com/2026/12/06/middleeast/israel-coalition-government-netanyahu-eisenkot-intl",
+        "zh": "尼坦雅胡即將被趕下台，因加די·艾森科特表示他準備好組建新政府",
+        "accepted": [
+          [
+            "Netanyahu",
+            "on",
+            "course",
+            "to",
+            "be",
+            "ousted",
+            "as",
+            "Gadi",
+            "Eisenkot",
+            "says",
+            "he’s",
+            "ready",
+            "to",
+            "form",
+            "a",
+            "new",
+            "government"
+          ]
+        ],
+        "distractors": [
+          "oust",
+          "say",
+          "he",
+          "an",
+          "governments"
+        ],
+        "notes": [
+          {
+            "word": "on course to",
+            "text": "用於表示「朝著某個目標或結果前進」，後面接原形動詞。",
+            "category": "其他"
+          },
+          {
+            "word": "ousted",
+            "text": "此處為被動語態的過去分詞，表示被驅逐或罷免。",
+            "category": "時態"
+          },
+          {
+            "word": "he’s",
+            "text": "縮寫詞代表 he is，連接代名詞與形容詞補語。",
+            "category": "其他"
+          },
+          {
+            "word": "a",
+            "text": "修飾可數單數名詞 government，表泛指。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "‘Significant news’: Correspondent breaks down what’s next for Eisenkot",
+      "url": "https://edition.cnn.com/2026/12/06/world/video/eisenkot-forms-israeli-government-intldsk-digivid",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "‘Significant news’: Correspondent breaks down what’s next for Eisenkot",
+        "sourceUrl": "https://edition.cnn.com/2026/12/06/world/video/eisenkot-forms-israeli-government-intldsk-digivid",
+        "zh": "「重大消息」：特派員解析艾森科特的下一步",
+        "accepted": [
+          [
+            "‘",
+            "Significant",
+            "news",
+            "’",
+            ":",
+            "Correspondent",
+            "breaks",
+            "down",
+            "what’s",
+            "next",
+            "for",
+            "Eisenkot"
+          ]
+        ],
+        "distractors": [
+          "significantly",
+          "break",
+          "what",
+          "in"
+        ],
+        "notes": [
+          {
+            "word": "‘ ’",
+            "text": "單引號在此用於標示引用或強調的字詞。",
+            "category": "其他"
+          },
+          {
+            "word": "breaks down",
+            "text": "片語動詞，在此指「詳細分析、解構」複雜的事物。",
+            "category": "其他"
+          },
+          {
+            "word": "what’s",
+            "text": "what is 的縮寫，引導名詞子句當作受詞。",
+            "category": "時態"
+          },
+          {
+            "word": "for",
+            "text": "介係詞，表示「對於、針對某人或某事」。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Chuck Schumer to retire in 2028, ending nearly half-century career in politics",
+      "url": "https://edition.cnn.com/2026/12/06/politics/chuck-schumer-retires-senator",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Chuck Schumer to retire in 2028, ending nearly half-century career in politics",
+        "sourceUrl": "https://edition.cnn.com/2026/12/06/politics/chuck-schumer-retires-senator",
+        "zh": "查克·舒默將於2028年退休，結束近半世紀的從政生涯",
+        "accepted": [
+          [
+            "Chuck",
+            "Schumer",
+            "to",
+            "retire",
+            "in",
+            "2028",
+            ",",
+            "ending",
+            "nearly",
+            "half-century",
+            "career",
+            "in",
+            "politics"
+          ]
+        ],
+        "distractors": [
+          "retires",
+          "at",
+          "ended",
+          "political"
+        ],
+        "notes": [
+          {
+            "word": "to retire",
+            "text": "新聞標題常用 be to do 的結構來表示未來的計畫或預定發生的事。",
+            "category": "時態"
+          },
+          {
+            "word": "in",
+            "text": "用於年份前，表示在某個特定的年份或月份。",
+            "category": "介係詞"
+          },
+          {
+            "word": "ending",
+            "text": "現在分詞作分詞構句，表示伴隨發生的結果。",
+            "category": "其他"
+          },
+          {
+            "word": "in",
+            "text": "表示在某個領域或範圍（如政治領域）之內。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "‘There was no way I could even think of retiring’: Schumer on Trump-era politics",
+      "url": "https://edition.cnn.com/2026/12/06/politics/video/cnn-senate-chuck-schumer-retire-2028-push-maga-out-for-good-digvid",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "‘There was no way I could even think of retiring’: Schumer on Trump-era politics",
+        "sourceUrl": "https://edition.cnn.com/2026/12/06/politics/video/cnn-senate-chuck-schumer-retire-2028-push-maga-out-for-good-digvid",
+        "zh": "「我根本沒辦法考慮退休」：舒默談川普時代的政治",
+        "accepted": [
+          [
+            "‘",
+            "There",
+            "was",
+            "no",
+            "way",
+            "I",
+            "could",
+            "even",
+            "think",
+            "of",
+            "retiring",
+            "’",
+            ":",
+            "Schumer",
+            "on",
+            "Trump-era",
+            "politics"
+          ]
+        ],
+        "distractors": [
+          "is",
+          "can",
+          "retire",
+          "at"
+        ],
+        "notes": [
+          {
+            "word": "was",
+            "text": "過去式動詞，主詞為單數名詞 way（There be 句構的單數主詞）。",
+            "category": "時態"
+          },
+          {
+            "word": "could",
+            "text": "can 的過去式，表示過去能力或可能性。",
+            "category": "時態"
+          },
+          {
+            "word": "of",
+            "text": "介係詞，常接在動詞 think 後方，或接動名词(retiring)。",
+            "category": "介係詞"
+          },
+          {
+            "word": "on",
+            "text": "在此表示「關於、針對」某個主題。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Schumer discusses his decision with CNN",
+      "url": "https://edition.cnn.com/2026/12/06/politics/video/chuck-schumer-cnn-interview-us-senate",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Schumer discusses his decision with CNN",
+        "sourceUrl": "https://edition.cnn.com/2026/12/06/politics/video/chuck-schumer-cnn-interview-us-senate",
+        "zh": "舒默與CNN談論他的決定",
+        "accepted": [
+          [
+            "Schumer",
+            "discusses",
+            "his",
+            "decision",
+            "with",
+            "CNN"
+          ]
+        ],
+        "distractors": [
+          "discuss",
+          "decision",
+          "about",
+          "to"
+        ],
+        "notes": [
+          {
+            "word": "discusses",
+            "text": "第三人稱單數現在式，主詞為單數專有名詞 Schumer。",
+            "category": "時態"
+          },
+          {
+            "word": "with",
+            "text": "介係詞，表示「與……一起、向……洽談」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "decision",
+            "text": "可數名詞的單數形，前面有所有格代名詞 his 修飾。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "US military says friendly fire likely downed fighter jet near Strait of Hormuz",
+      "url": "https://edition.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "US military says friendly fire likely downed fighter jet near Strait of Hormuz",
+        "sourceUrl": "https://edition.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire",
+        "zh": "美軍表示友軍誤擊可能在荷姆茲海峽附近擊落了一架戰鬥機",
         "accepted": [
           [
             "US",
-            "investigating",
+            "military",
+            "says",
+            "friendly",
+            "fire",
+            "likely",
             "downed",
             "fighter",
             "jet",
             "near",
             "Strait",
             "of",
-            "Hormuz",
-            "as",
-            "potential",
-            "friendly",
-            "fire",
-            "incident"
+            "Hormuz"
           ]
         ],
         "distractors": [
-          "investigates",
+          "say",
           "down",
-          "potentials",
-          "friends",
-          "fired"
+          "jetting",
+          "at"
         ],
         "notes": [
           {
-            "word": "investigating",
-            "text": "省略了be動詞(is)的標題式分詞結構，表示正在進行的動作。",
+            "word": "says",
+            "text": "第三人稱單數現在式，主詞 military 視為單數群體。",
             "category": "時態"
           },
           {
             "word": "downed",
-            "text": "過去分詞用作形容詞，修飾 fighter jet，表示「被擊落的」。",
-            "category": "其他"
-          },
-          {
-            "word": "friendly",
-            "text": "friendly fire 指的是「友軍誤擊」，為固定的軍事術語。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "CNN reports from Iran after US rescues pilot",
-      "url": "https://edition.cnn.com/2026/12/05/world/video/iran-claims-us-military-jet-downed-by-friendly-fire-near-strait-of-hormuz",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "CNN reports from Iran after US rescues pilot",
-        "sourceUrl": "https://edition.cnn.com/2026/12/05/world/video/iran-claims-us-military-jet-downed-by-friendly-fire-near-strait-of-hormuz",
-        "zh": "在美國救援飛行員後，CNN從伊朗進行報導",
-        "accepted": [
-          [
-            "CNN",
-            "reports",
-            "from",
-            "Iran",
-            "after",
-            "US",
-            "rescues",
-            "pilot"
-          ]
-        ],
-        "distractors": [
-          "report",
-          "at",
-          "rescued",
-          "pilots"
-        ],
-        "notes": [
-          {
-            "word": "reports",
-            "text": "新聞標題常用現在式來報導近期或剛發生的事件，此處主詞CNN為第三人稱單數。",
+            "text": "在此作動詞用，意為「擊落」。",
             "category": "時態"
           },
           {
-            "word": "from",
-            "text": "介係詞，表示報導發生的地理來源地。",
+            "word": "near",
+            "text": "介係詞，表示「在……附近」。",
             "category": "介係詞"
           },
           {
-            "word": "pilot",
-            "text": "單數名詞前面省略了冠詞，是英文新聞標題的常見簡化寫法。",
-            "category": "冠詞"
+            "word": "jet",
+            "text": "可數名詞單數，前面省略了不定冠詞（常見於新聞標題縮寫風格）。",
+            "category": "單複數"
           }
         ]
       }
     },
     {
-      "en": "Fort Hood shooter Nidal Hasan has been executed by firing squad",
-      "url": "https://edition.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling",
+      "en": "Republicans weigh a final act in power: Restricting Iran war funding",
+      "url": "https://edition.cnn.com/2026/12/06/politics/republicans-iran-war-funding-deal",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Fort Hood shooter Nidal Hasan has been executed by firing squad",
-        "sourceUrl": "https://edition.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling",
-        "zh": "胡德堡槍手尼達爾·哈桑已被行刑隊處決",
+        "sourceEn": "Republicans weigh a final act in power: Restricting Iran war funding",
+        "sourceUrl": "https://edition.cnn.com/2026/12/06/politics/republicans-iran-war-funding-deal",
+        "zh": "共和黨人權衡在台上的最後行動：限制伊朗戰爭資金",
         "accepted": [
           [
-            "Fort",
-            "Hood",
-            "shooter",
-            "Nidal",
-            "Hasan",
-            "has",
-            "been",
-            "executed",
-            "by",
-            "firing",
-            "squad"
-          ]
-        ],
-        "distractors": [
-          "have",
-          "is",
-          "executes",
-          "with"
-        ],
-        "notes": [
-          {
-            "word": "has been executed",
-            "text": "現在完成式的被動語態，強調過去發生的動作對現在造成的結果或狀態。",
-            "category": "時態"
-          },
-          {
-            "word": "by",
-            "text": "介係詞，用於被動語態中表示動作的執行者或方式。",
-            "category": "介係詞"
-          },
-          {
-            "word": "firing",
-            "text": "firing squad 為固定片語，意指「行刑隊」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Army official makes announcement that Hasan has been executed",
-      "url": "https://edition.cnn.com/2026/12/05/us/video/fort-hood-shooter-executed-by-firing-squad-digvid-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Army official makes announcement that Hasan has been executed",
-        "sourceUrl": "https://edition.cnn.com/2026/12/05/us/video/fort-hood-shooter-executed-by-firing-squad-digvid-vrtc",
-        "zh": "陸軍官員宣布哈桑已被處決",
-        "accepted": [
-          [
-            "Army",
-            "official",
-            "makes",
-            "announcement",
-            "that",
-            "Hasan",
-            "has",
-            "been",
-            "executed"
-          ]
-        ],
-        "distractors": [
-          "make",
-          "an",
-          "have",
-          "executing"
-        ],
-        "notes": [
-          {
-            "word": "makes",
-            "text": "主詞為單數名詞 official，故動詞使用第三人稱單數現在式 makes。",
-            "category": "時態"
-          },
-          {
-            "word": "announcement",
-            "text": "此處為抽象名詞，前面未加冠詞以符合新聞標題簡潔風格。",
-            "category": "冠詞"
-          },
-          {
-            "word": "that",
-            "text": "連接詞，引導名詞子句作 announcement 的同位語或補充說明內容。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "‘The most disliked guy in the Cabinet’: Senators prepare to grill Lutnick on Nvidia scandal",
-      "url": "https://edition.cnn.com/2026/12/05/politics/howard-lutnick-nvidia-congress",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "‘The most disliked guy in the Cabinet’: Senators prepare to grill Lutnick on Nvidia scandal",
-        "sourceUrl": "https://edition.cnn.com/2026/12/05/politics/howard-lutnick-nvidia-congress",
-        "zh": "「內閣中最討人嫌的傢伙」：參議員準備就輝瑞醜聞嚴格盤問盧特尼克",
-        "accepted": [
-          [
-            "‘",
-            "The",
-            "most",
-            "disliked",
-            "guy",
+            "Republicans",
+            "weigh",
+            "a",
+            "final",
+            "act",
             "in",
-            "the",
-            "Cabinet",
-            "’",
+            "power",
             ":",
-            "Senators",
-            "prepare",
-            "to",
-            "grill",
-            "Lutnick",
-            "on",
-            "Nvidia",
-            "scandal"
+            "Restricting",
+            "Iran",
+            "war",
+            "funding"
           ]
         ],
         "distractors": [
-          "a",
-          "more",
-          "prepares",
-          "at"
+          "Republican",
+          "weighs",
+          "an",
+          "Restrict"
         ],
         "notes": [
           {
-            "word": "‘",
-            "text": "句首引號必須單獨作為一個標點符號 token。",
+            "word": "Republicans",
+            "text": "複數名詞，因此動詞用原形 weigh。",
+            "category": "單複數"
+          },
+          {
+            "word": "in",
+            "text": "介係詞片語 in power，意為「掌權中」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "Restricting",
+            "text": "動名詞，在此作為標題中的主要動作之一，引導後續受詞。",
             "category": "其他"
           },
           {
-            "word": "most",
-            "text": "用於形容詞 disliked 的最高級結構，前面需加定冠詞 the。",
+            "word": "a",
+            "text": "修飾可數單數名詞 act。",
             "category": "冠詞"
-          },
-          {
-            "word": "on",
-            "text": "介係詞，表示針對某一事件（scandal）進行質詢。",
-            "category": "介係詞"
           }
         ]
       }
     },
     {
-      "en": "‘A complete lack of common sense’: Senator blasts Nvidia CEO",
-      "url": "https://edition.cnn.com/2026/12/05/us/video/a-complete-lack-of-common-sense-senator-blasts-nvidia-ceo",
+      "en": "Tehran is still bustling, but the cost of war is everywhere",
+      "url": "https://edition.cnn.com/2026/12/06/middleeast/tehran-war-us-daily-life-intl",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "‘A complete lack of common sense’: Senator blasts Nvidia CEO",
-        "sourceUrl": "https://edition.cnn.com/2026/12/05/us/video/a-complete-lack-of-common-sense-senator-blasts-nvidia-ceo",
-        "zh": "「完全缺乏常識」：參議員砲轟輝達執行長",
+        "sourceEn": "Tehran is still bustling, but the cost of war is everywhere",
+        "sourceUrl": "https://edition.cnn.com/2026/12/06/middleeast/tehran-war-us-daily-life-intl",
+        "zh": "德黑蘭仍然熙熙攘攘，但戰爭的代價無處不在",
         "accepted": [
           [
-            "‘",
-            "A",
-            "complete",
-            "lack",
+            "Tehran",
+            "is",
+            "still",
+            "bustling",
+            ",",
+            "but",
+            "the",
+            "cost",
             "of",
-            "common",
-            "sense",
-            "’",
-            ":",
-            "Senator",
-            "blasts",
-            "Nvidia",
-            "CEO"
+            "war",
+            "is",
+            "everywhere"
           ]
         ],
         "distractors": [
-          "The",
-          "lacks",
-          "blast",
-          "CEOs"
+          "are",
+          "bustle",
+          "a",
+          "in"
         ],
         "notes": [
           {
-            "word": "A",
-            "text": "置於句首引號後的單數名詞片語開頭，需使用大寫不定冠詞 A。",
+            "word": "is",
+            "text": "be動詞，搭配主詞 Tehran（單數地名）。",
+            "category": "時態"
+          },
+          {
+            "word": "bustling",
+            "text": "現在分詞作形容詞用，表示「熙熙攘攘的、繁忙的」。",
+            "category": "其他"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，特指「戰爭的」那個代價（cost）。",
             "category": "冠詞"
           },
           {
             "word": "of",
-            "text": "介係詞，用來表達「……的缺乏」。",
+            "text": "介係詞，表示所有格關係（戰爭的代價）。",
             "category": "介係詞"
-          },
-          {
-            "word": "blasts",
-            "text": "新聞標題常用現在式表示過去發生的言論或抨擊，主詞 Senator 為單數。",
-            "category": "時態"
           }
         ]
       }
     },
     {
-      "en": "Trump references Nov. 3 election, as if it never happened",
-      "url": "https://edition.cnn.com/2026/12/05/politics/video/trump-references-nov-3-election-as-if-it-never-happened-digvid-vrtc",
+      "en": "A timeline of US strikes on boats that have killed at least 251",
+      "url": "https://edition.cnn.com/2025/11/02/politics/timeline-us-strikes-caribbean-pacific-vis",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Trump references Nov. 3 election, as if it never happened",
-        "sourceUrl": "https://edition.cnn.com/2026/12/05/politics/video/trump-references-nov-3-election-as-if-it-never-happened-digvid-vrtc",
-        "zh": "川普提及11月3日的選舉，彷彿它從未發生過",
+        "sourceEn": "A timeline of US strikes on boats that have killed at least 251",
+        "sourceUrl": "https://edition.cnn.com/2025/11/02/politics/timeline-us-strikes-caribbean-pacific-vis",
+        "zh": "美軍攻擊船隻造成至少251人死亡的時間軸",
         "accepted": [
           [
-            "Trump",
-            "references",
-            "Nov",
-            ".",
-            "3",
-            "election",
-            ",",
-            "as",
-            "if",
-            "it",
-            "never",
-            "happened"
-          ]
-        ],
-        "distractors": [
-          "reference",
-          "Novs",
-          ",",
-          "happens"
-        ],
-        "notes": [
-          {
-            "word": ".",
-            "text": "縮寫字 Nov. 後面的句點必須作為獨立的標點符號 token。",
-            "category": "其他"
-          },
-          {
-            "word": "as if",
-            "text": "連接詞片語，意為「彷彿、好像」，後面常接與事實相反的假設語氣。",
-            "category": "其他"
-          },
-          {
-            "word": "happened",
-            "text": "表示過去未曾發生的假設狀況，使用過去式。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Beloved Fiona the hippo remembered at memorial for the joy she brought to millions",
-      "url": "https://edition.cnn.com/2026/12/05/us/fiona-hippo-celebration-of-life",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Beloved Fiona the hippo remembered at memorial for the joy she brought to millions",
-        "sourceUrl": "https://edition.cnn.com/2026/12/05/us/fiona-hippo-celebration-of-life",
-        "zh": "備受喜愛的河馬費奧娜在追悼會上被緬懷，感謝她為數百萬人帶來的歡樂",
-        "accepted": [
-          [
-            "Beloved",
-            "Fiona",
-            "the",
-            "hippo",
-            "remembered",
+            "A",
+            "timeline",
+            "of",
+            "US",
+            "strikes",
+            "on",
+            "boats",
+            "that",
+            "have",
+            "killed",
             "at",
-            "memorial",
-            "for",
-            "the",
-            "joy",
-            "she",
-            "brought",
-            "to",
-            "millions"
+            "least",
+            "251"
           ]
         ],
         "distractors": [
-          "remember",
-          "in",
-          "bring",
-          "million"
+          "An",
+          "strike",
+          "has",
+          "in"
         ],
         "notes": [
           {
-            "word": "remembered",
-            "text": "被動語態的過去分詞，省略了助動詞 was。",
-            "category": "時態"
-          },
-          {
-            "word": "at",
-            "text": "介係詞，用來指出活動發生的地點或場合（memorial）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "brought",
-            "text": "過去式動詞，用來修飾 she 過去為大眾帶來的歡樂。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "The Taylor Swift pregnancy discourse is finally here",
-      "url": "https://edition.cnn.com/2026/12/05/entertainment/taylor-swift-pregnant",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "The Taylor Swift pregnancy discourse is finally here",
-        "sourceUrl": "https://edition.cnn.com/2026/12/05/entertainment/taylor-swift-pregnant",
-        "zh": "泰勒絲懷孕的傳聞終於來了",
-        "accepted": [
-          [
-            "The",
-            "Taylor",
-            "Swift",
-            "pregnancy",
-            "discourse",
-            "is",
-            "finally",
-            "here"
-          ]
-        ],
-        "distractors": [
-          "A",
-          "pregnancies",
-          "are",
-          "final"
-        ],
-        "notes": [
-          {
-            "word": "The",
-            "text": "定冠詞，特指關於泰勒絲懷孕的這個特定社會討論話題。",
+            "word": "A",
+            "text": "不定冠詞，修飾單數名詞 timeline。",
             "category": "冠詞"
           },
           {
-            "word": "is",
-            "text": "主詞 discourse 為單數，故be動詞使用 is。",
+            "word": "strikes",
+            "text": "複數名詞，指多次空襲或攻擊事件。",
+            "category": "單複數"
+          },
+          {
+            "word": "have",
+            "text": "助動詞，因為先行詞 strikes 是複數，完成式用 have killed。",
             "category": "時態"
           },
           {
-            "word": "finally",
-            "text": "副詞，用來修飾動詞或表狀態的詞，意指「終於」。",
+            "word": "on",
+            "text": "介係詞，表示針對……的攻擊或行動。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency",
+      "url": "https://edition.cnn.com/2026/12/06/weather/arkansas-tornado-storm-threat",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency",
+        "sourceUrl": "https://edition.cnn.com/2026/12/06/weather/arkansas-tornado-storm-threat",
+        "zh": "龍捲風侵襲阿肯色州西洛姆斯普林斯並引發緊急狀態後，數十人受傷",
+        "accepted": [
+          [
+            "Dozens",
+            "injured",
+            "after",
+            "tornado",
+            "tears",
+            "through",
+            "Siloam",
+            "Springs",
+            ",",
+            "Arkansas",
+            ",",
+            "prompting",
+            "a",
+            "state",
+            "of",
+            "emergency"
+          ]
+        ],
+        "distractors": [
+          "Dozen",
+          "tear",
+          "prompt",
+          "an"
+        ],
+        "notes": [
+          {
+            "word": "Dozens",
+            "text": "複數名詞（數十人），省略了 be 動詞（如 are）的報紙標題簡化寫法。",
+            "category": "單複數"
+          },
+          {
+            "word": "tears",
+            "text": "第三人稱單數現在式，主詞為 tornado。",
+            "category": "時態"
+          },
+          {
+            "word": "through",
+            "text": "介係詞，表示「穿過、席捲」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "prompting",
+            "text": "現在分詞作分詞構句，表示前面事件所帶來的連帶結果。",
             "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "Protesting fans block Man United bus and forced delayed kickoff in Premier League game",
-      "url": "https://edition.cnn.com/2026/12/05/sport/man-united-coventry-protest",
+      "en": "Media witness describes Nidal Hasan’s firing squad execution",
+      "url": "https://edition.cnn.com/2026/12/06/us/video/media-witness-phil-stewart-nidal-hasan-execution-digvid-vrtc",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Protesting fans block Man United bus and forced delayed kickoff in Premier League game",
-        "sourceUrl": "https://edition.cnn.com/2026/12/05/sport/man-united-coventry-protest",
-        "zh": "抗議的球迷阻擋曼聯巴士並迫使英超比賽延期開球",
+        "sourceEn": "Media witness describes Nidal Hasan’s firing squad execution",
+        "sourceUrl": "https://edition.cnn.com/2026/12/06/us/video/media-witness-phil-stewart-nidal-hasan-execution-digvid-vrtc",
+        "zh": "媒體目擊者描述尼達爾·哈桑的行刑隊槍決",
         "accepted": [
           [
-            "Protesting",
-            "fans",
-            "block",
-            "Man",
-            "United",
-            "bus",
-            "and",
-            "forced",
-            "delayed",
-            "kickoff",
-            "in",
-            "Premier",
-            "League",
-            "game"
+            "Media",
+            "witness",
+            "describes",
+            "Nidal",
+            "Hasan’s",
+            "firing",
+            "squad",
+            "execution"
           ]
         ],
         "distractors": [
-          "Protest",
-          "blocked",
-          "force",
-          "at"
+          "Medias",
+          "describe",
+          "Hasan",
+          "executions"
         ],
         "notes": [
           {
-            "word": "Protesting",
-            "text": "現在分詞作形容詞，用來修飾複數名詞 fans。",
+            "word": "witness",
+            "text": "單數名詞，在此作為主詞。",
+            "category": "單複數"
+          },
+          {
+            "word": "describes",
+            "text": "第三人稱單數現在式，對應單數主詞 witness。",
             "category": "時態"
           },
           {
-            "word": "forced",
-            "text": "雖然前一個動詞為 block（若視為過去式則時態一致，但此處配合語意），表示過去發生的聯合動作。",
-            "category": "時態"
+            "word": "Hasan’s",
+            "text": "所有格形式，修飾後方的 execution。",
+            "category": "其他"
           },
           {
-            "word": "in",
-            "text": "介係詞，用在聯賽名稱之前表示所屬的賽事場域。",
-            "category": "介係詞"
+            "word": "execution",
+            "text": "單數名詞，意為「處決、死刑執行」。",
+            "category": "單複數"
           }
         ]
       }
