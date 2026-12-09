@@ -1,590 +1,460 @@
 {
-  "date": "2026-12-08",
-  "fetchedAt": "2026-12-08T06:42:17.890Z",
+  "date": "2026-12-09",
+  "fetchedAt": "2026-12-09T04:38:33.996Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
-      "url": "https://edition.cnn.com/2026/12/07/politics/concerns-about-us-iran-strategy",
+      "en": "Johnson moves ahead with funding bill Senate GOP leaders were hoping to avoid",
+      "url": "https://edition.cnn.com/2026/12/08/politics/government-shutdown-talks-congress",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
-        "sourceUrl": "https://edition.cnn.com/2026/12/07/politics/concerns-about-us-iran-strategy",
-        "zh": "美國最高指揮官詢問伊朗的「勝利」是什麼樣子，凸顯出對川普戰略的混亂",
+        "sourceEn": "Johnson moves ahead with funding bill Senate GOP leaders were hoping to avoid",
+        "sourceUrl": "https://edition.cnn.com/2026/12/08/politics/government-shutdown-talks-congress",
+        "zh": "強森繼續推動參議院共和黨領袖本希望避免的撥款法案",
         "accepted": [
           [
-            "Top",
-            "US",
-            "commander",
-            "asks",
-            "what",
-            "‘",
-            "victory",
-            "’",
-            "in",
-            "Iran",
-            "looks",
-            "like",
-            ",",
-            "underscoring",
-            "confusion",
-            "over",
-            "Trump",
-            "'s",
-            "strategy"
-          ]
-        ],
-        "distractors": [
-          "ask",
-          "looking",
-          "in",
-          "on",
-          "strategies"
-        ],
-        "notes": [
-          {
-            "word": "asks",
-            "text": "第三人稱單數現在式動詞，用於主語為單數名詞 Top US commander。",
-            "category": "時態"
-          },
-          {
-            "word": "underscoring",
-            "text": "分詞構句，表示伴隨發生的結果，作「凸顯、強調」解。",
-            "category": "其他"
-          },
-          {
-            "word": "Trump's",
-            "text": "所有格形式，表示川普的策略。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down",
-      "url": "https://edition.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down",
-        "sourceUrl": "https://edition.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress",
-        "zh": "五角大廈草案命令威脅稱，若政府關閉，將切斷對烏克蘭的支援並從歐洲撤軍",
-        "accepted": [
-          [
-            "Draft",
-            "Pentagon",
-            "order",
-            "threatens",
-            "to",
-            "cut",
-            "off",
-            "Ukraine",
-            ",",
-            "pull",
-            "troops",
-            "from",
-            "Europe",
-            "if",
-            "government",
-            "shuts",
-            "down"
-          ]
-        ],
-        "distractors": [
-          "threaten",
-          "cutting",
-          "out",
-          "shut",
-          "off"
-        ],
-        "notes": [
-          {
-            "word": "threatens",
-            "text": "第三人稱單數現在式，主語為單數名詞 Draft Pentagon order。",
-            "category": "時態"
-          },
-          {
-            "word": "shuts",
-            "text": "條件句中的現在式，用來代替未來式表假設或條件。",
-            "category": "時態"
-          },
-          {
-            "word": "cut",
-            "text": "與 off 結合成片語動詞 cut off，意為「切斷、斷絕」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "‘Entitled’ Trump insists he can use TikTok settlement for his personal memorials",
-      "url": "https://edition.cnn.com/2026/12/08/politics/trump-tiktok-money-arch-government-shutdown",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "‘Entitled’ Trump insists he can use TikTok settlement for his personal memorials",
-        "sourceUrl": "https://edition.cnn.com/2026/12/08/politics/trump-tiktok-money-arch-government-shutdown",
-        "zh": "「自以為是的」川普堅持他可以用TikTok的和解金來建立自己的個人紀念館",
-        "accepted": [
-          [
-            "‘",
-            "Entitled",
-            "’",
-            "Trump",
-            "insists",
-            "he",
-            "can",
-            "use",
-            "TikTok",
-            "settlement",
-            "for",
-            "his",
-            "personal",
-            "memorials"
-          ]
-        ],
-        "distractors": [
-          "insist",
-          "could",
-          "memorial",
-          "a",
-          "an"
-        ],
-        "notes": [
-          {
-            "word": "insists",
-            "text": "第三人稱單數現在式，主語為 Trump。",
-            "category": "時態"
-          },
-          {
-            "word": "memorials",
-            "text": "複數名詞，此處指紀念館或紀念設施。",
-            "category": "單複數"
-          },
-          {
-            "word": "for",
-            "text": "介係詞，表示目的或用途（用於……）。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "He rubbed shoulders with London’s rich and famous. Now he’s accused of plotting attacks for Iran",
-      "url": "https://edition.cnn.com/2026/12/08/europe/mohammed-ali-al-hassani-fairford-terror-irgc-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "He rubbed shoulders with London’s rich and famous. Now he’s accused of plotting attacks for Iran",
-        "sourceUrl": "https://edition.cnn.com/2026/12/08/europe/mohammed-ali-al-hassani-fairford-terror-irgc-intl",
-        "zh": "他曾與倫敦的富豪名流交際。現在他被指控為伊朗策劃攻擊",
-        "accepted": [
-          [
-            "He",
-            "rubbed",
-            "shoulders",
+            "Johnson",
+            "moves",
+            "ahead",
             "with",
-            "London",
-            "'s",
-            "rich",
-            "and",
-            "famous",
-            ".",
-            "Now",
-            "he",
-            "'s",
-            "accused",
-            "of",
-            "plotting",
-            "attacks",
-            "for",
-            "Iran"
-          ]
-        ],
-        "distractors": [
-          "rub",
-          "is",
-          "plot",
-          "attack",
-          "in"
-        ],
-        "notes": [
-          {
-            "word": "rubbed",
-            "text": "過去式動詞，描述過去發生的動作。",
-            "category": "時態"
-          },
-          {
-            "word": "London's",
-            "text": "所有格，修飾後面的 rich and famous（富豪名流）。",
-            "category": "其他"
-          },
-          {
-            "word": "plotting",
-            "text": "動名詞，置於介係詞 of 之後。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "CNN reveals face of man accused in Iran-linked attacks",
-      "url": "https://edition.cnn.com/2026/12/07/world/video/raffairford-cnn-investigates-hnk-digvid",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "CNN reveals face of man accused in Iran-linked attacks",
-        "sourceUrl": "https://edition.cnn.com/2026/12/07/world/video/raffairford-cnn-investigates-hnk-digvid",
-        "zh": "有線電視新聞網（CNN）揭露了涉及伊朗攻擊案的被控男子面貌",
-        "accepted": [
-          [
-            "CNN",
-            "reveals",
-            "face",
-            "of",
-            "man",
-            "accused",
-            "in",
-            "Iran-linked",
-            "attacks"
-          ]
-        ],
-        "distractors": [
-          "reveal",
-          "the",
-          "a",
-          "attack",
-          "in"
-        ],
-        "notes": [
-          {
-            "word": "reveals",
-            "text": "新聞標題常用現在式表示過去發生的事件，此處為主語 CNN 的動詞。",
-            "category": "時態"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，用於表示牽涉或涉及某事。",
-            "category": "介係詞"
-          },
-          {
-            "word": "accused",
-            "text": "過去分詞作後置修飾語，修飾 man。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "5 ways Nvidia’s top lawyer called Jensen Huang’s testimony into question",
-      "url": "https://edition.cnn.com/2026/12/07/politics/jensen-huang-testimony-nvidia-lawyer",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "5 ways Nvidia’s top lawyer called Jensen Huang’s testimony into question",
-        "sourceUrl": "https://edition.cnn.com/2026/12/07/politics/jensen-huang-testimony-nvidia-lawyer",
-        "zh": "輝達首席律師質疑黃仁勳證詞的5種方式",
-        "accepted": [
-          [
-            "5",
-            "ways",
-            "Nvidia",
-            "'s",
-            "top",
-            "lawyer",
-            "called",
-            "Jensen",
-            "Huang",
-            "'s",
-            "testimony",
-            "into",
-            "question"
-          ]
-        ],
-        "distractors": [
-          "way",
-          "call",
-          "in",
-          "on",
-          "testimony's"
-        ],
-        "notes": [
-          {
-            "word": "ways",
-            "text": "複數名詞，與數字 5 搭配。",
-            "category": "單複數"
-          },
-          {
-            "word": "Nvidia's",
-            "text": "所有格，表示輝達的首席律師。",
-            "category": "其他"
-          },
-          {
-            "word": "into",
-            "text": "介係詞，與 call... into question 結合成固定片語「對……表示質疑」。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "‘Huge red flag’: Trump’s unprecedented push for state ownership could soon include Nvidia",
-      "url": "https://edition.cnn.com/2026/12/07/investing/trump-nvidia-jensen-huang-stake",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "‘Huge red flag’: Trump’s unprecedented push for state ownership could soon include Nvidia",
-        "sourceUrl": "https://edition.cnn.com/2026/12/07/investing/trump-nvidia-jensen-huang-stake",
-        "zh": "「巨大的紅色警戒」：川普前所未有地推動國家所有權，可能很快會將輝達納入其中",
-        "accepted": [
-          [
-            "‘",
-            "Huge",
-            "red",
-            "flag",
-            "’",
-            ":",
-            "Trump",
-            "'s",
-            "unprecedented",
-            "push",
-            "for",
-            "state",
-            "ownership",
-            "could",
-            "soon",
-            "include",
-            "Nvidia"
-          ]
-        ],
-        "distractors": [
-          "flags",
-          "can",
-          "includes",
-          "in",
-          "a"
-        ],
-        "notes": [
-          {
-            "word": "flag",
-            "text": "單數名詞，此處指警訊或徵兆。",
-            "category": "單複數"
-          },
-          {
-            "word": "for",
-            "text": "介係詞，表示目標或對象（爭取國家所有權的推動）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "could",
-            "text": "助動詞，表示可能性。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "How a hair dryer was key to an alleged Nvidia chip smuggling plot",
-      "url": "https://edition.cnn.com/2026/12/07/world/video/ebof-john-miller-nvidia-china-chips-smuggle-plot-jensen-huang-trump",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "How a hair dryer was key to an alleged Nvidia chip smuggling plot",
-        "sourceUrl": "https://edition.cnn.com/2026/12/07/world/video/ebof-john-miller-nvidia-china-chips-smuggle-plot-jensen-huang-trump",
-        "zh": "一台吹風機如何成為破獲一起涉嫌輝達晶片走私陰謀的關鍵",
-        "accepted": [
-          [
-            "How",
-            "a",
-            "hair",
-            "dryer",
-            "was",
-            "key",
+            "funding",
+            "bill",
+            "Senate",
+            "GOP",
+            "leaders",
+            "were",
+            "hoping",
             "to",
-            "an",
-            "alleged",
-            "Nvidia",
-            "chip",
-            "smuggling",
-            "plot"
+            "avoid"
           ]
         ],
         "distractors": [
-          "is",
-          "the",
-          "keys",
+          "move",
           "for",
-          "smuggles"
+          "hope",
+          "avoiding"
         ],
         "notes": [
           {
-            "word": "a",
-            "text": "不定冠詞，修飾可數單數名詞 hair dryer。",
-            "category": "冠詞"
+            "word": "moves",
+            "text": "第三人稱單數現在式，用於主語 Johnson。",
+            "category": "時態"
           },
           {
-            "word": "was",
-            "text": "過去式動詞，說明過去的事實。",
+            "word": "were",
+            "text": "過去進行式的一部分，與 hoping 連用表達過去正在進行的希望。",
             "category": "時態"
           },
           {
             "word": "to",
-            "text": "介係詞，key 後面接 to 表示「……的關鍵」。",
+            "text": "不定詞標記，接在 hope 動詞後面。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in suspected Houthi attack",
+      "url": "https://edition.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in suspected Houthi attack",
+        "sourceUrl": "https://edition.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk",
+        "zh": "沙烏地首都標誌性的王國大廈摩天大樓在疑似胡塞武裝襲擊中受損",
+        "accepted": [
+          [
+            "Iconic",
+            "Kingdom",
+            "Tower",
+            "skyscraper",
+            "in",
+            "Saudi",
+            "capital",
+            "damaged",
+            "in",
+            "suspected",
+            "Houthi",
+            "attack"
+          ]
+        ],
+        "distractors": [
+          "damage",
+          "at",
+          "the",
+          "suspect"
+        ],
+        "notes": [
+          {
+            "word": "in",
+            "text": "介係詞，表示在某個地點或情況中。",
+            "category": "介係詞"
+          },
+          {
+            "word": "damaged",
+            "text": "過去分詞作形容詞用，修飾建築物受損。",
+            "category": "時態"
+          },
+          {
+            "word": "suspected",
+            "text": "過去分詞作形容詞，指被懷疑的。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "How the Houthis have reshaped the battlefield in Yemen",
+      "url": "https://edition.cnn.com/2026/12/05/world/video/houthi-gains-yemen-hormuz-oil-iran-digvid-invs",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "How the Houthis have reshaped the battlefield in Yemen",
+        "sourceUrl": "https://edition.cnn.com/2026/12/05/world/video/houthi-gains-yemen-hormuz-oil-iran-digvid-invs",
+        "zh": "胡塞武裝如何重塑葉門戰場",
+        "accepted": [
+          [
+            "How",
+            "the",
+            "Houthis",
+            "have",
+            "reshaped",
+            "the",
+            "battlefield",
+            "in",
+            "Yemen"
+          ]
+        ],
+        "distractors": [
+          "has",
+          "reshape",
+          "on",
+          "a"
+        ],
+        "notes": [
+          {
+            "word": "have",
+            "text": "助動詞，與 reshaped 構成現在完成式，主語為複數的 Houthis。",
+            "category": "時態"
+          },
+          {
+            "word": "in",
+            "text": "介係詞，用於國家 Yemen 前面。",
+            "category": "介係詞"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，特指葉門的戰場。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Mamdani calls out Elon Musk in his ‘tax the rich’ speech",
+      "url": "https://edition.cnn.com/2026/12/08/politics/video/mamdani-calls-out-elon-musk-in-his-tax-the-rich-speech-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Mamdani calls out Elon Musk in his ‘tax the rich’ speech",
+        "sourceUrl": "https://edition.cnn.com/2026/12/08/politics/video/mamdani-calls-out-elon-musk-in-his-tax-the-rich-speech-digvid-vrtc",
+        "zh": "馬姆達尼在他的「對富人徵稅」演講中點名批評伊隆·馬斯克",
+        "accepted": [
+          [
+            "Mamdani",
+            "calls",
+            "out",
+            "Elon",
+            "Musk",
+            "in",
+            "his",
+            "‘",
+            "tax",
+            "the",
+            "rich",
+            "’",
+            "speech"
+          ]
+        ],
+        "distractors": [
+          "call",
+          "on",
+          "their",
+          "taxing"
+        ],
+        "notes": [
+          {
+            "word": "calls",
+            "text": "第三人稱單數現在式，主語為 Mamdani。",
+            "category": "時態"
+          },
+          {
+            "word": "in",
+            "text": "介係詞，表示在演講中。",
+            "category": "介係詞"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，與 rich 連用指富人群體。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Lawmakers hold moment of silence on House Floor for Brooklyn chef killed in subway attack",
+      "url": "https://edition.cnn.com/2026/12/08/politics/video/liang-jie-cai-jacky-chef-subway-attack-moment-of-silence-digvid",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Lawmakers hold moment of silence on House Floor for Brooklyn chef killed in subway attack",
+        "sourceUrl": "https://edition.cnn.com/2026/12/08/politics/video/liang-jie-cai-jacky-chef-subway-attack-moment-of-silence-digvid",
+        "zh": "議員在眾議院為在地鐵襲擊中身亡的布魯克林廚師默哀",
+        "accepted": [
+          [
+            "Lawmakers",
+            "hold",
+            "moment",
+            "of",
+            "silence",
+            "on",
+            "House",
+            "Floor",
+            "for",
+            "Brooklyn",
+            "chef",
+            "killed",
+            "in",
+            "subway",
+            "attack"
+          ]
+        ],
+        "distractors": [
+          "holds",
+          "a",
+          "at",
+          "kill"
+        ],
+        "notes": [
+          {
+            "word": "hold",
+            "text": "原形動詞，主語為複數的 Lawmakers。",
+            "category": "時態"
+          },
+          {
+            "word": "of",
+            "text": "介係詞，用於表達屬性或內容（moment of silence）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "killed",
+            "text": "過去分詞作後置定語，修飾 chef。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Kim Jong Un turns to crowdfunding to build his warships",
+      "url": "https://edition.cnn.com/2026/12/08/asia/north-korea-app-crowdfunding-warship-donations-intl-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Kim Jong Un turns to crowdfunding to build his warships",
+        "sourceUrl": "https://edition.cnn.com/2026/12/08/asia/north-korea-app-crowdfunding-warship-donations-intl-hnk",
+        "zh": "金正恩轉向眾籌來建造他的軍艦",
+        "accepted": [
+          [
+            "Kim",
+            "Jong",
+            "Un",
+            "turns",
+            "to",
+            "crowdfunding",
+            "to",
+            "build",
+            "his",
+            "warships"
+          ]
+        ],
+        "distractors": [
+          "turn",
+          "builds",
+          "warship",
+          "for"
+        ],
+        "notes": [
+          {
+            "word": "turns",
+            "text": "第三人稱單數現在式，主語為 Kim Jong Un。",
+            "category": "時態"
+          },
+          {
+            "word": "to",
+            "text": "第一個 to 是介係詞（turn to），第二個 to 是不定詞標記。",
+            "category": "介係詞"
+          },
+          {
+            "word": "warships",
+            "text": "複數名詞，表示多艘軍艦。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Frank Miller, comics visionary behind ‘The Dark Knight Returns’ and ‘300,’ dies",
+      "url": "https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Frank Miller, comics visionary behind ‘The Dark Knight Returns’ and ‘300,’ dies",
+        "sourceUrl": "https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec",
+        "zh": "法蘭克·米勒，曾打造《黑暗騎士歸來》與《300壯士》的漫畫界 visionary（視覺大師）逝世",
+        "accepted": [
+          [
+            "Frank",
+            "Miller",
+            ",",
+            "comics",
+            "visionary",
+            "behind",
+            "‘",
+            "The",
+            "Dark",
+            "Knight",
+            "Returns",
+            "’",
+            "and",
+            "‘",
+            "300",
+            ",",
+            "’",
+            "dies"
+          ]
+        ],
+        "distractors": [
+          "died",
+          "comic",
+          "at",
+          "in"
+        ],
+        "notes": [
+          {
+            "word": "dies",
+            "text": "第三人稱單數現在式，標題常用現在式報導死亡新聞。",
+            "category": "時態"
+          },
+          {
+            "word": ",",
+            "text": "用來隔開同位語及引號內的標點符號。",
+            "category": "其他"
+          },
+          {
+            "word": "behind",
+            "text": "介係詞，意為「背後的、創造……的」。",
             "category": "介係詞"
           }
         ]
       }
     },
     {
-      "en": "NASA releases Roman telescope’s first images of the ‘invisible universe’",
-      "url": "https://edition.cnn.com/2026/12/07/science/nasa-roman-space-telescope-first-images",
+      "en": "Executive ‘worked on behalf of Megaspeed’ to funnel servers with Nvidia chips to China, indictment says",
+      "url": "https://edition.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "NASA releases Roman telescope’s first images of the ‘invisible universe’",
-        "sourceUrl": "https://edition.cnn.com/2026/12/07/science/nasa-roman-space-telescope-first-images",
-        "zh": "美國太空總署（NASA）發布羅曼太空望遠鏡拍攝的「看不見的宇宙」首批影像",
+        "sourceEn": "Executive ‘worked on behalf of Megaspeed’ to funnel servers with Nvidia chips to China, indictment says",
+        "sourceUrl": "https://edition.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment",
+        "zh": "起訴書稱，高管「代表 Megaspeed 行事」，將載有輝達晶片的伺服器運往中國",
         "accepted": [
           [
-            "NASA",
-            "releases",
-            "Roman",
-            "telescope",
-            "'s",
-            "first",
-            "images",
-            "of",
-            "the",
+            "Executive",
             "‘",
-            "invisible",
-            "universe",
-            "’"
-          ]
-        ],
-        "distractors": [
-          "release",
-          "telescopes",
-          "image",
-          "a",
-          "in"
-        ],
-        "notes": [
-          {
-            "word": "releases",
-            "text": "第三人稱單數現在式，主語為單數機構 NASA。",
-            "category": "時態"
-          },
-          {
-            "word": "images",
-            "text": "複數名詞，表示多張影像。",
-            "category": "單複數"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，用於特定的 universe（宇宙）前。",
-            "category": "冠詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Low back pain is the world’s leading cause of disability. A doctor recommends what to do about it",
-      "url": "https://edition.cnn.com/2026/12/07/health/low-back-pain-causes-treatment-wellness",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Low back pain is the world’s leading cause of disability. A doctor recommends what to do about it",
-        "sourceUrl": "https://edition.cnn.com/2026/12/07/health/low-back-pain-causes-treatment-wellness",
-        "zh": "下背痛是導致失能的全球主要原因。醫生建議對此該怎麼做",
-        "accepted": [
-          [
-            "Low",
-            "back",
-            "pain",
-            "is",
-            "the",
-            "world",
-            "'s",
-            "leading",
-            "cause",
+            "worked",
+            "on",
+            "behalf",
             "of",
-            "disability",
-            ".",
-            "A",
-            "doctor",
-            "recommends",
-            "what",
+            "Megaspeed",
+            "’",
             "to",
-            "do",
-            "about",
-            "it"
+            "funnel",
+            "servers",
+            "with",
+            "Nvidia",
+            "chips",
+            "to",
+            "China",
+            ",",
+            "indictment",
+            "says"
           ]
         ],
         "distractors": [
-          "are",
-          "a",
-          "recommend",
-          "cause's",
-          "in"
+          "works",
+          "server",
+          "at",
+          "saying"
         ],
         "notes": [
           {
-            "word": "is",
-            "text": "第三人稱單數現在式動詞，主語 Low back pain 視為單數。",
+            "word": "worked",
+            "text": "過去式動詞，表示過去的行為。",
             "category": "時態"
           },
           {
-            "word": "the",
-            "text": "定冠詞，用於最高級或獨一無二的修飾語前（the world's leading cause）。",
-            "category": "冠詞"
+            "word": "servers",
+            "text": "複數名詞，表示伺服器。",
+            "category": "單複數"
           },
           {
-            "word": "recommends",
-            "text": "第三人稱單數現在式，主語為 A doctor。",
+            "word": "says",
+            "text": "第三人稱單數現在式，主語為 indictment。",
             "category": "時態"
           }
         ]
       }
     },
     {
-      "en": "Knicks owner gifts Trump an NBA championship ring and jersey – without the players",
-      "url": "https://edition.cnn.com/2026/12/07/sport/james-dolan-donald-trump",
+      "en": "Nvidia put stocks on shaky ground. The Fed could add to the pressure",
+      "url": "https://edition.cnn.com/2026/12/08/investing/stocks-fed-pressure",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Knicks owner gifts Trump an NBA championship ring and jersey – without the players",
-        "sourceUrl": "https://edition.cnn.com/2026/12/07/sport/james-dolan-donald-trump",
-        "zh": "尼克隊老闆贈送川普一座NBA總冠軍戒指和球衣——但沒有球員份",
+        "sourceEn": "Nvidia put stocks on shaky ground. The Fed could add to the pressure",
+        "sourceUrl": "https://edition.cnn.com/2026/12/08/investing/stocks-fed-pressure",
+        "zh": "輝達讓股市陷入動盪。聯準會可能會增加壓力",
         "accepted": [
           [
-            "Knicks",
-            "owner",
-            "gifts",
-            "Trump",
-            "an",
-            "NBA",
-            "championship",
-            "ring",
-            "and",
-            "jersey",
-            "–",
-            "without",
+            "Nvidia",
+            "put",
+            "stocks",
+            "on",
+            "shaky",
+            "ground",
+            ".",
+            "The",
+            "Fed",
+            "could",
+            "add",
+            "to",
             "the",
-            "players"
+            "pressure"
           ]
         ],
         "distractors": [
-          "gift",
-          "a",
-          "ring's",
+          "puts",
+          "stock",
           "in",
-          "player"
+          "adds"
         ],
         "notes": [
           {
-            "word": "gifts",
-            "text": "第三人稱單數現在式，在此作動詞用（贈送）。",
+            "word": "put",
+            "text": "此處為過去式（put-put-put），表示過去發生的動作。",
             "category": "時態"
           },
           {
-            "word": "an",
-            "text": "不定冠詞，因為 NBA 的發音以母音開頭，故使用 an。",
-            "category": "冠詞"
+            "word": "stocks",
+            "text": "複數名詞，指股票市場。",
+            "category": "單複數"
           },
           {
-            "word": "players",
-            "text": "複數名詞，指多位球員。",
-            "category": "單複數"
+            "word": "could",
+            "text": "助動詞，表示可能的推測。",
+            "category": "時態"
           }
         ]
       }
