@@ -48,7 +48,18 @@ else
   bad "$PROD_URL" "HTTP $code"
 fi
 
-bundle="$(curl -sL "$PROD_URL" | grep -o '/assets/[^"]*\.js' | head -1)"
+# Downloaded to a temp file rather than piped straight into grep: `grep -q`
+# exits (and closes its end of the pipe) as soon as it's seen a match, which
+# raced with curl on this multi-hundred-KB single-line minified bundle and
+# intermittently cut the transfer short before the match was confirmed,
+# reporting a false "missing" even though the full file (fetched the same
+# way moments later) plainly contained it.
+html_file="$(mktemp)"
+bundle_file="$(mktemp)"
+trap 'rm -f "$html_file" "$bundle_file"' EXIT
+
+curl -sL "$PROD_URL" -o "$html_file"
+bundle="$(grep -o '/assets/[^"]*\.js' "$html_file" | head -1)"
 if [ -n "$bundle" ]; then
   note "live bundle" "$bundle"
 else
@@ -56,7 +67,8 @@ else
 fi
 
 if [ -n "$literal" ] && [ -n "$bundle" ]; then
-  if curl -sL "$PROD_URL$bundle" | grep -qF -- "$literal"; then
+  curl -sL "$PROD_URL$bundle" -o "$bundle_file"
+  if grep -qF -- "$literal" "$bundle_file"; then
     note "bundle literal" "found: $literal"
   else
     bad "bundle literal" "missing: $literal (stale build cache? retry with: vercel --prod --force)"
