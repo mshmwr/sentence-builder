@@ -80,7 +80,7 @@ deployment, so `scripts/verify-deploy.sh` reports a SHA mismatch until the next 
   looked like. `generatePuzzlesBatch` sends all headlines in a single prompt and expects
   back a same-length, same-order JSON array; a malformed or missing entry for one headline
   is dropped (that sentence just won't appear in `daily-sentences.json`), it doesn't fail
-  the whole run. `BATCH_MAX_OUTPUT_TOKENS` (16384) needs to stay well above whatever
+  the whole run. `BATCH_MAX_OUTPUT_TOKENS` (24576) needs to stay well above whatever
   `POOL_SIZE` headlines' worth of zh/accepted/distractors/notes actually costs — raise it
   if `POOL_SIZE` in `scripts/fetch-cnn-sentences.mjs` grows.
 - **"This model is currently experiencing high demand" can hit both fallback models at
