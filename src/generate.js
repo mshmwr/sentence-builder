@@ -15,14 +15,14 @@ Output ONLY a JSON object (no markdown, no commentary):
 
 EXAMPLE — Chinese: 我每天早上喝咖啡。
 Output:
-{"accepted":[["I","drink","coffee","every","morning"],["every","morning","I","drink","coffee"]],"distractors":["drinks","a","mornings","in"],"notes":[{"word":"drink","text":"主詞 I 用原形 drink，第三人稱單數才加 s。","category":"時態"},{"word":"coffee","text":"coffee 在此不可數，不加 a。","category":"冠詞"}]}
+{"accepted":[["I","drink","coffee","every","morning"],["every","morning","I","drink","coffee"]],"distractors":["drinks","a","mornings","in"],"notes":[{"word":"drink","text":"主詞 I 用原形 drink，第三人稱單數才加 s。","category":"時態"},{"word":"coffee","text":"coffee 在此不可數，不加 a。","category":"冠詞"},{"word":"every","text":"every + 單數名詞表示「每一個」，強調逐一發生，常與固定週期的動作連用。","category":"其他"}]}
 
 RULES:
 1. accepted = ENGLISH word tokens. NOT Chinese.
 2. All accepted variants = permutations of the SAME English token set.
 3. A possessive ('s) or contraction (don't, it's, won't) is ONE token, never split — "world's" is one tile "world's", not three tiles "world"+"'"+"s".
 4. distractors = 3-6 tiles that test a SPECIFIC grammar trap in this sentence (wrong verb form/tense, wrong number, wrong article, wrong preposition, confusable near-synonym) — not arbitrary unrelated filler words. Example: for "I drink coffee every morning", "drinks" (wrong number agreement) and "a" (coffee is uncountable) are good traps; a random unrelated word like "window" is not.
-5. notes = 3-5 grammar tips in Traditional Chinese.
+5. notes = 5-8 tips in Traditional Chinese, one per notable tile — cover most of the sentence's non-trivial words, not just the minimum. Most notes explain a grammar point (per rule 6's categories); for a tile whose grammar is unremarkable but whose meaning/usage a learner may not know (an uncommon verb, an idiom, a word with a tricky usage), write a 其他 note explaining what it means instead of skipping it.
 6. Every note's category is exactly one of: 時態, 冠詞, 介係詞, 單複數, 其他.
 7. Return ONLY the JSON. Nothing else.`;
 
@@ -48,7 +48,7 @@ RULES:
 2. accepted = ENGLISH word tokens, unchanged from the source sentence. NOT Chinese, NOT rewritten wording.
 3. All accepted variants = permutations of the SAME English token set.
 4. distractors = 3-6 plausible-but-wrong English words.
-5. notes = 3-5 grammar tips in Traditional Chinese.
+5. notes = 5-8 tips in Traditional Chinese, one per notable tile — cover most of the sentence's non-trivial words, not just the minimum. Most notes explain a grammar point (per rule 6's categories); for a tile whose grammar is unremarkable but whose meaning/usage a learner may not know (an uncommon verb, an idiom, a word with a tricky usage), write a 其他 note explaining what it means instead of skipping it.
 6. Every note's category is exactly one of: 時態, 冠詞, 介係詞, 單複數, 其他.
 7. Return ONLY the JSON. Nothing else.`;
 
@@ -99,7 +99,8 @@ async function callWithRetry(system, userText, apiKey, maxOutputTokens) {
 }
 
 async function runPuzzleModel(system, userText, apiKey) {
-  const res = await callWithRetry(system, userText, apiKey, 1024);
+  // up from 1024: notes grew from 3-5 to 5-8 entries, needs more headroom
+  const res = await callWithRetry(system, userText, apiKey, 1536);
 
   if (!res || !res.ok) {
     const err = await res?.json().catch(() => null);
@@ -172,17 +173,17 @@ RULES:
 3. accepted = ENGLISH word tokens, unchanged from that sentence. NOT Chinese, NOT rewritten wording.
 4. All accepted variants (if more than one) = permutations of the SAME English token set.
 5. distractors = 3-6 tiles that test a SPECIFIC grammar trap in that sentence (wrong verb form/tense, wrong number, wrong article, wrong preposition, confusable near-synonym) — not arbitrary unrelated filler words.
-6. notes = 3-5 grammar tips in Traditional Chinese.
+6. notes = 5-8 tips in Traditional Chinese, one per notable tile in that sentence — cover most of its non-trivial words, not just the minimum. Most notes explain a grammar point (per rule 7's categories); for a tile whose grammar is unremarkable but whose meaning/usage a learner may not know (an uncommon verb, an idiom, a word with a tricky usage), write a 其他 note explaining what it means instead of skipping it.
 7. Every note's category is exactly one of: 時態, 冠詞, 介係詞, 單複數, 其他.
 8. Punctuation (",", ".", ":", ";", "?", "!") in the source sentence must be preserved as its own token per rule 3 above — this is checked and entries that drop it are discarded.
 9. A split possessive/contraction (a lone "'" token next to a bare suffix like "s"/"d"/"t"/"ll"/"re"/"ve") per rule 4 above is also checked, and entries with one are discarded.
 10. A stray character from a foreign script in zh, per rule 5 above, is also checked, and entries with one are discarded.
 11. Return ONLY the JSON array. Nothing else — no markdown fences, no per-item commentary.`;
 
-// Output grows linearly with input count, unlike the ~1024-token single-
-// sentence budget above — 12 headlines' worth of zh/accepted/distractors/
-// notes comfortably needs more room.
-const BATCH_MAX_OUTPUT_TOKENS = 16384;
+// Output grows linearly with input count, unlike the single-sentence budget
+// above — 12 headlines' worth of zh/accepted/distractors/notes comfortably
+// needs more room. Bumped alongside notes growing from 3-5 to 5-8 entries.
+const BATCH_MAX_OUTPUT_TOKENS = 24576;
 
 async function runBatchModel(system, userText, apiKey) {
   const res = await callWithRetry(system, userText, apiKey, BATCH_MAX_OUTPUT_TOKENS);
