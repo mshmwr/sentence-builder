@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "fetchedAt": "2026-12-13T08:23:46.012Z",
+  "fetchedAt": "2026-12-13T08:26:41.309Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
@@ -10,7 +10,7 @@
         "theme": "今日新聞",
         "sourceEn": "Republicans will win two Louisiana House seats, delivering rare victory for GOP’s redistricting efforts",
         "sourceUrl": "https://edition.cnn.com/2026/12/12/politics/louisiana-house-runoffs",
-        "zh": "共和黨人將贏得路易斯安那州的兩個眾議院席位，為共和黨的重劃選區工作帶來罕見的勝利",
+        "zh": "共和黨將贏得路易斯安那州兩個眾議院席位，為共和黨的選區重劃努力帶來罕見的勝利",
         "accepted": [
           [
             "Republicans",
@@ -31,47 +31,57 @@
           ]
         ],
         "distractors": [
-          "delivers",
+          "wins",
           "delivered",
-          "won",
+          "a",
           "seat",
           "effort"
         ],
         "notes": [
           {
-            "word": "Republicans",
-            "text": "名詞複數型，指「共和黨人」。",
-            "category": "單複數"
+            "word": "will",
+            "text": "使用助動詞 will 表示未來將發生的事實或預測。",
+            "category": "時態"
           },
           {
-            "word": "will",
-            "text": "助動詞表示將來時態，後面接原形動詞 win。",
+            "word": "win",
+            "text": "助動詞 will 後面接原形動詞 win（贏得）。",
             "category": "時態"
           },
           {
             "word": "seats",
-            "text": "席位，前面有數量詞 two，故使用複數型態。新聞標題常省略限定詞修飾。",
+            "text": "數詞 two 後面須使用可數名詞的複數形式 seats（席位）。",
             "category": "單複數"
           },
           {
+            "word": ",",
+            "text": "分號或逗號後接現在分詞分詞構句，標點符號需單獨成塊。",
+            "category": "其他"
+          },
+          {
             "word": "delivering",
-            "text": "現在分詞短語作伴隨狀語（分詞構句），修飾前半句所帶來的結果。",
+            "text": "現在分詞（V-ing）引導分詞構句，表示主要子句動作帶來的結果或伴隨狀況。",
             "category": "時態"
           },
           {
+            "word": "rare",
+            "text": "形容詞修飾名詞 victory，表示「罕見的、珍貴的」。",
+            "category": "其他"
+          },
+          {
             "word": "for",
-            "text": "介係詞，表示「對……而言」或「為了……」。",
+            "text": "介係詞 for 表示「對於……而言」或「給予……的」。",
             "category": "介係詞"
           },
           {
             "word": "GOP’s",
-            "text": "GOP（Grand Old Party）為美國共和黨別稱，’s 為所有格標記，視為單一標籤。 ",
+            "text": "專有名詞的所有格形式，GOP 代表大老黨（共和黨簡稱），'s 不拆開。",
             "category": "其他"
           },
           {
-            "word": "redistricting",
-            "text": "動名詞作修飾語，指「重新劃分選區」。",
-            "category": "其他"
+            "word": "efforts",
+            "text": "efforts 這裡使用複數型態，指多次或多方面的努力與嘗試。",
+            "category": "單複數"
           }
         ]
       }
@@ -83,7 +93,7 @@
         "theme": "今日新聞",
         "sourceEn": "Vance tells business leaders ‘era of globalism is over’ ahead of G20 summit",
         "sourceUrl": "https://edition.cnn.com/2026/12/12/politics/vance-declares-era-of-globalism-is-over-ahead-of-g20-summit",
-        "zh": "萬斯在二十國集團峰會前向企業領袖表示「全球化時代已經結束」",
+        "zh": "萬斯在二十國集團峰會前向商業領袖表示「全球化時代已經結束」",
         "accepted": [
           [
             "Vance",
@@ -103,41 +113,46 @@
         ],
         "distractors": [
           "told",
-          "telling",
           "leader",
           "are",
-          "behind"
+          "behind",
+          "an"
         ],
         "notes": [
           {
             "word": "tells",
-            "text": "新聞標題常使用現在簡單式來報導近期發生的事件，增加即時感。",
+            "text": "新聞標題常用第三人稱單數現在式（tells）來報導最近發生的言語或事件，增添即時感。",
             "category": "時態"
           },
           {
             "word": "leaders",
-            "text": "複數名詞，指多位「商業領袖」。",
+            "text": "指多位商業領袖，名詞使用複數形 leaders。",
             "category": "單複數"
           },
           {
+            "word": "‘era",
+            "text": "單引號開頭標記直接引語的起始，不可與單字拆開。",
+            "category": "其他"
+          },
+          {
             "word": "of",
-            "text": "介係詞，用於表示所屬關係（全球化的時代）。",
+            "text": "介係詞 of 表示所屬關係，「globalism（全球化）」的「era（時代）」。",
             "category": "介係詞"
           },
           {
             "word": "is",
-            "text": "單數主詞 era（時代）對應的單數連繫動詞。",
-            "category": "單複數"
+            "text": "引語內部的主詞 era 為單數，配合現在式動詞 is。",
+            "category": "時態"
+          },
+          {
+            "word": "over’",
+            "text": "over 作形容詞表示「結束的」，結尾單引號不可拆離。",
+            "category": "其他"
           },
           {
             "word": "ahead",
-            "text": "與 of 連用組成複合介係詞「ahead of」，意為「在……之前」。",
+            "text": "與 of 連用形成介係詞片語「ahead of」，意為「在……之前」。",
             "category": "介係詞"
-          },
-          {
-            "word": "summit",
-            "text": "名詞，指「高峰會」或「頂峰」。新聞標題中常省去冠詞 a/the。",
-            "category": "冠詞"
           }
         ]
       }
@@ -149,7 +164,7 @@
         "theme": "今日新聞",
         "sourceEn": "The biggest rebuke in recent US history followed the most amazing comeback",
         "sourceUrl": "https://edition.cnn.com/2026/12/12/politics/trump-base-rural-america-john-king-q-and-a",
-        "zh": "美國近代歷史上最大的斥責，緊接著最令人驚歎的回歸之後",
+        "zh": "美國近年歷史上最嚴厲的非難，緊接著最令人驚嘆的反彈復出之後出現",
         "accepted": [
           [
             "The",
@@ -167,41 +182,46 @@
           ]
         ],
         "distractors": [
+          "A",
           "bigger",
-          "following",
           "follows",
           "more",
-          "a"
+          "in"
         ],
         "notes": [
           {
             "word": "The",
-            "text": "定冠詞，用於最高級形容詞（biggest）之前。",
+            "text": "定冠詞 The 用於最高級形容詞（biggest）之前，指特定的對象。",
             "category": "冠詞"
           },
           {
             "word": "biggest",
-            "text": "形容詞 big 的最高級形式，修飾名詞 rebuke（斥責）。",
+            "text": "big 的最高級，表示「最大的、最嚴重的」。",
             "category": "其他"
           },
           {
             "word": "in",
-            "text": "介係詞，用於表示範圍「在……之中（歷史中）」。",
+            "text": "介係詞 in 用於表示範圍或時間區段（in recent US history）。",
             "category": "介係詞"
           },
           {
             "word": "followed",
-            "text": "動詞過去式，意為「緊接著……發生」或「跟隨」。",
+            "text": "動詞過去式 followed 表示「跟隨在……之後發生」。",
             "category": "時態"
           },
           {
             "word": "the",
-            "text": "定冠詞，修飾特定名詞詞組 the most amazing comeback。",
+            "text": "定冠詞 the 修飾帶有最高級（most amazing）的專指名詞 comeback。",
             "category": "冠詞"
           },
           {
             "word": "most",
-            "text": "副詞，用於三音節以上形容詞（amazing）前面構成最高級。",
+            "text": "多音節形容詞（amazing）的最高級構成方式，前面加 most。",
+            "category": "其他"
+          },
+          {
+            "word": "amazing",
+            "text": "現在分詞轉形容詞，修飾事物表示「令人驚嘆的」。",
             "category": "其他"
           }
         ]
@@ -214,7 +234,7 @@
         "theme": "今日新聞",
         "sourceEn": "Pelosi on whether America is ready for a woman president in 2028",
         "sourceUrl": "https://edition.cnn.com/2026/12/12/politics/video/pelosi-on-whether-america-is-ready-for-a-woman-president-digvid-vrtc",
-        "zh": "裴洛西談美國是否準備好在 2028 年迎來一位女總統",
+        "zh": "佩洛西談美國是否準備好在 2028 年迎接女性總統",
         "accepted": [
           [
             "Pelosi",
@@ -234,44 +254,44 @@
         "distractors": [
           "if",
           "are",
-          "an",
-          "women",
-          "at"
+          "the",
+          "at",
+          "women"
         ],
         "notes": [
           {
             "word": "on",
-            "text": "介係詞，在標題中常代表「關於 / 論及……」。",
+            "text": "新聞標題中常用介係詞 on 簡略表達「發表關於……的看法/評論」。",
             "category": "介係詞"
           },
           {
             "word": "whether",
-            "text": "連接詞，引導賓語從句或介係詞補語從句，意為「是否」。",
+            "text": "連接詞 whether 引導名詞子句，表示「是否」。",
             "category": "其他"
           },
           {
             "word": "is",
-            "text": "單數動詞，配合專有名詞/國家名稱 America 作單數主詞。",
-            "category": "單複數"
+            "text": "America 為專有名詞單數，動詞使用單數形 is。",
+            "category": "時態"
+          },
+          {
+            "word": "ready",
+            "text": "形容詞片語 be ready for 表示「為……做好準備」。",
+            "category": "其他"
           },
           {
             "word": "for",
-            "text": "形容詞片語 be ready for 中的介係詞，接準備的對象。",
+            "text": "介係詞 for 接準備的對象（a woman president）。",
             "category": "介係詞"
           },
           {
             "word": "a",
-            "text": "不定冠詞，修飾可數單數名詞詞組 woman president。",
+            "text": "不定冠詞 a 用於單數可數名詞（woman president）前，表泛指。",
             "category": "冠詞"
           },
           {
-            "word": "woman",
-            "text": "名詞作修飾語（名詞轉形容詞使用），修飾 president，不可用複數 women。",
-            "category": "單複數"
-          },
-          {
             "word": "in",
-            "text": "時間介係詞，用於年份（2028）之前。",
+            "text": "介係詞 in 用於年份（in 2028）之前。",
             "category": "介係詞"
           }
         ]
@@ -305,38 +325,43 @@
           "is",
           "ravaged",
           "a",
-          "are",
-          "got"
+          "get",
+          "start"
         ],
         "notes": [
           {
             "word": "Cyberattacks",
-            "text": "複數主詞「網路攻擊」，對應複數動詞 are。",
+            "text": "複數名詞作主詞，指持續進行的多起網路攻擊事件。",
             "category": "單複數"
           },
           {
             "word": "are",
-            "text": "現在進行式的助動詞，與 ravaging 搭配。",
+            "text": "搭配複數主詞 Cyberattacks 的現在進行式 Be 動詞。",
             "category": "時態"
           },
           {
             "word": "ravaging",
-            "text": "現在分詞，意為「毀壞、肆虐」，形成現在進行式表示目前正在發生的狀態。",
+            "text": "are ravaging 構成現在進行式，強調當前正在進行並持續破壞的動作。",
             "category": "時態"
           },
           {
             "word": "the",
-            "text": "定冠詞，用於獨一無二的事物（world）。",
+            "text": "定冠詞 the 修飾世界上獨一無二的事物（the world）。",
             "category": "冠詞"
           },
           {
+            "word": ".",
+            "text": "英文句號單獨作為一個標點符號圖樣，不可省略。",
+            "category": "其他"
+          },
+          {
             "word": "is",
-            "text": "單數連繫動詞，主詞為不可數/單數概念名詞 AI。",
-            "category": "單複數"
+            "text": "不可數名詞 / 抽象概念 AI 做主詞，搭配單數動詞 is。",
+            "category": "時態"
           },
           {
             "word": "getting",
-            "text": "連繫動詞 get 的現在分詞，片語 get started 表示「開始」。",
+            "text": "get started 為常見片語，getting 構成進行式表示「正在啟動/剛要開始」。",
             "category": "時態"
           }
         ]
@@ -349,7 +374,7 @@
         "theme": "今日新聞",
         "sourceEn": "In AI-powered cyberattacks, it’s all about speed",
         "sourceUrl": "https://edition.cnn.com/2026/12/12/us/ai-cyberattacks-hacking-tools-crime",
-        "zh": "在人工智慧驅動的網路攻擊中，速度才是一切",
+        "zh": "在人工智慧驅動的網路攻擊中，關鍵完全在於速度",
         "accepted": [
           [
             "In",
@@ -364,40 +389,40 @@
         ],
         "distractors": [
           "On",
-          "its",
-          "are",
-          "around",
-          "speeds"
+          "cyberattack",
+          "it",
+          "is",
+          "with"
         ],
         "notes": [
           {
             "word": "In",
-            "text": "介係詞，用於表示「在……領域/情境中」。",
+            "text": "介係詞 In 用於引導情境或領域（在 AI 驅動的網路攻擊中）。",
             "category": "介係詞"
           },
           {
-            "word": "AI-powered",
-            "text": "複合形容詞，由名詞與過去分詞組合而成，意為「由 AI 驅動的」。",
-            "category": "其他"
-          },
-          {
             "word": "cyberattacks",
-            "text": "複數名詞，泛指多起或各種網路攻擊行動。",
+            "text": "名詞複數型，泛指此類型的多種攻擊行動。",
             "category": "單複數"
           },
           {
+            "word": ",",
+            "text": "介係詞片語置於句首時，後方搭配逗號與主要子句分隔。",
+            "category": "其他"
+          },
+          {
             "word": "it’s",
-            "text": "it is 的縮寫形式。片語 it's all about... 意為「重點全在於……」。",
+            "text": "it is 的縮寫形式，作為獨立圖樣卡片，不能將撇號拆分。",
             "category": "其他"
           },
           {
             "word": "about",
-            "text": "介係詞，在片語 be about 中表示主題或核心焦點。",
+            "text": "be all about 複合片語，意為「全都在於…… / 核心在於……」。",
             "category": "介係詞"
           },
           {
             "word": "speed",
-            "text": "抽象名詞「速度」，此處作為不可數名詞使用。",
+            "text": "speed 為不可數名詞，指「速度」。",
             "category": "單複數"
           }
         ]
@@ -410,7 +435,7 @@
         "theme": "今日新聞",
         "sourceEn": "Every weekend, thousands of Israelis grieved the hostages in Gaza. Now they’re celebrating",
         "sourceUrl": "https://edition.cnn.com/2026/12/12/middleeast/israel-hostages-square-eisenkot-celebrations-latam-intl",
-        "zh": "每個週末，數千名以色列人為加薩的人質哀悼。現在他們正在慶祝",
+        "zh": "每個週末，數以千計的以色列人都在為加薩的人質哀悼。現在他們正在慶祝",
         "accepted": [
           [
             "Every",
@@ -431,46 +456,51 @@
           ]
         ],
         "distractors": [
-          "grieves",
-          "grieving",
-          "their",
-          "celebrated",
-          "thousand"
+          "weekends",
+          "thousand",
+          "grieve",
+          "they",
+          "are"
         ],
         "notes": [
           {
             "word": "Every",
-            "text": "限定詞，後接單數時間名詞 weekend。",
+            "text": "Every 後面接單數時間名詞（weekend），表示「每……」。",
             "category": "單複數"
           },
           {
             "word": "thousands",
-            "text": "數詞複數表示模糊的大數量，固定結構為 thousands of + 複數名詞。",
+            "text": "thousands of 是固定複數片語，表示「數以千計的」。",
             "category": "單複數"
           },
           {
             "word": "grieved",
-            "text": "動詞過去式，描述過去一段時間內重複發生的哀悼動作。",
+            "text": "動詞過去式 grieved，敘述過去一段時間內重複發生的哀悼動作。",
             "category": "時態"
           },
           {
             "word": "the",
-            "text": "定冠詞，特指那些被扣押在加薩的人質。",
+            "text": "定冠詞 the 特指那些被扣押在加薩的人質。",
             "category": "冠詞"
           },
           {
+            "word": "hostages",
+            "text": "可數名詞複數型 hostages（人質）。",
+            "category": "單複數"
+          },
+          {
             "word": "in",
-            "text": "地點介係詞，用於較大的地理區域或城市（Gaza）。",
+            "text": "介係詞 in 後接地理位置名詞 Gaza（加薩）。",
             "category": "介係詞"
           },
           {
             "word": "they’re",
-            "text": "they are 之縮寫，主詞 they 代替前述的 Israelis。",
+            "text": "they are 的縮寫形式，單一圖樣，包含主詞與 Be 動詞。",
             "category": "其他"
           },
           {
             "word": "celebrating",
-            "text": "現在分詞，與 are (they’re) 搭配組成現在進行式，對比之前的 grieved。",
+            "text": "they’re celebrating 構成現在進行式，對比過去的 grieved，強調當下的慶祝行為。",
             "category": "時態"
           }
         ]
@@ -483,7 +513,7 @@
         "theme": "今日新聞",
         "sourceEn": "Israelis rally to support new Eisenkot government",
         "sourceUrl": "https://edition.cnn.com/2026/12/12/world/video/israelis-rally-to-support-new-eisenkot-government-vrtc",
-        "zh": "以色列人集會支持新成立的艾森科特政府",
+        "zh": "以色列人集會支持新的艾森科特政府",
         "accepted": [
           [
             "Israelis",
@@ -498,40 +528,40 @@
         "distractors": [
           "rallies",
           "rallied",
-          "supporting",
           "for",
+          "supported",
           "a"
         ],
         "notes": [
           {
             "word": "Israelis",
-            "text": "複數專有名詞，指「以色列人民/群眾」。",
+            "text": "複數名詞作主詞，指「以色列人們」。",
             "category": "單複數"
           },
           {
             "word": "rally",
-            "text": "動詞，新聞標題用現在簡單式 rally 代表「集結、挺身支持」。",
+            "text": "新聞標題用一般現在式 rally（集結/團結），表示最近發生的動態。",
             "category": "時態"
           },
           {
             "word": "to",
-            "text": "不定詞符號 to + 動詞原形 support，表示目的（為了支持……）。",
+            "text": "不定詞符號 to 接原形動詞 support，表示目的（為了支持……）。",
             "category": "其他"
           },
           {
             "word": "support",
-            "text": "原形動詞，接在不定詞 to 後面。",
+            "text": "原形動詞 support，跟隨在不定詞 to 之後。",
             "category": "時態"
           },
           {
             "word": "new",
-            "text": "形容詞，修飾後方的專有名詞政府名稱。",
+            "text": "形容詞修飾後面的名詞政府（government）。",
             "category": "其他"
           },
           {
             "word": "government",
-            "text": "名詞「政府」。新聞標題中省略了限定詞 a/the。",
-            "category": "冠詞"
+            "text": "名詞，指政府當局。",
+            "category": "其他"
           }
         ]
       }
@@ -543,7 +573,7 @@
         "theme": "今日新聞",
         "sourceEn": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
         "sourceUrl": "https://edition.cnn.com/2026/12/13/politics/trump-golf-course-renovation-preliminary-injunction-hnk",
-        "zh": "法官叫停川普華盛頓高爾夫球場的翻修計畫，這是對該總統華府改造工程的最新打擊",
+        "zh": "法官阻止特朗普在華盛頓特區的高爾夫球場改造計畫，這是該總統華盛頓整修計畫的最新挫折",
         "accepted": [
           [
             "Judge",
@@ -566,45 +596,50 @@
         ],
         "distractors": [
           "blocked",
-          "blocking",
-          "Trumps",
-          "on",
-          "presidents"
+          "block",
+          "at",
+          "a",
+          "setbacks"
         ],
         "notes": [
           {
-            "word": "Judge",
-            "text": "新聞標題常省略單數可數名詞前的冠詞（A judge）。",
-            "category": "冠詞"
-          },
-          {
             "word": "blocks",
-            "text": "現在簡單式第三人稱單數動詞，意為「阻擋、凍結」。",
+            "text": "新聞標題省略主詞冠詞，並用第三人稱單數現在式動詞 blocks 表示剛發生的裁決。",
             "category": "時態"
           },
           {
             "word": "Trump’s",
-            "text": "專有名詞所有格標記 ’s 附著於名字後，視為單一標籤。",
+            "text": "專有名詞所有格，'s 不拆開。",
+            "category": "其他"
+          },
+          {
+            "word": "redo",
+            "text": "在此作名詞使用，指「重新改造 / 改建」。",
             "category": "其他"
           },
           {
             "word": "in",
-            "text": "介係詞，構成介係詞短語 in latest setback 作為補充說明。",
+            "text": "介係詞 in 用於表示同位語或情境關係（作為……中的一部份）。",
             "category": "介係詞"
           },
           {
+            "word": "setback",
+            "text": "可數名詞單數，指「挫折、阻礙」。",
+            "category": "單複數"
+          },
+          {
             "word": "for",
-            "text": "介係詞，表示「對……而言」或對象目標。",
+            "text": "介係詞 for 表示「對於……來說」。",
             "category": "介係詞"
           },
           {
             "word": "the",
-            "text": "定冠詞，修飾特定的職位與人（the president’s）。",
+            "text": "定冠詞 the 特指「這位總統的（the president’s）」。",
             "category": "冠詞"
           },
           {
             "word": "president’s",
-            "text": "普通名詞所有格，修飾後面的名詞 revamp。",
+            "text": "普通名詞單數所有格，'s 與字身不可拆分。",
             "category": "其他"
           }
         ]
@@ -617,7 +652,7 @@
         "theme": "今日新聞",
         "sourceEn": "Travis Kelce fuels Taylor Swift pregnancy buzz with Instagram comment",
         "sourceUrl": "https://edition.cnn.com/2026/12/12/entertainment/travis-kelce-taylor-swift-pregnancy-rumors",
-        "zh": "崔維斯·凱爾西以 Instagram 留言引發泰勒絲懷孕的熱議",
+        "zh": "特拉維斯·凱爾斯在 Instagram 上的留言引發了泰勒·絲威夫特懷孕傳聞",
         "accepted": [
           [
             "Travis",
@@ -637,33 +672,33 @@
           "fueled",
           "by",
           "comments",
-          "pregnant"
+          "the"
         ],
         "notes": [
           {
             "word": "fuels",
-            "text": "現在簡單式單數動詞，字面為「加油、添加燃料」，引申為「助長、引發」。",
+            "text": "動詞 fuel 本義為「加燃料」，引申為「激化/助長/引發」，標題用現在式 fuels。",
             "category": "時態"
           },
           {
             "word": "pregnancy",
-            "text": "名詞作定語，修飾 buzz，意為「懷孕傳聞/熱議」。",
+            "text": "名詞作修飾語（名詞轉形容詞），修飾後方的 buzz（懷孕熱議/傳聞）。",
             "category": "其他"
           },
           {
             "word": "buzz",
-            "text": "名詞，指「討論、謠言、熱議」，此處作不可數/集合概念使用。",
-            "category": "其他"
+            "text": "不可數/集合名詞，指「傳言、熱烈討論」。",
+            "category": "單複數"
           },
           {
             "word": "with",
-            "text": "介係詞，表示工具或手段，「透過、使用（某留言）」。",
+            "text": "介係詞 with 表示工具或手段（藉由/透過……）。",
             "category": "介係詞"
           },
           {
             "word": "comment",
-            "text": "名詞「留言、評論」。標題中省略了不定冠詞 an。",
-            "category": "冠詞"
+            "text": "單數名詞，指特定的「留言/評論」。",
+            "category": "單複數"
           }
         ]
       }
@@ -705,37 +740,42 @@
         "notes": [
           {
             "word": "can’t",
-            "text": "情態助動詞 can 的否定縮寫，後接原形動詞 say。",
-            "category": "時態"
-          },
-          {
-            "word": "say",
-            "text": "原形動詞，片語 say no to 表示「拒絕……」。",
+            "text": "情態助動詞 can 的否定縮寫 can't，作為整體圖樣。",
             "category": "其他"
           },
           {
+            "word": "say",
+            "text": "助動詞 can’t 後面接原形動詞 say。",
+            "category": "時態"
+          },
+          {
             "word": "to",
-            "text": "介係詞，與 say no 搭配，後接被拒絕的對象或事物。",
+            "text": "say no to... 為固定搭配，介係詞 to 引導對象。",
             "category": "介係詞"
           },
           {
             "word": "a",
-            "text": "不定冠詞，修飾可數片語 ‘cup of tea’。",
+            "text": "不定冠詞 a 用於單數可數名詞片語 a cup of tea 前。",
             "category": "冠詞"
           },
           {
-            "word": "of",
-            "text": "介係詞，用於數量單位片語 a cup of...（一杯……）。",
-            "category": "介係詞"
+            "word": "‘cup",
+            "text": "包含前置單引號的單字圖樣，標示隱喻或特定用語。",
+            "category": "其他"
+          },
+          {
+            "word": "tea’",
+            "text": "包含後置單引號的單字圖樣。",
+            "category": "其他"
           },
           {
             "word": "with",
-            "text": "介係詞，表示「與……一起（喝茶）」。",
+            "text": "介係詞 with 表示「與……一起」。",
             "category": "介係詞"
           },
           {
             "word": "in",
-            "text": "介係詞，用於國家或大型地理區域之前（in China）。",
+            "text": "介係詞 in 用於國家等大地理範圍（in China）。",
             "category": "介係詞"
           }
         ]
@@ -766,7 +806,7 @@
           ]
         ],
         "distractors": [
-          "was",
+          "is",
           "awards",
           "before",
           "seasons",
@@ -775,32 +815,27 @@
         "notes": [
           {
             "word": "awarded",
-            "text": "過去分詞在新聞標題中常獨立使用，省略助動詞 is/was，表被動語態（被授予）。",
+            "text": "新聞標題常省略 Be 動詞（is/was），直接用過去分詞 awarded 表示被動語態（被授予）。",
             "category": "時態"
           },
           {
-            "word": "Trophy",
-            "text": "專有名詞海斯曼獎（Heisman Trophy）的一部分，標題省去了定冠詞 the。",
-            "category": "冠詞"
-          },
-          {
             "word": "after",
-            "text": "介係詞，表示時間上的「在……之後」。",
+            "text": "介係詞 after 表示時間上的「在……之後」。",
             "category": "介係詞"
           },
           {
             "word": "record-breaking",
-            "text": "複合形容詞，由「名詞+現在分詞」構成，意為「打破紀錄的」。",
+            "text": "複合形容詞，修飾單數名詞 season，意為「打破紀錄的」。",
             "category": "其他"
           },
           {
             "word": "season",
-            "text": "單數名詞「賽季」，標題中省略了限定詞 a 或 his。",
-            "category": "冠詞"
+            "text": "單數名詞，指一個體育「賽季」。",
+            "category": "單複數"
           },
           {
             "word": "for",
-            "text": "介係詞，表示所效力的團隊或機構（為俄亥俄州立大學效力）。",
+            "text": "介係詞 for 表示效力的隊伍或學校（代表俄亥俄州立大學）。",
             "category": "介係詞"
           }
         ]
