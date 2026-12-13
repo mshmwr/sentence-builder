@@ -1,631 +1,806 @@
 {
-  "date": "2026-12-10",
-  "fetchedAt": "2026-12-10T08:46:43.522Z",
+  "date": "2026-12-13",
+  "fetchedAt": "2026-12-13T08:23:46.012Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "Netanyahu’s opponents prepare for crucial vote that will decide his fate",
-      "url": "https://edition.cnn.com/2026/12/09/middleeast/netanyahu-eisenkot-knesset-confidence-vote-latam-intl",
+      "en": "Republicans will win two Louisiana House seats, delivering rare victory for GOP’s redistricting efforts",
+      "url": "https://edition.cnn.com/2026/12/12/politics/louisiana-house-runoffs",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Netanyahu’s opponents prepare for crucial vote that will decide his fate",
-        "sourceUrl": "https://edition.cnn.com/2026/12/09/middleeast/netanyahu-eisenkot-knesset-confidence-vote-latam-intl",
-        "zh": "納坦雅胡的對手正為將決定其命運的關鍵投票做準備",
+        "sourceEn": "Republicans will win two Louisiana House seats, delivering rare victory for GOP’s redistricting efforts",
+        "sourceUrl": "https://edition.cnn.com/2026/12/12/politics/louisiana-house-runoffs",
+        "zh": "共和黨人將贏得路易斯安那州的兩個眾議院席位，為共和黨的重劃選區工作帶來罕見的勝利",
         "accepted": [
           [
-            "Netanyahu’s",
-            "opponents",
-            "prepare",
-            "for",
-            "crucial",
-            "vote",
-            "that",
+            "Republicans",
             "will",
-            "decide",
-            "his",
-            "fate"
+            "win",
+            "two",
+            "Louisiana",
+            "House",
+            "seats",
+            ",",
+            "delivering",
+            "rare",
+            "victory",
+            "for",
+            "GOP’s",
+            "redistricting",
+            "efforts"
           ]
         ],
         "distractors": [
-          "Netanyahu",
-          "prepares",
-          "decides",
-          "crucially"
+          "delivers",
+          "delivered",
+          "won",
+          "seat",
+          "effort"
         ],
         "notes": [
           {
-            "word": "Netanyahu’s",
-            "text": "使用所有格表示納坦雅胡的對手。",
-            "category": "其他"
-          },
-          {
-            "word": "opponents",
-            "text": "複數名詞，因此動詞用原形 prepare。",
+            "word": "Republicans",
+            "text": "名詞複數型，指「共和黨人」。",
             "category": "單複數"
           },
           {
-            "word": "will decide",
-            "text": "使用未來式表達將要發生的事。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Israel’s parliament repeals key part of Netanyahu’s judicial overhaul",
-      "url": "https://edition.cnn.com/2026/12/09/middleeast/israel-netanyahu-judicial-repeal-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Israel’s parliament repeals key part of Netanyahu’s judicial overhaul",
-        "sourceUrl": "https://edition.cnn.com/2026/12/09/middleeast/israel-netanyahu-judicial-repeal-intl",
-        "zh": "以色列國會廢除納坦雅胡司法改革的核心部分",
-        "accepted": [
-          [
-            "Israel’s",
-            "parliament",
-            "repeals",
-            "key",
-            "part",
-            "of",
-            "Netanyahu’s",
-            "judicial",
-            "overhaul"
-          ]
-        ],
-        "distractors": [
-          "repeal",
-          "repealed",
-          "keyly",
-          "parts"
-        ],
-        "notes": [
-          {
-            "word": "Israel’s",
-            "text": "國家名稱的所有格形式。",
-            "category": "其他"
-          },
-          {
-            "word": "repeals",
-            "text": "新聞標題常用現在式表示過去發生的事件或現狀。",
+            "word": "will",
+            "text": "助動詞表示將來時態，後面接原形動詞 win。",
             "category": "時態"
           },
           {
-            "word": "of",
-            "text": "使用介係詞連接核心與司法改革。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "‘Every year is harder’: Intense Russian strikes have changed the calculus for Kyiv residents",
-      "url": "https://edition.cnn.com/2026/12/10/europe/ukraine-kyiv-russia-drones-strikes-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "‘Every year is harder’: Intense Russian strikes have changed the calculus for Kyiv residents",
-        "sourceUrl": "https://edition.cnn.com/2026/12/10/europe/ukraine-kyiv-russia-drones-strikes-intl",
-        "zh": "「一年比一年艱難」：密集的俄羅斯空襲改變了基輔居民的算計",
-        "accepted": [
-          [
-            "‘",
-            "Every",
-            "year",
-            "is",
-            "harder",
-            "’",
-            ":",
-            "Intense",
-            "Russian",
-            "strikes",
-            "have",
-            "changed",
-            "the",
-            "calculus",
-            "for",
-            "Kyiv",
-            "residents"
-          ]
-        ],
-        "distractors": [
-          "was",
-          "hardest",
-          "has",
-          "a",
-          "an"
-        ],
-        "notes": [
-          {
-            "word": "is",
-            "text": "be 動詞用現在式配合 Every year。",
-            "category": "時態"
+            "word": "seats",
+            "text": "席位，前面有數量詞 two，故使用複數型態。新聞標題常省略限定詞修飾。",
+            "category": "單複數"
           },
           {
-            "word": "harder",
-            "text": "使用形容詞比較級表示「更艱難」。",
-            "category": "其他"
-          },
-          {
-            "word": "have changed",
-            "text": "現在完成式表示過去動作對現在造成的影響。",
+            "word": "delivering",
+            "text": "現在分詞短語作伴隨狀語（分詞構句），修飾前半句所帶來的結果。",
             "category": "時態"
           },
           {
             "word": "for",
-            "text": "介係詞表示「對於……而言」。",
+            "text": "介係詞，表示「對……而言」或「為了……」。",
             "category": "介係詞"
+          },
+          {
+            "word": "GOP’s",
+            "text": "GOP（Grand Old Party）為美國共和黨別稱，’s 為所有格標記，視為單一標籤。 ",
+            "category": "其他"
+          },
+          {
+            "word": "redistricting",
+            "text": "動名詞作修飾語，指「重新劃分選區」。",
+            "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "Kash Patel made an unannounced visit to Russia, sources say, in a rare trip for an FBI director",
-      "url": "https://edition.cnn.com/2026/12/09/politics/kash-patel-russia-visit",
+      "en": "Vance tells business leaders ‘era of globalism is over’ ahead of G20 summit",
+      "url": "https://edition.cnn.com/2026/12/12/politics/vance-declares-era-of-globalism-is-over-ahead-of-g20-summit",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Kash Patel made an unannounced visit to Russia, sources say, in a rare trip for an FBI director",
-        "sourceUrl": "https://edition.cnn.com/2026/12/09/politics/kash-patel-russia-visit",
-        "zh": "消息人士稱，凱許·巴特爾對俄羅斯進行了未預告的訪問，這對聯邦調查局局長來說是一趟罕見的行程",
+        "sourceEn": "Vance tells business leaders ‘era of globalism is over’ ahead of G20 summit",
+        "sourceUrl": "https://edition.cnn.com/2026/12/12/politics/vance-declares-era-of-globalism-is-over-ahead-of-g20-summit",
+        "zh": "萬斯在二十國集團峰會前向企業領袖表示「全球化時代已經結束」",
         "accepted": [
           [
-            "Kash",
-            "Patel",
-            "made",
-            "an",
-            "unannounced",
-            "visit",
-            "to",
-            "Russia",
-            ",",
-            "sources",
-            "say",
-            ",",
-            "in",
-            "a",
-            "rare",
-            "trip",
-            "for",
-            "an",
-            "FBI",
-            "director"
+            "Vance",
+            "tells",
+            "business",
+            "leaders",
+            "‘era",
+            "of",
+            "globalism",
+            "is",
+            "over’",
+            "ahead",
+            "of",
+            "G20",
+            "summit"
           ]
         ],
         "distractors": [
-          "make",
-          "making",
-          "a",
-          "to",
-          "the"
+          "told",
+          "telling",
+          "leader",
+          "are",
+          "behind"
         ],
         "notes": [
           {
-            "word": "made",
-            "text": "過去式動詞，表示進行了訪問（make a visit）。",
+            "word": "tells",
+            "text": "新聞標題常使用現在簡單式來報導近期發生的事件，增加即時感。",
             "category": "時態"
           },
           {
-            "word": "an",
-            "text": "unannounced 以母音音素開頭，使用不定冠詞 an。",
-            "category": "冠詞"
-          },
-          {
-            "word": "to",
-            "text": "介係詞表示前往某地。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Russian strike on shopping center in northern Ukraine kills one, injures more than 30",
-      "url": "https://edition.cnn.com/2026/12/10/politics/video/russian-strike-on-shopping-center-in-northern-ukraine-kills-one-injures-more-than-30-digvid",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Russian strike on shopping center in northern Ukraine kills one, injures more than 30",
-        "sourceUrl": "https://edition.cnn.com/2026/12/10/politics/video/russian-strike-on-shopping-center-in-northern-ukraine-kills-one-injures-more-than-30-digvid",
-        "zh": "俄羅斯對烏克蘭北部購物中心的攻擊造成一人死亡、30多人受傷",
-        "accepted": [
-          [
-            "Russian",
-            "strike",
-            "on",
-            "shopping",
-            "center",
-            "in",
-            "northern",
-            "Ukraine",
-            "kills",
-            "one",
-            ",",
-            "injures",
-            "more",
-            "than",
-            "30"
-          ]
-        ],
-        "distractors": [
-          "kill",
-          "injured",
-          "in",
-          "at",
-          "many"
-        ],
-        "notes": [
-          {
-            "word": "kills",
-            "text": "單數主語 strike 搭配第三人稱單數動詞。",
+            "word": "leaders",
+            "text": "複數名詞，指多位「商業領袖」。",
             "category": "單複數"
           },
           {
-            "word": "on",
-            "text": "介係詞指針對特定目標或地點的攻擊。",
+            "word": "of",
+            "text": "介係詞，用於表示所屬關係（全球化的時代）。",
             "category": "介係詞"
           },
           {
-            "word": "than",
-            "text": "more than 表示「超過……」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Thune takes key step toward averting government shutdown with House short-term funding extension",
-      "url": "https://edition.cnn.com/2026/12/09/politics/republican-strategy-government-shutdown",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Thune takes key step toward averting government shutdown with House short-term funding extension",
-        "sourceUrl": "https://edition.cnn.com/2026/12/09/politics/republican-strategy-government-shutdown",
-        "zh": "隨著眾議院延長短期撥款，舒恩採取關鍵一步以避免政府關門",
-        "accepted": [
-          [
-            "Thune",
-            "takes",
-            "key",
-            "step",
-            "toward",
-            "averting",
-            "government",
-            "shutdown",
-            "with",
-            "House",
-            "short-term",
-            "funding",
-            "extension"
-          ]
-        ],
-        "distractors": [
-          "take",
-          "avert",
-          "towards",
-          "the"
-        ],
-        "notes": [
-          {
-            "word": "takes",
-            "text": "第三人稱單數現在式動詞。",
-            "category": "時態"
+            "word": "is",
+            "text": "單數主詞 era（時代）對應的單數連繫動詞。",
+            "category": "單複數"
           },
           {
-            "word": "toward",
-            "text": "介係詞表示朝向或為了達成某事。",
+            "word": "ahead",
+            "text": "與 of 連用組成複合介係詞「ahead of」，意為「在……之前」。",
             "category": "介係詞"
           },
           {
-            "word": "averting",
-            "text": "介係詞 toward 後面接動名詞。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Will the government shut down? What to know as funding deadline looms",
-      "url": "https://edition.cnn.com/2026/12/09/politics/government-shutdown-funding-deal-republicans",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Will the government shut down? What to know as funding deadline looms",
-        "sourceUrl": "https://edition.cnn.com/2026/12/09/politics/government-shutdown-funding-deal-republicans",
-        "zh": "政府會關門嗎？隨著資金期限逼近，你需要知道的事",
-        "accepted": [
-          [
-            "Will",
-            "the",
-            "government",
-            "shut",
-            "down",
-            "?",
-            "What",
-            "to",
-            "know",
-            "as",
-            "funding",
-            "deadline",
-            "looms"
-          ]
-        ],
-        "distractors": [
-          "Would",
-          "shuts",
-          "a",
-          "loom"
-        ],
-        "notes": [
-          {
-            "word": "Will",
-            "text": "助動詞表未來意圖或猜測。",
-            "category": "時態"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞用以特指特定政府。",
+            "word": "summit",
+            "text": "名詞，指「高峰會」或「頂峰」。新聞標題中常省去冠詞 a/the。",
             "category": "冠詞"
-          },
-          {
-            "word": "as",
-            "text": "連接詞表示「隨著」時間逼近。",
-            "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "China showcases swarm drones and networked warfare in challenge to US superiority in Asia",
-      "url": "https://edition.cnn.com/2026/12/10/china/airshow-drones-tech-intl-hnk",
+      "en": "The biggest rebuke in recent US history followed the most amazing comeback",
+      "url": "https://edition.cnn.com/2026/12/12/politics/trump-base-rural-america-john-king-q-and-a",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "China showcases swarm drones and networked warfare in challenge to US superiority in Asia",
-        "sourceUrl": "https://edition.cnn.com/2026/12/10/china/airshow-drones-tech-intl-hnk",
-        "zh": "中國展示無人機蜂群與網路化作戰，挑戰美國在亞洲的優勢",
+        "sourceEn": "The biggest rebuke in recent US history followed the most amazing comeback",
+        "sourceUrl": "https://edition.cnn.com/2026/12/12/politics/trump-base-rural-america-john-king-q-and-a",
+        "zh": "美國近代歷史上最大的斥責，緊接著最令人驚歎的回歸之後",
         "accepted": [
           [
-            "China",
-            "showcases",
-            "swarm",
-            "drones",
-            "and",
-            "networked",
-            "warfare",
+            "The",
+            "biggest",
+            "rebuke",
             "in",
-            "challenge",
-            "to",
+            "recent",
             "US",
-            "superiority",
-            "in",
-            "Asia"
+            "history",
+            "followed",
+            "the",
+            "most",
+            "amazing",
+            "comeback"
           ]
         ],
         "distractors": [
-          "showcase",
-          "drone",
-          "to",
-          "at"
-        ],
-        "notes": [
-          {
-            "word": "showcases",
-            "text": "新聞標題現在式表示展示動作。",
-            "category": "時態"
-          },
-          {
-            "word": "drones",
-            "text": "複數名詞表示無人機群。",
-            "category": "單複數"
-          },
-          {
-            "word": "in",
-            "text": "介係詞表示在挑戰美國優勢的過程中。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Trump administration urges NYC to accept federal agents to secure subway as city beefs up security after fatal beating",
-      "url": "https://edition.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Trump administration urges NYC to accept federal agents to secure subway as city beefs up security after fatal beating",
-        "sourceUrl": "https://edition.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
-        "zh": "川普政府敦促紐約市接受聯邦探員以確保地鐵安全，因該市在致命毆打事件後正加強安保",
-        "accepted": [
-          [
-            "Trump",
-            "administration",
-            "urges",
-            "NYC",
-            "to",
-            "accept",
-            "federal",
-            "agents",
-            "to",
-            "secure",
-            "subway",
-            "as",
-            "city",
-            "beefs",
-            "up",
-            "security",
-            "after",
-            "fatal",
-            "beating"
-          ]
-        ],
-        "distractors": [
-          "urge",
-          "accepted",
-          "the",
+          "bigger",
+          "following",
+          "follows",
+          "more",
           "a"
         ],
         "notes": [
           {
-            "word": "urges",
-            "text": "單數政府主語搭配第三人稱單數動詞。",
-            "category": "單複數"
+            "word": "The",
+            "text": "定冠詞，用於最高級形容詞（biggest）之前。",
+            "category": "冠詞"
           },
           {
-            "word": "to accept",
-            "text": "urge sb. to do sth. 的句型結構。",
+            "word": "biggest",
+            "text": "形容詞 big 的最高級形式，修飾名詞 rebuke（斥責）。",
             "category": "其他"
           },
           {
-            "word": "after",
-            "text": "介係詞表示在……事件之後。",
+            "word": "in",
+            "text": "介係詞，用於表示範圍「在……之中（歷史中）」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "followed",
+            "text": "動詞過去式，意為「緊接著……發生」或「跟隨」。",
+            "category": "時態"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，修飾特定名詞詞組 the most amazing comeback。",
+            "category": "冠詞"
+          },
+          {
+            "word": "most",
+            "text": "副詞，用於三音節以上形容詞（amazing）前面構成最高級。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Pelosi on whether America is ready for a woman president in 2028",
+      "url": "https://edition.cnn.com/2026/12/12/politics/video/pelosi-on-whether-america-is-ready-for-a-woman-president-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Pelosi on whether America is ready for a woman president in 2028",
+        "sourceUrl": "https://edition.cnn.com/2026/12/12/politics/video/pelosi-on-whether-america-is-ready-for-a-woman-president-digvid-vrtc",
+        "zh": "裴洛西談美國是否準備好在 2028 年迎來一位女總統",
+        "accepted": [
+          [
+            "Pelosi",
+            "on",
+            "whether",
+            "America",
+            "is",
+            "ready",
+            "for",
+            "a",
+            "woman",
+            "president",
+            "in",
+            "2028"
+          ]
+        ],
+        "distractors": [
+          "if",
+          "are",
+          "an",
+          "women",
+          "at"
+        ],
+        "notes": [
+          {
+            "word": "on",
+            "text": "介係詞，在標題中常代表「關於 / 論及……」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "whether",
+            "text": "連接詞，引導賓語從句或介係詞補語從句，意為「是否」。",
+            "category": "其他"
+          },
+          {
+            "word": "is",
+            "text": "單數動詞，配合專有名詞/國家名稱 America 作單數主詞。",
+            "category": "單複數"
+          },
+          {
+            "word": "for",
+            "text": "形容詞片語 be ready for 中的介係詞，接準備的對象。",
+            "category": "介係詞"
+          },
+          {
+            "word": "a",
+            "text": "不定冠詞，修飾可數單數名詞詞組 woman president。",
+            "category": "冠詞"
+          },
+          {
+            "word": "woman",
+            "text": "名詞作修飾語（名詞轉形容詞使用），修飾 president，不可用複數 women。",
+            "category": "單複數"
+          },
+          {
+            "word": "in",
+            "text": "時間介係詞，用於年份（2028）之前。",
             "category": "介係詞"
           }
         ]
       }
     },
     {
-      "en": "The infamous Fyre Festival is making a comeback, a decade after massive fiasco",
-      "url": "https://edition.cnn.com/2026/12/10/entertainment/fyre-festival-comeback-fiji-intl-hnk",
+      "en": "Cyberattacks are ravaging the world. And AI is just getting started",
+      "url": "https://edition.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "The infamous Fyre Festival is making a comeback, a decade after massive fiasco",
-        "sourceUrl": "https://edition.cnn.com/2026/12/10/entertainment/fyre-festival-comeback-fiji-intl-hnk",
-        "zh": "惡名昭彰的荒謬音樂節在經歷巨大的慘敗十年後即將回歸",
+        "sourceEn": "Cyberattacks are ravaging the world. And AI is just getting started",
+        "sourceUrl": "https://edition.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
+        "zh": "網路攻擊正在肆虐全球。而人工智慧才剛剛開始",
         "accepted": [
           [
-            "The",
-            "infamous",
-            "Fyre",
-            "Festival",
+            "Cyberattacks",
+            "are",
+            "ravaging",
+            "the",
+            "world",
+            ".",
+            "And",
+            "AI",
             "is",
-            "making",
-            "a",
-            "comeback",
-            ",",
-            "a",
-            "decade",
-            "after",
-            "massive",
-            "fiasco"
+            "just",
+            "getting",
+            "started"
           ]
         ],
         "distractors": [
+          "is",
+          "ravaged",
+          "a",
           "are",
-          "make",
-          "the",
-          "an"
+          "got"
         ],
         "notes": [
           {
-            "word": "is making",
-            "text": "現在進行式表示正在回歸或即將發生。",
+            "word": "Cyberattacks",
+            "text": "複數主詞「網路攻擊」，對應複數動詞 are。",
+            "category": "單複數"
+          },
+          {
+            "word": "are",
+            "text": "現在進行式的助動詞，與 ravaging 搭配。",
             "category": "時態"
           },
           {
+            "word": "ravaging",
+            "text": "現在分詞，意為「毀壞、肆虐」，形成現在進行式表示目前正在發生的狀態。",
+            "category": "時態"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，用於獨一無二的事物（world）。",
+            "category": "冠詞"
+          },
+          {
+            "word": "is",
+            "text": "單數連繫動詞，主詞為不可數/單數概念名詞 AI。",
+            "category": "單複數"
+          },
+          {
+            "word": "getting",
+            "text": "連繫動詞 get 的現在分詞，片語 get started 表示「開始」。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "In AI-powered cyberattacks, it’s all about speed",
+      "url": "https://edition.cnn.com/2026/12/12/us/ai-cyberattacks-hacking-tools-crime",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "In AI-powered cyberattacks, it’s all about speed",
+        "sourceUrl": "https://edition.cnn.com/2026/12/12/us/ai-cyberattacks-hacking-tools-crime",
+        "zh": "在人工智慧驅動的網路攻擊中，速度才是一切",
+        "accepted": [
+          [
+            "In",
+            "AI-powered",
+            "cyberattacks",
+            ",",
+            "it’s",
+            "all",
+            "about",
+            "speed"
+          ]
+        ],
+        "distractors": [
+          "On",
+          "its",
+          "are",
+          "around",
+          "speeds"
+        ],
+        "notes": [
+          {
+            "word": "In",
+            "text": "介係詞，用於表示「在……領域/情境中」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "AI-powered",
+            "text": "複合形容詞，由名詞與過去分詞組合而成，意為「由 AI 驅動的」。",
+            "category": "其他"
+          },
+          {
+            "word": "cyberattacks",
+            "text": "複數名詞，泛指多起或各種網路攻擊行動。",
+            "category": "單複數"
+          },
+          {
+            "word": "it’s",
+            "text": "it is 的縮寫形式。片語 it's all about... 意為「重點全在於……」。",
+            "category": "其他"
+          },
+          {
+            "word": "about",
+            "text": "介係詞，在片語 be about 中表示主題或核心焦點。",
+            "category": "介係詞"
+          },
+          {
+            "word": "speed",
+            "text": "抽象名詞「速度」，此處作為不可數名詞使用。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Every weekend, thousands of Israelis grieved the hostages in Gaza. Now they’re celebrating",
+      "url": "https://edition.cnn.com/2026/12/12/middleeast/israel-hostages-square-eisenkot-celebrations-latam-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Every weekend, thousands of Israelis grieved the hostages in Gaza. Now they’re celebrating",
+        "sourceUrl": "https://edition.cnn.com/2026/12/12/middleeast/israel-hostages-square-eisenkot-celebrations-latam-intl",
+        "zh": "每個週末，數千名以色列人為加薩的人質哀悼。現在他們正在慶祝",
+        "accepted": [
+          [
+            "Every",
+            "weekend",
+            ",",
+            "thousands",
+            "of",
+            "Israelis",
+            "grieved",
+            "the",
+            "hostages",
+            "in",
+            "Gaza",
+            ".",
+            "Now",
+            "they’re",
+            "celebrating"
+          ]
+        ],
+        "distractors": [
+          "grieves",
+          "grieving",
+          "their",
+          "celebrated",
+          "thousand"
+        ],
+        "notes": [
+          {
+            "word": "Every",
+            "text": "限定詞，後接單數時間名詞 weekend。",
+            "category": "單複數"
+          },
+          {
+            "word": "thousands",
+            "text": "數詞複數表示模糊的大數量，固定結構為 thousands of + 複數名詞。",
+            "category": "單複數"
+          },
+          {
+            "word": "grieved",
+            "text": "動詞過去式，描述過去一段時間內重複發生的哀悼動作。",
+            "category": "時態"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，特指那些被扣押在加薩的人質。",
+            "category": "冠詞"
+          },
+          {
+            "word": "in",
+            "text": "地點介係詞，用於較大的地理區域或城市（Gaza）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "they’re",
+            "text": "they are 之縮寫，主詞 they 代替前述的 Israelis。",
+            "category": "其他"
+          },
+          {
+            "word": "celebrating",
+            "text": "現在分詞，與 are (they’re) 搭配組成現在進行式，對比之前的 grieved。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Israelis rally to support new Eisenkot government",
+      "url": "https://edition.cnn.com/2026/12/12/world/video/israelis-rally-to-support-new-eisenkot-government-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Israelis rally to support new Eisenkot government",
+        "sourceUrl": "https://edition.cnn.com/2026/12/12/world/video/israelis-rally-to-support-new-eisenkot-government-vrtc",
+        "zh": "以色列人集會支持新成立的艾森科特政府",
+        "accepted": [
+          [
+            "Israelis",
+            "rally",
+            "to",
+            "support",
+            "new",
+            "Eisenkot",
+            "government"
+          ]
+        ],
+        "distractors": [
+          "rallies",
+          "rallied",
+          "supporting",
+          "for",
+          "a"
+        ],
+        "notes": [
+          {
+            "word": "Israelis",
+            "text": "複數專有名詞，指「以色列人民/群眾」。",
+            "category": "單複數"
+          },
+          {
+            "word": "rally",
+            "text": "動詞，新聞標題用現在簡單式 rally 代表「集結、挺身支持」。",
+            "category": "時態"
+          },
+          {
+            "word": "to",
+            "text": "不定詞符號 to + 動詞原形 support，表示目的（為了支持……）。",
+            "category": "其他"
+          },
+          {
+            "word": "support",
+            "text": "原形動詞，接在不定詞 to 後面。",
+            "category": "時態"
+          },
+          {
+            "word": "new",
+            "text": "形容詞，修飾後方的專有名詞政府名稱。",
+            "category": "其他"
+          },
+          {
+            "word": "government",
+            "text": "名詞「政府」。新聞標題中省略了限定詞 a/the。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
+      "url": "https://edition.cnn.com/2026/12/13/politics/trump-golf-course-renovation-preliminary-injunction-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Judge blocks Trump’s DC golf course redo, in latest setback for the president’s Washington revamp",
+        "sourceUrl": "https://edition.cnn.com/2026/12/13/politics/trump-golf-course-renovation-preliminary-injunction-hnk",
+        "zh": "法官叫停川普華盛頓高爾夫球場的翻修計畫，這是對該總統華府改造工程的最新打擊",
+        "accepted": [
+          [
+            "Judge",
+            "blocks",
+            "Trump’s",
+            "DC",
+            "golf",
+            "course",
+            "redo",
+            ",",
+            "in",
+            "latest",
+            "setback",
+            "for",
+            "the",
+            "president’s",
+            "Washington",
+            "revamp"
+          ]
+        ],
+        "distractors": [
+          "blocked",
+          "blocking",
+          "Trumps",
+          "on",
+          "presidents"
+        ],
+        "notes": [
+          {
+            "word": "Judge",
+            "text": "新聞標題常省略單數可數名詞前的冠詞（A judge）。",
+            "category": "冠詞"
+          },
+          {
+            "word": "blocks",
+            "text": "現在簡單式第三人稱單數動詞，意為「阻擋、凍結」。",
+            "category": "時態"
+          },
+          {
+            "word": "Trump’s",
+            "text": "專有名詞所有格標記 ’s 附著於名字後，視為單一標籤。",
+            "category": "其他"
+          },
+          {
+            "word": "in",
+            "text": "介係詞，構成介係詞短語 in latest setback 作為補充說明。",
+            "category": "介係詞"
+          },
+          {
+            "word": "for",
+            "text": "介係詞，表示「對……而言」或對象目標。",
+            "category": "介係詞"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，修飾特定的職位與人（the president’s）。",
+            "category": "冠詞"
+          },
+          {
+            "word": "president’s",
+            "text": "普通名詞所有格，修飾後面的名詞 revamp。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Travis Kelce fuels Taylor Swift pregnancy buzz with Instagram comment",
+      "url": "https://edition.cnn.com/2026/12/12/entertainment/travis-kelce-taylor-swift-pregnancy-rumors",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Travis Kelce fuels Taylor Swift pregnancy buzz with Instagram comment",
+        "sourceUrl": "https://edition.cnn.com/2026/12/12/entertainment/travis-kelce-taylor-swift-pregnancy-rumors",
+        "zh": "崔維斯·凱爾西以 Instagram 留言引發泰勒絲懷孕的熱議",
+        "accepted": [
+          [
+            "Travis",
+            "Kelce",
+            "fuels",
+            "Taylor",
+            "Swift",
+            "pregnancy",
+            "buzz",
+            "with",
+            "Instagram",
+            "comment"
+          ]
+        ],
+        "distractors": [
+          "fuel",
+          "fueled",
+          "by",
+          "comments",
+          "pregnant"
+        ],
+        "notes": [
+          {
+            "word": "fuels",
+            "text": "現在簡單式單數動詞，字面為「加油、添加燃料」，引申為「助長、引發」。",
+            "category": "時態"
+          },
+          {
+            "word": "pregnancy",
+            "text": "名詞作定語，修飾 buzz，意為「懷孕傳聞/熱議」。",
+            "category": "其他"
+          },
+          {
+            "word": "buzz",
+            "text": "名詞，指「討論、謠言、熱議」，此處作不可數/集合概念使用。",
+            "category": "其他"
+          },
+          {
+            "word": "with",
+            "text": "介係詞，表示工具或手段，「透過、使用（某留言）」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "comment",
+            "text": "名詞「留言、評論」。標題中省略了不定冠詞 an。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Why you can’t say no to a ‘cup of tea’ with a spy in China",
+      "url": "https://edition.cnn.com/2026/12/12/china/china-spying-ministry-state-security-nvidia-intl-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Why you can’t say no to a ‘cup of tea’ with a spy in China",
+        "sourceUrl": "https://edition.cnn.com/2026/12/12/china/china-spying-ministry-state-security-nvidia-intl-hnk",
+        "zh": "為什麼在中國你無法拒絕與間諜喝「一杯茶」",
+        "accepted": [
+          [
+            "Why",
+            "you",
+            "can’t",
+            "say",
+            "no",
+            "to",
+            "a",
+            "‘cup",
+            "of",
+            "tea’",
+            "with",
+            "a",
+            "spy",
+            "in",
+            "China"
+          ]
+        ],
+        "distractors": [
+          "cannot",
+          "said",
+          "for",
+          "the",
+          "at"
+        ],
+        "notes": [
+          {
+            "word": "can’t",
+            "text": "情態助動詞 can 的否定縮寫，後接原形動詞 say。",
+            "category": "時態"
+          },
+          {
+            "word": "say",
+            "text": "原形動詞，片語 say no to 表示「拒絕……」。",
+            "category": "其他"
+          },
+          {
+            "word": "to",
+            "text": "介係詞，與 say no 搭配，後接被拒絕的對象或事物。",
+            "category": "介係詞"
+          },
+          {
             "word": "a",
-            "text": "不定冠詞表示「一個」十年與「一次」慘敗。",
+            "text": "不定冠詞，修飾可數片語 ‘cup of tea’。",
+            "category": "冠詞"
+          },
+          {
+            "word": "of",
+            "text": "介係詞，用於數量單位片語 a cup of...（一杯……）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "with",
+            "text": "介係詞，表示「與……一起（喝茶）」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "in",
+            "text": "介係詞，用於國家或大型地理區域之前（in China）。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Jeremiah Smith awarded 2026 Heisman Trophy after record-breaking season for Ohio State",
+      "url": "https://edition.cnn.com/2026/12/12/sport/jeremiah-smith-heisman-trophy-ohio-state",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Jeremiah Smith awarded 2026 Heisman Trophy after record-breaking season for Ohio State",
+        "sourceUrl": "https://edition.cnn.com/2026/12/12/sport/jeremiah-smith-heisman-trophy-ohio-state",
+        "zh": "傑里邁亞·史密斯在俄亥俄州立大學打破紀錄的賽季後榮獲 2026 年海斯曼獎",
+        "accepted": [
+          [
+            "Jeremiah",
+            "Smith",
+            "awarded",
+            "2026",
+            "Heisman",
+            "Trophy",
+            "after",
+            "record-breaking",
+            "season",
+            "for",
+            "Ohio",
+            "State"
+          ]
+        ],
+        "distractors": [
+          "was",
+          "awards",
+          "before",
+          "seasons",
+          "in"
+        ],
+        "notes": [
+          {
+            "word": "awarded",
+            "text": "過去分詞在新聞標題中常獨立使用，省略助動詞 is/was，表被動語態（被授予）。",
+            "category": "時態"
+          },
+          {
+            "word": "Trophy",
+            "text": "專有名詞海斯曼獎（Heisman Trophy）的一部分，標題省去了定冠詞 the。",
             "category": "冠詞"
           },
           {
             "word": "after",
-            "text": "介係詞表示在一場巨大慘敗之後。",
+            "text": "介係詞，表示時間上的「在……之後」。",
             "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Forget bingo, these retirees are playing GTA VI",
-      "url": "https://edition.cnn.com/2026/12/09/world/video/the-retirees-playing-gta-vi-digvid-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Forget bingo, these retirees are playing GTA VI",
-        "sourceUrl": "https://edition.cnn.com/2026/12/09/world/video/the-retirees-playing-gta-vi-digvid-vrtc",
-        "zh": "忘掉賓果吧，這些退休人員正在玩《俠盜獵車手VI》",
-        "accepted": [
-          [
-            "Forget",
-            "bingo",
-            ",",
-            "these",
-            "retirees",
-            "are",
-            "playing",
-            "GTA",
-            "VI"
-          ]
-        ],
-        "distractors": [
-          "Forggets",
-          "this",
-          "is",
-          "play"
-        ],
-        "notes": [
-          {
-            "word": "Forget",
-            "text": "祈使句原形動詞開頭。",
-            "category": "時態"
           },
           {
-            "word": "these",
-            "text": "指示代名詞複數，修飾 retirees。",
-            "category": "單複數"
-          },
-          {
-            "word": "are playing",
-            "text": "現在進行式表示目前正在進行的活動。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Princess Diana’s ‘revenge dress’ smashes record for most expensive dress ever sold at auction",
-      "url": "https://edition.cnn.com/2026/12/09/style/princess-diana-revenge-dress-sale",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Princess Diana’s ‘revenge dress’ smashes record for most expensive dress ever sold at auction",
-        "sourceUrl": "https://edition.cnn.com/2026/12/09/style/princess-diana-revenge-dress-sale",
-        "zh": "黛安娜王妃的「復仇裙」打破了拍賣史上售價最高洋裝的紀錄",
-        "accepted": [
-          [
-            "Princess",
-            "Diana",
-            "’s",
-            "‘",
-            "revenge",
-            "dress",
-            "’",
-            "smashes",
-            "record",
-            "for",
-            "most",
-            "expensive",
-            "dress",
-            "ever",
-            "sold",
-            "at",
-            "auction"
-          ]
-        ],
-        "distractors": [
-          "Diana",
-          "smash",
-          "more",
-          "the"
-        ],
-        "notes": [
-          {
-            "word": "Diana’s",
-            "text": "黛安娜王妃的所有格形式。",
+            "word": "record-breaking",
+            "text": "複合形容詞，由「名詞+現在分詞」構成，意為「打破紀錄的」。",
             "category": "其他"
           },
           {
-            "word": "smashes",
-            "text": "新聞標題用現在式表示過去打破的紀錄。",
-            "category": "時態"
+            "word": "season",
+            "text": "單數名詞「賽季」，標題中省略了限定詞 a 或 his。",
+            "category": "冠詞"
           },
           {
-            "word": "most",
-            "text": "最高級形容詞前使用 most。",
-            "category": "其他"
-          },
-          {
-            "word": "at",
-            "text": "介係詞表示在拍賣會上。",
+            "word": "for",
+            "text": "介係詞，表示所效力的團隊或機構（為俄亥俄州立大學效力）。",
             "category": "介係詞"
           }
         ]
