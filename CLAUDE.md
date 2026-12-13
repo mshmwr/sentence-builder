@@ -84,13 +84,21 @@ deployment, so `scripts/verify-deploy.sh` reports a SHA mismatch until the next 
   `POOL_SIZE` headlines' worth of zh/accepted/distractors/notes actually costs — raise it
   if `POOL_SIZE` in `scripts/fetch-cnn-sentences.mjs` grows.
 - **"This model is currently experiencing high demand" can hit both fallback models at
-  once.** `src/generate.js`'s `callWithRetry()` tries `gemini-2.5-flash`, then
-  `gemini-2.5-flash-lite`, on 429/503. 2026-11-19 and 2026-11-20 both saw the daily job
-  fail with *both* models overloaded on the first try each — a single fallback attempt
-  wasn't enough, so each model now gets one retry (5s pause) before the next model is
-  tried. If the daily site content still goes stale for more than a day or two, check
-  `actions_list`/`get_job_logs` for this workflow before assuming something else broke —
-  the job fails clean (site just keeps serving yesterday's `daily-sentences.json`) with
-  no other symptom.
+  once.** `src/generate.js`'s `callWithRetry()` tries a flash model, then a flash-lite
+  model, on 429/503. 2026-11-19 and 2026-11-20 both saw the daily job fail with *both*
+  models overloaded on the first try each — a single fallback attempt wasn't enough, so
+  each model now gets one retry (5s pause) before the next model is tried. If the daily
+  site content still goes stale for more than a day or two, check `actions_list`/
+  `get_job_logs` for this workflow before assuming something else broke — the job fails
+  clean (site just keeps serving yesterday's `daily-sentences.json`) with no other
+  symptom.
+- **Google retires model IDs out from under this without warning.** 2026-12-11 and
+  2026-12-12's daily runs both failed (2 days of stale content) because
+  `models/gemini-2.5-flash-lite` started returning "This model ... is no longer available
+  to new users" — a hard, non-retryable failure (not 429/503), not a capacity blip.
+  `callWithRetry()`'s model list has since been bumped to the 3.5 generation, but this
+  isn't a one-time fix: when the daily job fails, read the actual job log (not just the
+  conclusion) — `"no longer available"` means swap in whatever replacement model ID
+  Google's error message names, not retry logic.
 - **`dist/` is gitignored** but a stale copy exists on disk. Never deploy from a local
   build artifact; Vercel builds from the repo.
