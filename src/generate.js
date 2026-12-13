@@ -74,7 +74,7 @@ async function callModel(system, model, userText, apiKey, maxOutputTokens = 1024
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-// Tries gemini-2.5-flash, then gemini-2.5-flash-lite, retrying each once
+// Tries gemini-3.5-flash, then gemini-3.5-flash-lite, retrying each once
 // after a short pause when the failure looks like transient capacity (429 /
 // 503 — Google's "this model is currently experiencing high demand").
 // A single fallback-to-lite attempt wasn't enough: 2026-11-19 and 2026-11-20
@@ -82,9 +82,19 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 // so each model now gets two tries before the next one is attempted — a
 // non-capacity error (bad key, bad request) still fails immediately, no
 // point retrying that.
+// 2026-12-11/12: the gemini-2.5-flash-lite name this used to call started
+// returning "This model ... is no longer available to new users" (a hard
+// failure, not 429/503, so it wasn't retried — it broke the daily job
+// outright for 2 days straight; gemini-2.5-flash's own fate wasn't visible
+// in the log since callWithRetry had already overwritten lastRes with
+// flash-lite's failure by the time the error surfaced). Moved both to the
+// 3.5 generation Google's own error message pointed to, ahead of the same
+// retirement presumably reaching gemini-2.5-flash too. If this happens
+// again, check the job log for "no longer available" and swap in whatever
+// replacement model ID the error message names.
 async function callWithRetry(system, userText, apiKey, maxOutputTokens) {
   let lastRes = null;
-  for (const model of ["gemini-2.5-flash", "gemini-2.5-flash-lite"]) {
+  for (const model of ["gemini-3.5-flash", "gemini-3.5-flash-lite"]) {
     for (let attempt = 0; attempt < 2; attempt++) {
       const res = await callModel(system, model, userText, apiKey, maxOutputTokens).catch(
         () => null
