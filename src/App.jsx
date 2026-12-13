@@ -392,10 +392,11 @@ function PracticeCalendar({
 
 export default function App() {
   const [user, setUser] = useState(null);
-  const [authReady, setAuthReady] = useState(false);
   const [authError, setAuthError] = useState("");
-  const [geminiKey, setGeminiKey] = useState("");
-  const [keyLoaded, setKeyLoaded] = useState(false);
+  // lazy-init from localStorage so a logged-out visitor (or one not yet
+  // resolved by Firebase Auth) sees their real saved key immediately,
+  // instead of a flash of "no key configured" — see the auth effect below.
+  const [geminiKey, setGeminiKey] = useState(readLocalKey);
   const [keyDraft, setKeyDraft] = useState("");
   const [keySaving, setKeySaving] = useState(false);
 
@@ -459,9 +460,7 @@ export default function App() {
     return watchAuth(async (u) => {
       latestUid = u ? u.uid : null;
       setUser(u);
-      setAuthReady(true);
       if (u) {
-        setKeyLoaded(false);
         const uid = u.uid;
         let k = "";
         let loadFailed = false;
@@ -482,11 +481,9 @@ export default function App() {
         }
         if (latestUid === uid) {
           setGeminiKey(k);
-          setKeyLoaded(true);
         }
       } else {
         setGeminiKey(readLocalKey());
-        setKeyLoaded(true);
         setLastHist(null); // doc id belongs to the account that just left —
         setGoalCelebration(false); // same account-only reset — don't carry a stale banner past logout
         setMemoEdit(null); // a stale one would write memos into the next account
@@ -1023,20 +1020,6 @@ export default function App() {
       )}
     </div>
   );
-
-  /* ---- boot gate: wait for auth + key resolution ---- */
-  if (!authReady || !keyLoaded) {
-    return (
-      <div className="st-root">
-        <div className="st-board">
-          <Head onHome={onNewSentence} />
-          <div className="st-loading">
-            <span className="st-spinner" />
-          </div>
-        </div>
-      </div>
-    );
-  }
 
   /* ---- history screen (before the key gate — history needs no key) ---- */
   if (mode === "history") {
