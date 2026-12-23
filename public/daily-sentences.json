@@ -1,887 +1,814 @@
 {
-  "date": "2026-12-18",
-  "fetchedAt": "2026-12-18T23:30:30.730Z",
+  "date": "2026-12-23",
+  "fetchedAt": "2026-12-23T00:16:42.691Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "High-level military planning is underway for a potential US operation in Cuba, sources say",
-      "url": "https://edition.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
+      "en": "How Putin is managing Russia’s losses on the battlefield in Ukraine",
+      "url": "https://edition.cnn.com/2026/12/22/europe/russia-ukraine-war-soldiers-deaths-putin-approach-intl",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "High-level military planning is underway for a potential US operation in Cuba, sources say",
-        "sourceUrl": "https://edition.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
-        "zh": "據消息人士透露，針對美國可能在古巴採取的行動，高層軍事計劃正在進行中",
+        "sourceEn": "How Putin is managing Russia’s losses on the battlefield in Ukraine",
+        "sourceUrl": "https://edition.cnn.com/2026/12/22/europe/russia-ukraine-war-soldiers-deaths-putin-approach-intl",
+        "zh": "普丁如何管理俄羅斯在烏克蘭戰場上的損失",
         "accepted": [
           [
-            "High-level",
-            "military",
-            "planning",
+            "How",
+            "Putin",
             "is",
-            "underway",
-            "for",
-            "a",
-            "potential",
-            "US",
-            "operation",
-            "in",
-            "Cuba",
-            ",",
-            "sources",
-            "say"
-          ]
-        ],
-        "distractors": [
-          "are",
-          "the",
-          "an",
-          "plan",
-          "on"
-        ],
-        "notes": [
-          {
-            "word": "High-level",
-            "text": "複合形容詞「高層的」，修飾不可數名詞 planning。",
-            "category": "其他"
-          },
-          {
-            "word": "planning",
-            "text": "在此作不可數動名詞/名詞，表示「規劃；計劃作業」，因此謂語動詞使用單數 is。",
-            "category": "單複數"
-          },
-          {
-            "word": "is",
-            "text": "現在簡單式動詞，主詞為不可數名詞 planning，故使用單數形式 is。",
-            "category": "時態"
-          },
-          {
-            "word": "underway",
-            "text": "形容詞「進行中的」，常用於 be 動詞之後作表語。",
-            "category": "其他"
-          },
-          {
-            "word": "a",
-            "text": "不定冠詞，修飾可數單數名詞 operation（以子音音素開頭的形容詞 potential 修飾）。",
-            "category": "冠詞"
-          },
-          {
-            "word": "potential",
-            "text": "形容詞「潛在的、可能的」，在此修飾 operation。",
-            "category": "其他"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，用於國家或地區名稱（Cuba）之前，表示地點。",
-            "category": "介係詞"
-          },
-          {
-            "word": "sources",
-            "text": "可數名詞複數形式，意為「消息人士」。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Why a Cuba operation may not be as clean as the Venezuela raid",
-      "url": "https://edition.cnn.com/2026/12/18/politics/trump-cuba-operation-venezuela",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Why a Cuba operation may not be as clean as the Venezuela raid",
-        "sourceUrl": "https://edition.cnn.com/2026/12/18/politics/trump-cuba-operation-venezuela",
-        "zh": "為什麼古巴行動可能不會像委內瑞拉突襲那樣乾淨俐落",
-        "accepted": [
-          [
-            "Why",
-            "a",
-            "Cuba",
-            "operation",
-            "may",
-            "not",
-            "be",
-            "as",
-            "clean",
-            "as",
-            "the",
-            "Venezuela",
-            "raid"
-          ]
-        ],
-        "distractors": [
-          "an",
-          "is",
-          "more",
-          "than",
-          "a"
-        ],
-        "notes": [
-          {
-            "word": "a",
-            "text": "不定冠詞，修飾單數可數名詞 operation。",
-            "category": "冠詞"
-          },
-          {
-            "word": "may",
-            "text": "情態助動詞，表示推測「可能」，後面接原型動詞 be。",
-            "category": "時態"
-          },
-          {
-            "word": "be",
-            "text": "情態助動詞 may 後面必須接原形動詞 be。",
-            "category": "時態"
-          },
-          {
-            "word": "as",
-            "text": "同級比較結構「as + 形容詞原級 + as」，表示「與……一樣」。",
-            "category": "其他"
-          },
-          {
-            "word": "clean",
-            "text": "形容詞，在此指行動「乾淨俐落的、順利的」，在同級比較中保持原級。",
-            "category": "其他"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，特指已發生的「委內瑞拉突襲行動（Venezuela raid）。",
-            "category": "冠詞"
-          },
-          {
-            "word": "raid",
-            "text": "可數名詞單數，意為「突襲；空襲；襲擊」。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Trump’s midterms debacle hasn’t dimmed his designs on Cuba. Or those of ‘President’ Rubio",
-      "url": "https://edition.cnn.com/2026/11/26/americas/trump-cuba-midterms-rubio-analysis-intl-latam",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Trump’s midterms debacle hasn’t dimmed his designs on Cuba. Or those of ‘President’ Rubio",
-        "sourceUrl": "https://edition.cnn.com/2026/11/26/americas/trump-cuba-midterms-rubio-analysis-intl-latam",
-        "zh": "川普在期中選舉的慘敗並未削減他對古巴的企圖。也沒有削減「總統」魯比歐的企圖",
-        "accepted": [
-          [
-            "Trump’s",
-            "midterms",
-            "debacle",
-            "hasn’t",
-            "dimmed",
-            "his",
-            "designs",
+            "managing",
+            "Russia’s",
+            "losses",
             "on",
-            "Cuba",
-            ".",
-            "Or",
-            "those",
-            "of",
-            "‘President’",
-            "Rubio"
-          ]
-        ],
-        "distractors": [
-          "haven't",
-          "dimming",
-          "in",
-          "that",
-          "these"
-        ],
-        "notes": [
-          {
-            "word": "Trump’s",
-            "text": "專有名詞所有格，結合縮寫符號表示「川普的」。",
-            "category": "其他"
-          },
-          {
-            "word": "midterms",
-            "text": "複數名詞作修飾語，指「期中選舉」。",
-            "category": "單複數"
-          },
-          {
-            "word": "hasn’t",
-            "text": "現在完成式否定助動詞（has not），主詞為單數名詞 debacle，故用 has。",
-            "category": "時態"
-          },
-          {
-            "word": "dimmed",
-            "text": "動詞 dim 的過去分詞，與 hasn't 構成現在完成式，意為「使暗淡；削減」。",
-            "category": "時態"
-          },
-          {
-            "word": "designs",
-            "text": "複數名詞，在此指「企圖；圖謀」，常與介係詞 on 連用（designs on sth）。",
-            "category": "單複數"
-          },
-          {
-            "word": "on",
-            "text": "介係詞，與 designs 搭配（have designs on），表示「對……抱有企圖/圖謀」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "those",
-            "text": "代名詞複數形式，在此替代前面提及的複數名詞 designs，避免重複。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Johnson defends decision to override Trump veto on Epstein files",
-      "url": "https://edition.cnn.com/2026/12/18/politics/mike-johnson-trump-veto-epstein-files",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Johnson defends decision to override Trump veto on Epstein files",
-        "sourceUrl": "https://edition.cnn.com/2026/12/18/politics/mike-johnson-trump-veto-epstein-files",
-        "zh": "強生為其凌駕川普對愛潑斯坦檔案的否決權之決定辯護",
-        "accepted": [
-          [
-            "Johnson",
-            "defends",
-            "decision",
-            "to",
-            "override",
-            "Trump",
-            "veto",
-            "on",
-            "Epstein",
-            "files"
-          ]
-        ],
-        "distractors": [
-          "defended",
-          "overriding",
-          "in",
-          "at",
-          "for"
-        ],
-        "notes": [
-          {
-            "word": "defends",
-            "text": "現在簡單式動詞（第三人稱單數），新聞標題常用現在式表示最近發生的事件。",
-            "category": "時態"
-          },
-          {
-            "word": "decision",
-            "text": "名詞「決定」，在此後接不定詞片語 to override 作後位修飾。",
-            "category": "其他"
-          },
-          {
-            "word": "to",
-            "text": "不定詞符號，與原形動詞 override 構成不定詞片語修飾 decision。",
-            "category": "其他"
-          },
-          {
-            "word": "override",
-            "text": "動詞原形，意為「推翻；凌駕；否決」。",
-            "category": "其他"
-          },
-          {
-            "word": "veto",
-            "text": "單數名詞，意為「否決權；否決」。",
-            "category": "單複數"
-          },
-          {
-            "word": "on",
-            "text": "介係詞，表示關於某主題（Epstein files）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "files",
-            "text": "可數名詞複數，意為「檔案；文件」。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Trump’s authority in the GOP splinters as scandals consume his presidency",
-      "url": "https://edition.cnn.com/2026/12/18/politics/trump-epstein-veto-nvidia-lutnick",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Trump’s authority in the GOP splinters as scandals consume his presidency",
-        "sourceUrl": "https://edition.cnn.com/2026/12/18/politics/trump-epstein-veto-nvidia-lutnick",
-        "zh": "隨著醜聞吞噬他的總統任期，川普在共和黨內的威信分裂了",
-        "accepted": [
-          [
-            "Trump’s",
-            "authority",
-            "in",
             "the",
-            "GOP",
-            "splinters",
-            "as",
-            "scandals",
-            "consume",
-            "his",
-            "presidency"
+            "battlefield",
+            "in",
+            "Ukraine"
           ]
         ],
         "distractors": [
-          "splintered",
-          "a",
-          "consumes",
-          "on",
+          "manages",
+          "managed",
+          "Russia",
+          "loss",
           "at"
         ],
         "notes": [
           {
-            "word": "authority",
-            "text": "不可數名詞，意為「權威；威信」。",
-            "category": "單複數"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，表示在某個組織或範圍（the GOP）之內。",
-            "category": "介係詞"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，專有名詞縮寫 GOP（共和黨）前須加定冠詞 the。",
-            "category": "冠詞"
-          },
-          {
-            "word": "splinters",
-            "text": "現在簡單式動詞（第三人稱單數），主詞為不可數名詞 authority，意為「分裂；碎裂」。",
-            "category": "時態"
-          },
-          {
-            "word": "scandals",
-            "text": "可數名詞複數，主詞，表示「多起醜聞」。",
-            "category": "單複數"
-          },
-          {
-            "word": "consume",
-            "text": "現在簡單式動詞（複數形式），主詞為複數名詞 scandals，意為「吞噬；消耗」。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Trump keeps making the Epstein files personal — and making it worse",
-      "url": "https://edition.cnn.com/2026/12/18/politics/trump-epstein-files-veto",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Trump keeps making the Epstein files personal — and making it worse",
-        "sourceUrl": "https://edition.cnn.com/2026/12/18/politics/trump-epstein-files-veto",
-        "zh": "川普持續將愛潑斯坦檔案個人化——並且讓情況變得更糟",
-        "accepted": [
-          [
-            "Trump",
-            "keeps",
-            "making",
-            "the",
-            "Epstein",
-            "files",
-            "personal",
-            "—",
-            "and",
-            "making",
-            "it",
-            "worse"
-          ]
-        ],
-        "distractors": [
-          "keep",
-          "to make",
-          "a",
-          "worst",
-          "bad"
-        ],
-        "notes": [
-          {
-            "word": "keeps",
-            "text": "現在簡單式動詞（第三人稱單數），keep doing sth 表示「持續/不斷做某事」。",
-            "category": "時態"
-          },
-          {
-            "word": "making",
-            "text": "動詞 keep 後接動名詞形式（making）。此處句型為 make + 受詞 + 受詞補語（personal）。",
+            "word": "How",
+            "text": "引導名詞子句，表示「如何」或「方式」。",
             "category": "其他"
           },
           {
-            "word": "the",
-            "text": "定冠詞，特指特定且已知的一套檔案（Epstein files）。",
-            "category": "冠詞"
+            "word": "is managing",
+            "text": "使用現在進行式，強調目前正在持續進行的應對與管理動作。",
+            "category": "時態"
           },
           {
-            "word": "files",
-            "text": "複數名詞，作 make 的受詞。",
-            "category": "單複數"
-          },
-          {
-            "word": "personal",
-            "text": "形容詞，作受詞補語，意為「私人的；針對個人的」。",
+            "word": "Russia’s",
+            "text": "名詞所有格，後接複數名詞 losses。",
             "category": "其他"
           },
           {
-            "word": "it",
-            "text": "非代名詞/虛受詞，在此指代「整體情況/局勢」。",
-            "category": "其他"
-          },
-          {
-            "word": "worse",
-            "text": "形容詞 bad 的比較級，在此作受詞補語（make it worse 讓情況更糟）。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Mourners say goodbye to Jacky Liang, hardworking father and chef killed in New York City subway attack",
-      "url": "https://edition.cnn.com/2026/12/18/us/jacky-liang-new-york-funeral",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Mourners say goodbye to Jacky Liang, hardworking father and chef killed in New York City subway attack",
-        "sourceUrl": "https://edition.cnn.com/2026/12/18/us/jacky-liang-new-york-funeral",
-        "zh": "悼念者向梁傑基道別，他是勤奮的父親與主廚，在紐約地鐵襲擊事件中喪生",
-        "accepted": [
-          [
-            "Mourners",
-            "say",
-            "goodbye",
-            "to",
-            "Jacky",
-            "Liang",
-            ",",
-            "hardworking",
-            "father",
-            "and",
-            "chef",
-            "killed",
-            "in",
-            "New",
-            "York",
-            "City",
-            "subway",
-            "attack"
-          ]
-        ],
-        "distractors": [
-          "says",
-          "for",
-          "killing",
-          "on",
-          "a"
-        ],
-        "notes": [
-          {
-            "word": "Mourners",
-            "text": "複數名詞作主詞，意為「悼念者們」。",
-            "category": "單複數"
-          },
-          {
-            "word": "say",
-            "text": "現在簡單式動詞（複數主詞），say goodbye to 意為「向……道別」。",
-            "category": "時態"
-          },
-          {
-            "word": "to",
-            "text": "介係詞，接於 say goodbye 之後，引出道別的對象。",
-            "category": "介係詞"
-          },
-          {
-            "word": "killed",
-            "text": "過去分詞作後位修飾語（等於 who was killed），修飾前方的 father and chef，表示被動「被殺害的」。",
-            "category": "時態"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，用於表示發生事故或事件的地點與情境（in subway attack）。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Nvidia board reveals it consulted top Trump administration officials before deciding to reinstate Jensen Huang as CEO",
-      "url": "https://edition.cnn.com/2026/12/18/politics/nvidia-board-letter-congress",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Nvidia board reveals it consulted top Trump administration officials before deciding to reinstate Jensen Huang as CEO",
-        "sourceUrl": "https://edition.cnn.com/2026/12/18/politics/nvidia-board-letter-congress",
-        "zh": "輝達董事會透露，在決定讓黃仁勳復職擔任執行長之前，曾諮詢川普政府高層官員",
-        "accepted": [
-          [
-            "Nvidia",
-            "board",
-            "reveals",
-            "it",
-            "consulted",
-            "top",
-            "Trump",
-            "administration",
-            "officials",
-            "before",
-            "deciding",
-            "to",
-            "reinstate",
-            "Jensen",
-            "Huang",
-            "as",
-            "CEO"
-          ]
-        ],
-        "distractors": [
-          "revealed",
-          "consulting",
-          "decide",
-          "reinstating",
-          "for"
-        ],
-        "notes": [
-          {
-            "word": "reveals",
-            "text": "現在簡單式動詞（第三人稱單數），主詞為單數集合名詞 board。",
-            "category": "時態"
-          },
-          {
-            "word": "consulted",
-            "text": "動詞過去式，表示在過去時間點完成的諮詢動作。",
-            "category": "時態"
-          },
-          {
-            "word": "officials",
-            "text": "可數名詞複數，意為「官員們」。",
-            "category": "單複數"
-          },
-          {
-            "word": "before",
-            "text": "介係詞/連接詞，在此後接動名詞 deciding。",
-            "category": "介係詞"
-          },
-          {
-            "word": "deciding",
-            "text": "動名詞，放在介係詞 before 之後。",
-            "category": "其他"
-          },
-          {
-            "word": "reinstate",
-            "text": "原形動詞，與不定詞符號 to 構成不定詞（to reinstate），意為「使復職；恢復……職位」。",
-            "category": "其他"
-          },
-          {
-            "word": "as",
-            "text": "介係詞，意為「作為；以……身份」。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Trump, in heated call with AG Blanche and others, demanded answers for flailing probes into his foes",
-      "url": "https://edition.cnn.com/2026/12/18/politics/trump-call-blanche-florida-investigation-foes",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Trump, in heated call with AG Blanche and others, demanded answers for flailing probes into his foes",
-        "sourceUrl": "https://edition.cnn.com/2026/12/18/politics/trump-call-blanche-florida-investigation-foes",
-        "zh": "川普在與代理司法部長布蘭奇等人的激烈通話中，要求對針對其政敵且陷入困境的調查給出答案",
-        "accepted": [
-          [
-            "Trump",
-            ",",
-            "in",
-            "heated",
-            "call",
-            "with",
-            "AG",
-            "Blanche",
-            "and",
-            "others",
-            ",",
-            "demanded",
-            "answers",
-            "for",
-            "flailing",
-            "probes",
-            "into",
-            "his",
-            "foes"
-          ]
-        ],
-        "distractors": [
-          "demands",
-          "answer",
-          "flailed",
-          "foes'",
-          "on"
-        ],
-        "notes": [
-          {
-            "word": "in",
-            "text": "介係詞片語開頭，表示「在……過程中/情況下」（in heated call）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "with",
-            "text": "介係詞，表示「與……一起；與……通話」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "demanded",
-            "text": "過去簡單式動詞，主要動詞，意為「要求；索求」。",
-            "category": "時態"
-          },
-          {
-            "word": "answers",
-            "text": "可數名詞複數，作 demanded 的受詞，表示「答案；解釋」。",
-            "category": "單複數"
-          },
-          {
-            "word": "flailing",
-            "text": "現在分詞作形容詞，意為「掙扎的；陷入困境的；無效推進的」。",
-            "category": "時態"
-          },
-          {
-            "word": "probes",
-            "text": "可數名詞複數，意為「調查」。",
-            "category": "單複數"
-          },
-          {
-            "word": "into",
-            "text": "介係詞，接於 probes 之後，表示「針對……的調查」（probes into sth）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "foes",
-            "text": "可數名詞複數，意為「敵人；政敵」。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Jurors split verdict for US soldier accused of misusing classified info to profit from Polymarket bets on Maduro capture",
-      "url": "https://edition.cnn.com/2026/12/18/us/van-dyke-trial-verdict",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Jurors split verdict for US soldier accused of misusing classified info to profit from Polymarket bets on Maduro capture",
-        "sourceUrl": "https://edition.cnn.com/2026/12/18/us/van-dyke-trial-verdict",
-        "zh": "陪審員對一名美軍士兵做出拆分判決，該士兵被指控利用涉及馬杜洛遭逮捕之預測市場賭局洩漏機密資訊以牟利",
-        "accepted": [
-          [
-            "Jurors",
-            "split",
-            "verdict",
-            "for",
-            "US",
-            "soldier",
-            "accused",
-            "of",
-            "misusing",
-            "classified",
-            "info",
-            "to",
-            "profit",
-            "from",
-            "Polymarket",
-            "bets",
-            "on",
-            "Maduro",
-            "capture"
-          ]
-        ],
-        "distractors": [
-          "splits",
-          "accuse",
-          "misused",
-          "profiting",
-          "in"
-        ],
-        "notes": [
-          {
-            "word": "Jurors",
-            "text": "複數名詞，主詞，意為「陪審員們」。",
-            "category": "單複數"
-          },
-          {
-            "word": "split",
-            "text": "動詞（過去式），在此作動詞表示「做出分歧/拆分的判決」或作形容詞修飾 verdict。",
-            "category": "時態"
-          },
-          {
-            "word": "accused",
-            "text": "過去分詞作後位修飾語（be accused of 結構省去連動詞），修飾 soldier，意為「被控告……的」。",
-            "category": "時態"
-          },
-          {
-            "word": "of",
-            "text": "介係詞，與 accused 連用（accused of），後接動名詞 misusing。",
-            "category": "介係詞"
-          },
-          {
-            "word": "misusing",
-            "text": "動名詞，作介係詞 of 的受詞，意為「濫用」。",
-            "category": "其他"
-          },
-          {
-            "word": "from",
-            "text": "介係詞，與 profit 搭配（profit from），表示「從……中獲利」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "bets",
-            "text": "可數名詞複數，意為「賭注；下注」。",
+            "word": "losses",
+            "text": "名詞複數形，意為「損失、傷亡」。",
             "category": "單複數"
           },
           {
             "word": "on",
-            "text": "介係詞，接於 bets 之後，表示賭注的對象或主題（bets on...）。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Justin Timberlake says he was abused as a child. Why his story matters to survivors",
-      "url": "https://edition.cnn.com/2026/12/17/health/justin-timberlake-abuse-docuseries-wellness",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Justin Timberlake says he was abused as a child. Why his story matters to survivors",
-        "sourceUrl": "https://edition.cnn.com/2026/12/17/health/justin-timberlake-abuse-docuseries-wellness",
-        "zh": "賈斯汀·提姆布萊克透露他童年時曾遭受虐待。為什麼他的故事對倖存者至關重要",
-        "accepted": [
-          [
-            "Justin",
-            "Timberlake",
-            "says",
-            "he",
-            "was",
-            "abused",
-            "as",
-            "a",
-            "child",
-            ".",
-            "Why",
-            "his",
-            "story",
-            "matters",
-            "to",
-            "survivors"
-          ]
-        ],
-        "distractors": [
-          "said",
-          "is",
-          "abusing",
-          "matter",
-          "for"
-        ],
-        "notes": [
-          {
-            "word": "says",
-            "text": "現在簡單式動詞（第三人稱單數），新聞引述常用現在式。",
-            "category": "時態"
-          },
-          {
-            "word": "was",
-            "text": "過去式被動語態的助動詞（was abused），表示過去發生的事實。",
-            "category": "時態"
-          },
-          {
-            "word": "abused",
-            "text": "過去分詞，與 was 構成被動語態「被虐待」。",
-            "category": "時態"
-          },
-          {
-            "word": "as",
-            "text": "介係詞，意為「作為；當……的時候」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "a",
-            "text": "不定冠詞，修飾可數單數名詞 child。",
-            "category": "冠詞"
-          },
-          {
-            "word": "matters",
-            "text": "現在簡單式動詞（第三人稱單數），主詞為單數名詞 story，意為「重要；有關係」。",
-            "category": "時態"
-          },
-          {
-            "word": "to",
-            "text": "介係詞，與 matter 搭配（matter to sb），表示「對某人來說很重要」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "survivors",
-            "text": "可數名詞複數，意為「倖存者；受害者們」。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "We were stranded in the middle of the English countryside. Then we spotted a famous face",
-      "url": "https://edition.cnn.com/2026/12/18/travel/cnn-postcards-tiny-travel-stories",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "We were stranded in the middle of the English countryside. Then we spotted a famous face",
-        "sourceUrl": "https://edition.cnn.com/2026/12/18/travel/cnn-postcards-tiny-travel-stories",
-        "zh": "我們當時受困在英格蘭鄉間的中央。接著我們發現了一張熟悉的名人面孔",
-        "accepted": [
-          [
-            "We",
-            "were",
-            "stranded",
-            "in",
-            "the",
-            "middle",
-            "of",
-            "the",
-            "English",
-            "countryside",
-            ".",
-            "Then",
-            "we",
-            "spotted",
-            "a",
-            "famous",
-            "face"
-          ]
-        ],
-        "distractors": [
-          "are",
-          "stranding",
-          "a",
-          "spot",
-          "the"
-        ],
-        "notes": [
-          {
-            "word": "were",
-            "text": "過去式動詞（第一人稱複數），與 stranded 構成被動語態/狀態形容詞。",
-            "category": "時態"
-          },
-          {
-            "word": "stranded",
-            "text": "過去分詞作形容詞/被動，意為「受困的；滯留的」。",
-            "category": "時態"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，用於固定片語 in the middle of（在……中央）。",
+            "text": "介係詞，用於表示「在戰場上」（on the battlefield）。",
             "category": "介係詞"
           },
           {
             "word": "the",
-            "text": "定冠詞，用於某些固定介係詞片語中（in the middle of）。",
+            "text": "定冠詞，特指特定戰場環境。",
             "category": "冠詞"
           },
           {
-            "word": "countryside",
-            "text": "不可數名詞，意為「鄉間；農村地區」。",
+            "word": "in",
+            "text": "介係詞，接國家名稱表示地理位置「在烏克蘭」。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Why Trump’s hostile takeover of the Red Cross building should ring corruption bells",
+      "url": "https://edition.cnn.com/2026/12/22/politics/trump-corruption-red-cross-sale",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Why Trump’s hostile takeover of the Red Cross building should ring corruption bells",
+        "sourceUrl": "https://edition.cnn.com/2026/12/22/politics/trump-corruption-red-cross-sale",
+        "zh": "為什麼川普對紅十字會大樓的敵意接管應該敲響腐敗警鐘",
+        "accepted": [
+          [
+            "Why",
+            "Trump’s",
+            "hostile",
+            "takeover",
+            "of",
+            "the",
+            "Red",
+            "Cross",
+            "building",
+            "should",
+            "ring",
+            "corruption",
+            "bells"
+          ]
+        ],
+        "distractors": [
+          "takeovers",
+          "rings",
+          "rang",
+          "corrupt",
+          "a"
+        ],
+        "notes": [
+          {
+            "word": "Why",
+            "text": "疑問副詞引導名詞子句，表示「為什麼」。",
+            "category": "其他"
+          },
+          {
+            "word": "hostile",
+            "text": "形容詞，意為「敵意的、非友善的」，修飾後面的 takeover。",
+            "category": "其他"
+          },
+          {
+            "word": "takeover",
+            "text": "名詞，意為「接管、收購」。",
+            "category": "其他"
+          },
+          {
+            "word": "of",
+            "text": "介係詞，用於名詞後接目標或對象，表示「對……的接管」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，特指特定的紅十字會大樓。",
+            "category": "冠詞"
+          },
+          {
+            "word": "should",
+            "text": "情態助動詞，後接動詞原形 ring，表示「應該」。",
+            "category": "時態"
+          },
+          {
+            "word": "bells",
+            "text": "複數名詞，與 ring 搭配成習語 ring corruption bells（敲響貪腐警鐘）。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Trump says he’s turning historic Red Cross HQ into a White House extension",
+      "url": "https://edition.cnn.com/2026/12/22/politics/red-cross-sale-trump-library-white-house",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Trump says he’s turning historic Red Cross HQ into a White House extension",
+        "sourceUrl": "https://edition.cnn.com/2026/12/22/politics/red-cross-sale-trump-library-white-house",
+        "zh": "川普表示他正在將歷史悠久的紅十字會總部改造成白宮擴建區域",
+        "accepted": [
+          [
+            "Trump",
+            "says",
+            "he’s",
+            "turning",
+            "historic",
+            "Red",
+            "Cross",
+            "HQ",
+            "into",
+            "a",
+            "White",
+            "House",
+            "extension"
+          ]
+        ],
+        "distractors": [
+          "turned",
+          "turn",
+          "historical",
+          "in",
+          "extensions"
+        ],
+        "notes": [
+          {
+            "word": "says",
+            "text": "第三人稱單數現在式動詞，引導後續的轉述子句。",
+            "category": "時態"
+          },
+          {
+            "word": "he’s",
+            "text": "he is 的縮寫，與後續動詞進行式搭配。",
+            "category": "其他"
+          },
+          {
+            "word": "turning",
+            "text": "turn A into B 結構中的現在分詞，表示「將A轉變/改造成B」。",
+            "category": "時態"
+          },
+          {
+            "word": "historic",
+            "text": "形容詞，意為「歷史上重要的、具歷史意義的」（相較於 historical「歷史上的」）。",
+            "category": "其他"
+          },
+          {
+            "word": "into",
+            "text": "介係詞，搭配 turn 表示「轉變成……」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "a",
+            "text": "不定冠詞，修飾可數單數名詞 extension。",
+            "category": "冠詞"
+          },
+          {
+            "word": "extension",
+            "text": "單數名詞，意為「擴建部分、延伸」。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "US military conducting training near Cuba, Southern Command says",
+      "url": "https://edition.cnn.com/2026/12/22/americas/us-military-training-cuba-intl-hnk-ml",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "US military conducting training near Cuba, Southern Command says",
+        "sourceUrl": "https://edition.cnn.com/2026/12/22/americas/us-military-training-cuba-intl-hnk-ml",
+        "zh": "美軍南方司令部表示，美軍正在古巴附近進行演習",
+        "accepted": [
+          [
+            "US",
+            "military",
+            "conducting",
+            "training",
+            "near",
+            "Cuba",
+            ",",
+            "Southern",
+            "Command",
+            "says"
+          ]
+        ],
+        "distractors": [
+          "conducted",
+          "conducts",
+          "trainings",
+          "by",
+          "said"
+        ],
+        "notes": [
+          {
+            "word": "military",
+            "text": "單數集合名詞，指「軍隊、軍方」。",
             "category": "單複數"
           },
           {
-            "word": "spotted",
-            "text": "過去簡單式動詞，主詞為 we，意為「看見；發現」。",
+            "word": "conducting",
+            "text": "分詞短語，新聞標題中常用以省略助動詞 is/are，表示「正在進行、實施」。",
+            "category": "時態"
+          },
+          {
+            "word": "training",
+            "text": "不可數名詞，意為「訓練、演習」，不加複數 s。",
+            "category": "單複數"
+          },
+          {
+            "word": "near",
+            "text": "介係詞，表示地理位置「在……附近」。",
+            "category": "介係詞"
+          },
+          {
+            "word": ",",
+            "text": "標點符號，分隔主要新聞事實與引用來源說明。",
+            "category": "其他"
+          },
+          {
+            "word": "says",
+            "text": "新聞標題常以現在式表示消息來源的陳述。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "As Trump floats invading Cuba, caution flags go up — including from Rubio",
+      "url": "https://edition.cnn.com/2026/12/21/politics/marco-rubio-cuba-caution",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "As Trump floats invading Cuba, caution flags go up — including from Rubio",
+        "sourceUrl": "https://edition.cnn.com/2026/12/21/politics/marco-rubio-cuba-caution",
+        "zh": "隨著川普提出入侵古巴的想法，警告訊號升起——包括來自魯比歐的警告",
+        "accepted": [
+          [
+            "As",
+            "Trump",
+            "floats",
+            "invading",
+            "Cuba",
+            ",",
+            "caution",
+            "flags",
+            "go",
+            "up",
+            "—",
+            "including",
+            "from",
+            "Rubio"
+          ]
+        ],
+        "distractors": [
+          "floated",
+          "invade",
+          "flag",
+          "goes",
+          "off"
+        ],
+        "notes": [
+          {
+            "word": "As",
+            "text": "從屬連接詞，意為「隨著、當……之時」。",
+            "category": "其他"
+          },
+          {
+            "word": "floats",
+            "text": "現在式動詞，此處指「提出（想法或計劃）試探反應」。",
+            "category": "時態"
+          },
+          {
+            "word": "invading",
+            "text": "動名詞，作為動詞 float 的賓語，表示「入侵」。",
+            "category": "時態"
+          },
+          {
+            "word": "flags",
+            "text": "複數名詞，與 caution 構成名詞片語 caution flags（警告旗幟/訊號）。",
+            "category": "單複數"
+          },
+          {
+            "word": "go",
+            "text": "現在式複數動詞，搭配主詞 flags（go up 表示升起、出現）。",
+            "category": "時態"
+          },
+          {
+            "word": "including",
+            "text": "介係詞，意為「包括……在內」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "from",
+            "text": "介係詞，表示來源「來自（魯比歐）」。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Cuba prepares to defend itself as tensions with US rise",
+      "url": "https://edition.cnn.com/2026/12/21/world/video/cuba-prepares-to-defend-itself-as-tensions-with-us-rise-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Cuba prepares to defend itself as tensions with US rise",
+        "sourceUrl": "https://edition.cnn.com/2026/12/21/world/video/cuba-prepares-to-defend-itself-as-tensions-with-us-rise-digvid-vrtc",
+        "zh": "隨著與美國的緊張局勢升溫，古巴準備自我防衛",
+        "accepted": [
+          [
+            "Cuba",
+            "prepares",
+            "to",
+            "defend",
+            "itself",
+            "as",
+            "tensions",
+            "with",
+            "US",
+            "rise"
+          ]
+        ],
+        "distractors": [
+          "prepared",
+          "defending",
+          "himself",
+          "tension",
+          "rises"
+        ],
+        "notes": [
+          {
+            "word": "prepares",
+            "text": "第三人稱單數現在式動詞，接不定詞 to defend。",
+            "category": "時態"
+          },
+          {
+            "word": "to",
+            "text": "不定詞符號，後接動詞原形 defend。",
+            "category": "其他"
+          },
+          {
+            "word": "itself",
+            "text": "反身代名詞，指代主詞 Cuba（古巴自身）。",
+            "category": "其他"
+          },
+          {
+            "word": "tensions",
+            "text": "複數名詞，指「緊張局勢、緊張關係」。",
+            "category": "單複數"
+          },
+          {
+            "word": "with",
+            "text": "介係詞，表示「與……之間（的關係/局勢）」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "rise",
+            "text": "複數現在式動詞，搭配複數主詞 tensions，意為「上升、加劇」。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme",
+      "url": "https://edition.cnn.com/2026/12/22/sport/bucks-fire-jon-horst",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme",
+        "sourceUrl": "https://edition.cnn.com/2026/12/22/sport/bucks-fire-jon-horst",
+        "zh": "在 NBA 因規避薪資上限方案處罰公鹿隊的幾天後，公鹿隊解僱了總經理強恩·霍斯特",
+        "accepted": [
+          [
+            "Bucks",
+            "fire",
+            "GM",
+            "Jon",
+            "Horst",
+            ",",
+            "days",
+            "after",
+            "NBA",
+            "penalized",
+            "the",
+            "team",
+            "for",
+            "salary",
+            "cap",
+            "circumvention",
+            "scheme"
+          ]
+        ],
+        "distractors": [
+          "fires",
+          "fired",
+          "day",
+          "penalizes",
+          "about"
+        ],
+        "notes": [
+          {
+            "word": "Bucks",
+            "text": "球隊名稱，作複數主詞使用。",
+            "category": "單複數"
+          },
+          {
+            "word": "fire",
+            "text": "新聞標題以現在式動詞表示剛發生的解僱事件，配合複數主詞用原形。",
+            "category": "時態"
+          },
+          {
+            "word": "days",
+            "text": "複數名詞，在 days after... 中表示「在……之後的幾天」。",
+            "category": "單複數"
+          },
+          {
+            "word": "penalized",
+            "text": "過去式動詞，指 NBA 過去發生的懲罰行為。",
+            "category": "時態"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，特指前面提及的公鹿隊（the team）。",
+            "category": "冠詞"
+          },
+          {
+            "word": "for",
+            "text": "介係詞，搭配 penalize 表示懲罰的「原因」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "circumvention",
+            "text": "不可數名詞，意為「規避、繞過」。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "At least 23 people die after a landslide in Peru amid warnings about the effects of ‘El Niño’",
+      "url": "https://edition.cnn.com/2026/12/22/americas/peru-landslide-after-el-nino-effect-warnings-intl-latam",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "At least 23 people die after a landslide in Peru amid warnings about the effects of ‘El Niño’",
+        "sourceUrl": "https://edition.cnn.com/2026/12/22/americas/peru-landslide-after-el-nino-effect-warnings-intl-latam",
+        "zh": "在對「聖嬰現象」影響發出警告之際，祕魯發生山崩，造成至少 23 人死亡",
+        "accepted": [
+          [
+            "At",
+            "least",
+            "23",
+            "people",
+            "die",
+            "after",
+            "a",
+            "landslide",
+            "in",
+            "Peru",
+            "amid",
+            "warnings",
+            "about",
+            "the",
+            "effects",
+            "of",
+            "‘El",
+            "Niño’"
+          ]
+        ],
+        "distractors": [
+          "died",
+          "landslides",
+          "warning",
+          "effect",
+          "on"
+        ],
+        "notes": [
+          {
+            "word": "At",
+            "text": "At least 為固定片語，意為「至少」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "people",
+            "text": "複數名詞（person 的複數），意為「人們、人」。",
+            "category": "單複數"
+          },
+          {
+            "word": "die",
+            "text": "新聞標題用現在式動詞表示最近發生的死亡事件。",
             "category": "時態"
           },
           {
             "word": "a",
-            "text": "不定冠詞，修飾單數可數名詞 face（由形容詞 famous 修飾）。",
+            "text": "不定冠詞，修飾可數單數名詞 landslide。",
             "category": "冠詞"
+          },
+          {
+            "word": "amid",
+            "text": "介係詞，意為「在……之中、在……之際」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "warnings",
+            "text": "複數名詞，意為「警告」。",
+            "category": "單複數"
+          },
+          {
+            "word": "effects",
+            "text": "複數名詞，意為「影響、效果」，後接 of 表示來源。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Short schedule, packed agenda: Eisenkot heads to Mar-a-Lago for first Trump meeting",
+      "url": "https://edition.cnn.com/2026/12/21/middleeast/eisenkot-trump-meeting-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Short schedule, packed agenda: Eisenkot heads to Mar-a-Lago for first Trump meeting",
+        "sourceUrl": "https://edition.cnn.com/2026/12/21/middleeast/eisenkot-trump-meeting-intl",
+        "zh": "行程緊湊、議題滿載：艾森科特前往海湖莊園參加與川普的首次會晤",
+        "accepted": [
+          [
+            "Short",
+            "schedule",
+            ",",
+            "packed",
+            "agenda",
+            ":",
+            "Eisenkot",
+            "heads",
+            "to",
+            "Mar-a-Lago",
+            "for",
+            "first",
+            "Trump",
+            "meeting"
+          ]
+        ],
+        "distractors": [
+          "schedules",
+          "head",
+          "heading",
+          "at",
+          "a"
+        ],
+        "notes": [
+          {
+            "word": "schedule",
+            "text": "單數名詞，意為「日程表、行程」。",
+            "category": "單複數"
+          },
+          {
+            "word": "packed",
+            "text": "過去分詞作形容詞用，意為「塞滿的、緊湊的」。",
+            "category": "時態"
+          },
+          {
+            "word": ":",
+            "text": "冒號，用於引出補充說明或主要事件內容。",
+            "category": "其他"
+          },
+          {
+            "word": "heads",
+            "text": "第三人稱單數現在式動詞，head to 表示「前往（某地）」。",
+            "category": "時態"
+          },
+          {
+            "word": "to",
+            "text": "介係詞，表示方向與目的地「前往……」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "for",
+            "text": "介係詞，表示目的「為了（參加會議）」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "meeting",
+            "text": "名詞，意為「會議、會晤」。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "NBA awards expansion franchise to Las Vegas",
+      "url": "https://edition.cnn.com/2026/12/22/sport/las-vegas-awarded-nba-franchise",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "NBA awards expansion franchise to Las Vegas",
+        "sourceUrl": "https://edition.cnn.com/2026/12/22/sport/las-vegas-awarded-nba-franchise",
+        "zh": "NBA 將擴建球隊營運權頒給拉斯維加斯",
+        "accepted": [
+          [
+            "NBA",
+            "awards",
+            "expansion",
+            "franchise",
+            "to",
+            "Las",
+            "Vegas"
+          ]
+        ],
+        "distractors": [
+          "awarded",
+          "award",
+          "expansions",
+          "franchises",
+          "for"
+        ],
+        "notes": [
+          {
+            "word": "awards",
+            "text": "動詞現在式，使用了 award A to B（將A授予/頒給B）結構。",
+            "category": "時態"
+          },
+          {
+            "word": "expansion",
+            "text": "名詞作修飾語，意為「擴充、擴建」。",
+            "category": "其他"
+          },
+          {
+            "word": "franchise",
+            "text": "單數名詞，指體育聯盟中的「加盟球隊、專營權」。",
+            "category": "單複數"
+          },
+          {
+            "word": "to",
+            "text": "介係詞，搭配 award 表示對象「給……」。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "They chased their dreams of living in southern France. Then summer arrived",
+      "url": "https://edition.cnn.com/2026/12/22/travel/france-heat-international-transplants-moving-north",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "They chased their dreams of living in southern France. Then summer arrived",
+        "sourceUrl": "https://edition.cnn.com/2026/12/22/travel/france-heat-international-transplants-moving-north",
+        "zh": "他們追尋了在法國南部生活的夢想。接著夏天來臨了",
+        "accepted": [
+          [
+            "They",
+            "chased",
+            "their",
+            "dreams",
+            "of",
+            "living",
+            "in",
+            "southern",
+            "France",
+            ".",
+            "Then",
+            "summer",
+            "arrived"
+          ]
+        ],
+        "distractors": [
+          "chase",
+          "dream",
+          "live",
+          "arrives",
+          "on"
+        ],
+        "notes": [
+          {
+            "word": "chased",
+            "text": "動詞過去式，表示過去發生的追逐/追求動作。",
+            "category": "時態"
+          },
+          {
+            "word": "their",
+            "text": "所有格代名詞，修飾複數名詞 dreams。",
+            "category": "其他"
+          },
+          {
+            "word": "dreams",
+            "text": "複數名詞，意為「夢想」。",
+            "category": "單複數"
+          },
+          {
+            "word": "of",
+            "text": "介係詞，後接動名詞 living，說明夢想的內容。",
+            "category": "介係詞"
+          },
+          {
+            "word": "living",
+            "text": "動名詞，作為介係詞 of 的賓語。",
+            "category": "時態"
+          },
+          {
+            "word": "in",
+            "text": "介係詞，表示居住的地點「在……」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "arrived",
+            "text": "動詞過去式，表示「（季節）到達、來臨」。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Hegseth summoned to testify before Congress on Iran war",
+      "url": "https://edition.cnn.com/2026/12/22/politics/hegseth-summoned-testify-congress-iran-war",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Hegseth summoned to testify before Congress on Iran war",
+        "sourceUrl": "https://edition.cnn.com/2026/12/22/politics/hegseth-summoned-testify-congress-iran-war",
+        "zh": "赫格塞斯被傳喚至國會就伊朗戰爭出庭作證",
+        "accepted": [
+          [
+            "Hegseth",
+            "summoned",
+            "to",
+            "testify",
+            "before",
+            "Congress",
+            "on",
+            "Iran",
+            "war"
+          ]
+        ],
+        "distractors": [
+          "summons",
+          "testified",
+          "after",
+          "about",
+          "the"
+        ],
+        "notes": [
+          {
+            "word": "summoned",
+            "text": "過去分詞作被動態（新聞標題省略了 is/was），意為「被傳喚、被召喚」。",
+            "category": "時態"
+          },
+          {
+            "word": "to",
+            "text": "不定詞符號，後接動詞原形 testify 表示目的。",
+            "category": "其他"
+          },
+          {
+            "word": "testify",
+            "text": "動詞原形，意為「作證、出庭說明」。",
+            "category": "時態"
+          },
+          {
+            "word": "before",
+            "text": "介係詞，意為「在……面前」（before Congress 表示在國會面前/出庭）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "on",
+            "text": "介係詞，表示主題「關於、針對（伊朗戰爭）」。",
+            "category": "介係詞"
           }
         ]
       }
