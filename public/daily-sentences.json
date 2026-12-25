@@ -1,123 +1,214 @@
 {
   "date": "2026-12-25",
-  "fetchedAt": "2026-12-25T00:00:11.084Z",
+  "fetchedAt": "2026-12-25T23:49:00.537Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "Scenes from Kyiv as Christmas ceasefire takes hold.",
-      "url": "https://edition.cnn.com/2026/12/24/europe/ceasefire-ukraine-russia-hope-intl",
+      "en": "Meet the new generation of Mexico’s criminal underworld",
+      "url": "https://edition.cnn.com/2026/12/25/americas/mexico-drug-cartels-new-generation-intl-latam",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Scenes from Kyiv as Christmas ceasefire takes hold.",
-        "sourceUrl": "https://edition.cnn.com/2026/12/24/europe/ceasefire-ukraine-russia-hope-intl",
-        "zh": "基輔在耶誕節停火生效時的景象。",
+        "sourceEn": "Meet the new generation of Mexico’s criminal underworld",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/americas/mexico-drug-cartels-new-generation-intl-latam",
+        "zh": "認識墨西哥犯罪地下世界的新一代",
         "accepted": [
           [
-            "Scenes",
-            "from",
-            "Kyiv",
-            "as",
-            "Christmas",
-            "ceasefire",
-            "takes",
-            "hold",
-            "."
+            "Meet",
+            "the",
+            "new",
+            "generation",
+            "of",
+            "Mexico’s",
+            "criminal",
+            "underworld"
           ]
         ],
         "distractors": [
-          "take",
-          "holding",
-          "on",
-          "taken"
+          "Meets",
+          "a",
+          "generations",
+          "in",
+          "criminals"
         ],
         "notes": [
           {
-            "word": "Scenes",
-            "text": "名詞複數，指「景象」或「畫面」。",
-            "category": "單複數"
-          },
-          {
-            "word": "from",
-            "text": "介係詞，表示地點來源，意為「來自……的」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "as",
-            "text": "連接詞，在此引導時間副詞子句，意為「當……之際」。",
-            "category": "其他"
-          },
-          {
-            "word": "takes",
-            "text": "主詞為單數名詞 ceasefire，故動詞使用第三人稱單數現在式。take hold 為固定片語意為「生效；起作用」。",
+            "word": "Meet",
+            "text": "祈使句動詞原形開頭，用於邀請或引導讀者去認識、了解某人或事物。",
             "category": "時態"
           },
           {
-            "word": "hold",
-            "text": "與 take 搭配組成片語 take hold（取得控制、生效），此處作名詞使用。",
+            "word": "the",
+            "text": "定冠詞，修飾特定名詞「generation」（這一代）。",
+            "category": "冠詞"
+          },
+          {
+            "word": "generation",
+            "text": "名詞「世代/一代人」，此處為單數型態。",
+            "category": "單複數"
+          },
+          {
+            "word": "of",
+            "text": "介係詞，表示「屬於...的」限定關係。",
+            "category": "介係詞"
+          },
+          {
+            "word": "Mexico’s",
+            "text": "專有名詞的所有格形式，縮寫撇號連同 s 視為單一標籤。",
+            "category": "其他"
+          },
+          {
+            "word": "criminal",
+            "text": "形容詞，修飾名詞 underworld，意為「犯罪的、刑事的」。",
+            "category": "其他"
+          },
+          {
+            "word": "underworld",
+            "text": "名詞，指「地下社會、黑道」，此處指犯罪組織網。",
             "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "SpaceX says it restricted Ukraine’s Starlink access over drone use against Russia",
-      "url": "https://edition.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
+      "en": "Finland says it shot down a Russian cruise missile that violated its airspace",
+      "url": "https://edition.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "SpaceX says it restricted Ukraine’s Starlink access over drone use against Russia",
-        "sourceUrl": "https://edition.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
-        "zh": "太空探索科技公司（SpaceX）表示，因烏克蘭將星鏈用於對付俄羅斯的無人機，已限制其使用權限",
+        "sourceEn": "Finland says it shot down a Russian cruise missile that violated its airspace",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl",
+        "zh": "芬蘭表示擊落了一枚侵犯其領空的俄羅斯巡弋飛彈",
         "accepted": [
           [
-            "SpaceX",
+            "Finland",
             "says",
             "it",
-            "restricted",
-            "Ukraine’s",
-            "Starlink",
-            "access",
-            "over",
-            "drone",
-            "use",
-            "against",
-            "Russia"
+            "shot",
+            "down",
+            "a",
+            "Russian",
+            "cruise",
+            "missile",
+            "that",
+            "violated",
+            "its",
+            "airspace"
           ]
         ],
         "distractors": [
-          "restricts",
-          "in",
-          "for",
-          "with"
+          "say",
+          "shoot",
+          "an",
+          "violates",
+          "their"
         ],
         "notes": [
           {
             "word": "says",
-            "text": "新聞標題常用現在式表示最近發生的發言或聲明。",
+            "text": "第三人稱單數現在式動詞，用於引述報導內容。",
             "category": "時態"
           },
           {
-            "word": "restricted",
-            "text": "述說過去已發生的限制行為，子句動詞使用過去式。",
+            "word": "shot",
+            "text": "過去式動詞，與 down 組成動詞片語「shot down」（擊落）。",
             "category": "時態"
           },
           {
-            "word": "Ukraine’s",
-            "text": "所有格形式，Ukraine 加上 's 表示「烏克蘭的」。",
+            "word": "a",
+            "text": "不定冠詞，用於單數可數名詞「cruise missile」前。",
+            "category": "冠詞"
+          },
+          {
+            "word": "cruise",
+            "text": "修飾語名詞「巡弋」，與 missile 組成「巡弋飛彈」。",
             "category": "其他"
           },
           {
-            "word": "over",
-            "text": "介係詞，在此表示原因或起因，相當於「因為；基於」。",
+            "word": "that",
+            "text": "關係代名詞，引導關係子句修飾前面的「Russian cruise missile」。",
+            "category": "其他"
+          },
+          {
+            "word": "violated",
+            "text": "過去式動詞，意為「侵犯、違反」。",
+            "category": "時態"
+          },
+          {
+            "word": "its",
+            "text": "代名詞所有格，指代前述國家 Finland 的領空。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Brief truce provides welcome respite for Ukrainians, despite some breaches",
+      "url": "https://edition.cnn.com/2026/12/24/europe/ceasefire-ukraine-russia-hope-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Brief truce provides welcome respite for Ukrainians, despite some breaches",
+        "sourceUrl": "https://edition.cnn.com/2026/12/24/europe/ceasefire-ukraine-russia-hope-intl",
+        "zh": "儘管有一些違規行為，短暫的停火為烏克蘭人提供了難得的喘息機會",
+        "accepted": [
+          [
+            "Brief",
+            "truce",
+            "provides",
+            "welcome",
+            "respite",
+            "for",
+            "Ukrainians",
+            ",",
+            "despite",
+            "some",
+            "breaches"
+          ]
+        ],
+        "distractors": [
+          "provide",
+          "a",
+          "to",
+          "although",
+          "breach"
+        ],
+        "notes": [
+          {
+            "word": "truce",
+            "text": "單數名詞「停火、協定」，在新聞標題中常省略冠詞。",
+            "category": "冠詞"
+          },
+          {
+            "word": "provides",
+            "text": "第三人稱單數現在式動詞，表示「提供」。",
+            "category": "時態"
+          },
+          {
+            "word": "welcome",
+            "text": "形容詞「受歡迎的、令人欣慰的」，此處修飾 respite。",
+            "category": "其他"
+          },
+          {
+            "word": "respite",
+            "text": "名詞「喘息、暫時休戰」，為不可數或單數抽象名詞。",
+            "category": "其他"
+          },
+          {
+            "word": "for",
+            "text": "介係詞，表示受益對象「對...而言、給...」。",
             "category": "介係詞"
           },
           {
-            "word": "access",
-            "text": "不可數名詞，指「使用權限」或「進入通道」。",
+            "word": "Ukrainians",
+            "text": "專有名詞複數，指「烏克蘭人」。",
             "category": "單複數"
           },
           {
-            "word": "against",
-            "text": "介係詞，表示「對抗」或「針對」。",
+            "word": ",",
+            "text": "逗號標點符號，分隔主要子句與介係詞片語。",
+            "category": "其他"
+          },
+          {
+            "word": "despite",
+            "text": "介係詞「儘管」，後面接名詞片語 some breaches，不能接子句。",
             "category": "介係詞"
           }
         ]
@@ -145,495 +236,550 @@
         ],
         "distractors": [
           "report",
-          "strike",
+          "on",
           "in",
-          "between"
+          "strike",
+          "ceasefires"
         ],
         "notes": [
           {
+            "word": "No",
+            "text": "否定形容詞，修飾複數名詞 reports，表示「沒有任何...」。",
+            "category": "其他"
+          },
+          {
             "word": "reports",
-            "text": "可數名詞複數，搭配修飾語 No 表示「沒有任何報告」。",
+            "text": "複數名詞「報告、報導」。",
             "category": "單複數"
           },
           {
+            "word": "of",
+            "text": "介係詞，用於連結「reports」與其內容「major strikes」。",
+            "category": "介係詞"
+          },
+          {
             "word": "strikes",
-            "text": "名詞複數，指「軍事打擊」或「襲擊」。",
+            "text": "複數名詞「襲擊、空襲」。",
             "category": "單複數"
           },
           {
             "word": "amid",
-            "text": "介係詞，意為「在……之中」或「在……期間」。",
+            "text": "介係詞「在...之中、在...期間」。",
             "category": "介係詞"
           },
           {
-            "word": "holiday",
-            "text": "名詞作修飾語（名詞轉形容詞），修飾後方的停火（ceasefire）。",
+            "word": "ceasefire",
+            "text": "名詞「停火」，與 holiday 組成複合名詞。",
             "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "Trump says he’ll sign bill restricting export of advanced chips",
-      "url": "https://edition.cnn.com/2026/12/24/politics/trump-chip-bill",
+      "en": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas",
+      "url": "https://edition.cnn.com/2026/12/25/politics/epstein-files-democrats-justice-trump-christmas-eve",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Trump says he’ll sign bill restricting export of advanced chips",
-        "sourceUrl": "https://edition.cnn.com/2026/12/24/politics/trump-chip-bill",
-        "zh": "川普表示他將簽署限制先進晶片出口的法案",
+        "sourceEn": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/politics/epstein-files-democrats-justice-trump-christmas-eve",
+        "zh": "隨著愛潑斯坦檔案爭議蔓延至聖誕節，民主黨人與司法部互相指責",
         "accepted": [
           [
-            "Trump",
-            "says",
-            "he’ll",
-            "sign",
-            "bill",
-            "restricting",
-            "export",
-            "of",
-            "advanced",
-            "chips"
+            "Democrats",
+            "trade",
+            "barbs",
+            "with",
+            "DOJ",
+            "as",
+            "Epstein",
+            "files",
+            "fight",
+            "spills",
+            "into",
+            "Christmas"
           ]
         ],
         "distractors": [
-          "he'd",
-          "restricted",
-          "chip",
-          "advancing"
+          "trades",
+          "barb",
+          "to",
+          "spill",
+          "on"
         ],
         "notes": [
           {
-            "word": "says",
-            "text": "主要子句動詞，使用一般現在式表示當前發生的表態。",
-            "category": "時態"
-          },
-          {
-            "word": "he’ll",
-            "text": "he will 的縮寫，表示將來要採取的行動（簽署法案）。",
-            "category": "時態"
-          },
-          {
-            "word": "restricting",
-            "text": "現在分詞（V-ing）作後位修飾，修飾法案（bill），相當於 which restricts。",
-            "category": "其他"
-          },
-          {
-            "word": "advanced",
-            "text": "過去分詞轉形容詞，意為「先進的；高級的」。",
-            "category": "其他"
-          },
-          {
-            "word": "chips",
-            "text": "名詞複數，指「微晶片」或「半導體晶片」。",
+            "word": "Democrats",
+            "text": "複數專有名詞「民主黨人」，作為句子的主詞。",
             "category": "單複數"
+          },
+          {
+            "word": "trade",
+            "text": "複數主詞對應的現在式動詞，trade barbs 意為「針鋒相對、互相指責」。",
+            "category": "時態"
+          },
+          {
+            "word": "barbs",
+            "text": "複數名詞「尖銳言詞、諷刺話」。",
+            "category": "單複數"
+          },
+          {
+            "word": "with",
+            "text": "介係詞，表示與...交鋒或互動。",
+            "category": "介係詞"
+          },
+          {
+            "word": "as",
+            "text": "連接詞「隨著、當...之際」，引導時間或因果子句。",
+            "category": "其他"
+          },
+          {
+            "word": "spills",
+            "text": "單數動詞（主詞為 fight），spill into 意為「溢出至、蔓延到」。",
+            "category": "時態"
+          },
+          {
+            "word": "into",
+            "text": "介係詞，表示進入某個時間點或狀態。",
+            "category": "介係詞"
           }
         ]
       }
     },
     {
-      "en": "No org charts, no one-on-one meetings: Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
-      "url": "https://edition.cnn.com/2026/12/24/business/nvidia-unorthodox-corporate-structure",
+      "en": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+      "url": "https://edition.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "No org charts, no one-on-one meetings: Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
-        "sourceUrl": "https://edition.cnn.com/2026/12/24/business/nvidia-unorthodox-corporate-structure",
-        "zh": "沒有組織結構圖，沒有一對一會議：輝達非傳統的企業結構為其注入強勁動力，但也幾乎讓其崩潰",
+        "sourceEn": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam",
+        "zh": "被解職的孟加拉總理謝赫·哈西娜計劃不顧風險於週一返回",
         "accepted": [
           [
-            "No",
-            "org",
-            "charts",
-            ",",
-            "no",
-            "one-on-one",
-            "meetings",
-            ":",
-            "Nvidia’s",
-            "unorthodox",
-            "corporate",
-            "structure",
-            "supercharged",
-            "and",
-            "nearly",
-            "broke",
-            "it"
-          ]
-        ],
-        "distractors": [
-          "chart",
-          "meeting",
-          "breaks",
-          "supercharge"
-        ],
-        "notes": [
-          {
-            "word": "charts",
-            "text": "可數名詞複數，org charts 意為「組織圖」。",
-            "category": "單複數"
-          },
-          {
-            "word": "meetings",
-            "text": "可數名詞複數，one-on-one meetings 意為「一對一會議」。",
-            "category": "單複數"
-          },
-          {
-            "word": "Nvidia’s",
-            "text": "專有名詞所有格，加 's 表示「輝達的」。",
-            "category": "其他"
-          },
-          {
-            "word": "unorthodox",
-            "text": "形容詞，意為「非傳統的；非正統的」。",
-            "category": "其他"
-          },
-          {
-            "word": "supercharged",
-            "text": "動詞過去式，意為「注入強大動力」或「強化」。與後方的 broke 構成過去式平行結構。",
-            "category": "時態"
-          },
-          {
-            "word": "broke",
-            "text": "動詞 break 的過去式，在此意為「使崩潰；破壞」。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
-      "url": "https://edition.cnn.com/2026/12/24/business/megaspeed-criminal-charges-singapore-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
-        "sourceUrl": "https://edition.cnn.com/2026/12/24/business/megaspeed-criminal-charges-singapore-intl",
-        "zh": "輝達前客戶兆速公司将在新加坡面臨刑事指控",
-        "accepted": [
-          [
-            "Former",
-            "Nvidia",
-            "customer",
-            "Megaspeed",
+            "Ousted",
+            "Bangladeshi",
+            "PM",
+            "Sheikh",
+            "Hasina",
+            "plans",
             "to",
-            "face",
-            "criminal",
-            "charges",
-            "in",
-            "Singapore"
-          ]
-        ],
-        "distractors": [
-          "facing",
-          "charge",
-          "at",
-          "for"
-        ],
-        "notes": [
-          {
-            "word": "Former",
-            "text": "形容詞，意為「前……的；以前的」。",
-            "category": "其他"
-          },
-          {
-            "word": "to",
-            "text": "新聞標題中常用「不定詞（to + 原形動詞）」表示「即將發生」的未來事件。",
-            "category": "時態"
-          },
-          {
-            "word": "face",
-            "text": "動詞原形，接在不定詞 to 後面，意為「面臨；面對」。",
-            "category": "其他"
-          },
-          {
-            "word": "charges",
-            "text": "名詞複數，指「刑事指控」或「控訴」。",
-            "category": "單複數"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，接國家或城市名稱（Singapore）。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Tracking the winter storm affecting holiday travel across the US",
-      "url": "https://edition.cnn.com/2026/12/23/weather/storm-travel-weather-impact-tracker-vis",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Tracking the winter storm affecting holiday travel across the US",
-        "sourceUrl": "https://edition.cnn.com/2026/12/23/weather/storm-travel-weather-impact-tracker-vis",
-        "zh": "追蹤影響全美節日出行交通的冬季風暴",
-        "accepted": [
-          [
-            "Tracking",
-            "the",
-            "winter",
-            "storm",
-            "affecting",
-            "holiday",
-            "travel",
-            "across",
-            "the",
-            "US"
-          ]
-        ],
-        "distractors": [
-          "Tracked",
-          "affected",
-          "through",
-          "a"
-        ],
-        "notes": [
-          {
-            "word": "Tracking",
-            "text": "動名詞／現在分詞開頭，新聞標題常以此簡略形式表示「正在追蹤報導」。",
-            "category": "時態"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，修飾特定報導中的「這場」冬季風暴（winter storm）。",
-            "category": "冠詞"
-          },
-          {
-            "word": "affecting",
-            "text": "現在分詞（V-ing）作後位修飾，修飾 storm，表示「正在影響……的」。",
-            "category": "其他"
-          },
-          {
-            "word": "across",
-            "text": "介係詞，意為「橫跨；遍及」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "the",
-            "text": "國家縮寫 US 前必須加上定冠詞 the。 ",
-            "category": "冠詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Snow traps cars, semitrucks along Iowa highway",
-      "url": "https://edition.cnn.com/2026/12/23/weather/video/snow-traps-cars-semitrucks-along-iowa-highway-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Snow traps cars, semitrucks along Iowa highway",
-        "sourceUrl": "https://edition.cnn.com/2026/12/23/weather/video/snow-traps-cars-semitrucks-along-iowa-highway-vrtc",
-        "zh": "大雪將汽車與半掛式卡車困在愛荷華州公路沿線",
-        "accepted": [
-          [
-            "Snow",
-            "traps",
-            "cars",
-            ",",
-            "semitrucks",
-            "along",
-            "Iowa",
-            "highway"
-          ]
-        ],
-        "distractors": [
-          "trapped",
-          "car",
-          "semitruck",
-          "across"
-        ],
-        "notes": [
-          {
-            "word": "Snow",
-            "text": "不可數名詞，作為此句的主詞。",
-            "category": "單複數"
-          },
-          {
-            "word": "traps",
-            "text": "不可數主詞 Snow 搭配第三人稱單數現在式動詞，標題常用現在式描繪畫面感。",
-            "category": "時態"
-          },
-          {
-            "word": "cars",
-            "text": "可數名詞複數，指「多輛汽車」。",
-            "category": "單複數"
-          },
-          {
-            "word": "semitrucks",
-            "text": "可數名詞複數，指「半掛式拖車/大型卡車」。",
-            "category": "單複數"
-          },
-          {
-            "word": "along",
-            "text": "介係詞，意為「沿著……；順著……」。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "First responders work to rescue driver from flooded car",
-      "url": "https://edition.cnn.com/2026/12/24/weather/video/first-responders-work-to-rescue-trapped-driver-vrtc-cln",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "First responders work to rescue driver from flooded car",
-        "sourceUrl": "https://edition.cnn.com/2026/12/24/weather/video/first-responders-work-to-rescue-trapped-driver-vrtc-cln",
-        "zh": "急救人員努力從泡水的汽車中救出駕駛",
-        "accepted": [
-          [
-            "First",
-            "responders",
-            "work",
-            "to",
-            "rescue",
-            "driver",
-            "from",
-            "flooded",
-            "car"
-          ]
-        ],
-        "distractors": [
-          "works",
-          "rescued",
-          "flooding",
-          "by"
-        ],
-        "notes": [
-          {
-            "word": "responders",
-            "text": "複數名詞，First responders 意為「第一線急救人員」。",
-            "category": "單複數"
-          },
-          {
-            "word": "work",
-            "text": "複數主詞 responders 搭配現在式動詞原形，意為「致力於；努力」。",
-            "category": "時態"
-          },
-          {
-            "word": "to",
-            "text": "不定詞符號，接原形動詞 rescue 表示目的（為了救出）。",
-            "category": "其他"
-          },
-          {
-            "word": "from",
-            "text": "介係詞，表示脫離的地點，意為「從……中」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "flooded",
-            "text": "過去分詞轉形容詞，意為「被淹水的；浸水的」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Thousands gather in Bethlehem’s Manger Square on Christmas Eve",
-      "url": "https://edition.cnn.com/2026/12/24/world/video/christmas-eve-bethlehem-diamond-12244p-cnni-fast",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Thousands gather in Bethlehem’s Manger Square on Christmas Eve",
-        "sourceUrl": "https://edition.cnn.com/2026/12/24/world/video/christmas-eve-bethlehem-diamond-12244p-cnni-fast",
-        "zh": "數千人在平安夜聚集在伯利恆的馬槽廣場",
-        "accepted": [
-          [
-            "Thousands",
-            "gather",
-            "in",
-            "Bethlehem’s",
-            "Manger",
-            "Square",
+            "return",
             "on",
-            "Christmas",
-            "Eve"
+            "Monday",
+            "despite",
+            "risks"
           ]
         ],
         "distractors": [
-          "gathers",
+          "Oust",
+          "plan",
+          "returning",
           "at",
-          "in",
-          "Bethlehem"
+          "risk"
         ],
         "notes": [
           {
-            "word": "Thousands",
-            "text": "複數名詞代詞化，意為「數以千計的人」。",
-            "category": "單複數"
-          },
-          {
-            "word": "gather",
-            "text": "複數主詞 Thousands 搭配現在式動詞原形，表示「聚集」。",
+            "word": "Ousted",
+            "text": "分詞當形容詞使用，意為「被驅逐的、被罷黜的」。",
             "category": "時態"
           },
           {
-            "word": "in",
-            "text": "介係詞，用於表示在大地點或廣場空間內（in Manger Square）。",
-            "category": "介係詞"
+            "word": "plans",
+            "text": "第三人稱單數現在式動詞，後面接不定詞 to return。",
+            "category": "時態"
           },
           {
-            "word": "Bethlehem’s",
-            "text": "地名所有格，加上 's 表示「伯利恆的」。",
+            "word": "to",
+            "text": "不定詞符號，後接原形動詞 return。",
             "category": "其他"
           },
           {
             "word": "on",
-            "text": "介係詞，用於特定日子或節日前夕（on Christmas Eve）。",
+            "text": "介係詞，用於具體的星期或日期（on Monday）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "despite",
+            "text": "介係詞「儘管」，後接名詞 risks。",
+            "category": "介係詞"
+          },
+          {
+            "word": "risks",
+            "text": "複數名詞「風險」。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Family seeks answers after Oregon police officer fatally shoots a young woman",
+      "url": "https://edition.cnn.com/2026/12/25/us/oregon-police-shooting",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Family seeks answers after Oregon police officer fatally shoots a young woman",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/us/oregon-police-shooting",
+        "zh": "俄勒岡州警官致命槍殺一名年輕女子後，家屬尋求答案",
+        "accepted": [
+          [
+            "Family",
+            "seeks",
+            "answers",
+            "after",
+            "Oregon",
+            "police",
+            "officer",
+            "fatally",
+            "shoots",
+            "a",
+            "young",
+            "woman"
+          ]
+        ],
+        "distractors": [
+          "seek",
+          "answer",
+          "before",
+          "shot",
+          "an"
+        ],
+        "notes": [
+          {
+            "word": "seeks",
+            "text": "單數動詞（集合名詞 Family 視為單體），意為「尋求」。",
+            "category": "時態"
+          },
+          {
+            "word": "answers",
+            "text": "複數名詞「解答、說明」。",
+            "category": "單複數"
+          },
+          {
+            "word": "after",
+            "text": "從屬連接詞「在...之後」，引導時間子句。",
+            "category": "其他"
+          },
+          {
+            "word": "fatally",
+            "text": "副詞，修飾動詞 shoots，意為「致命地」。",
+            "category": "其他"
+          },
+          {
+            "word": "shoots",
+            "text": "新聞標題常以現在式代替過去發生的事件（槍擊）。",
+            "category": "時態"
+          },
+          {
+            "word": "a",
+            "text": "不定冠詞，修飾單數名詞「young woman」。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge",
+      "url": "https://edition.cnn.com/2026/12/25/health/misophonia-conversation-partner",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/health/misophonia-conversation-partner",
+        "zh": "當摯愛的人患有恐音症時，餐桌旁的節日聚會可能會讓全家人感到神經緊張",
+        "accepted": [
+          [
+            "When",
+            "a",
+            "loved",
+            "one",
+            "has",
+            "misophonia",
+            ",",
+            "holiday",
+            "gatherings",
+            "around",
+            "the",
+            "table",
+            "can",
+            "leave",
+            "the",
+            "whole",
+            "family",
+            "feeling",
+            "on",
+            "edge"
+          ]
+        ],
+        "distractors": [
+          "have",
+          "a",
+          "gathering",
+          "leaves",
+          "feel",
+          "in"
+        ],
+        "notes": [
+          {
+            "word": "When",
+            "text": "時間連接詞，引導條件/時間子句「當...時」。",
+            "category": "其他"
+          },
+          {
+            "word": "loved",
+            "text": "過去分詞作形容詞，loved one 意為「摯愛的人、家人」。",
+            "category": "其他"
+          },
+          {
+            "word": "has",
+            "text": "第三人稱單數現在式動詞（主詞為 loved one）。",
+            "category": "時態"
+          },
+          {
+            "word": "misophonia",
+            "text": "不可數專有名詞「恐音症」（對特定聲音產生厭惡或焦慮的症狀）。",
+            "category": "其他"
+          },
+          {
+            "word": "gatherings",
+            "text": "複數名詞「聚會」，為主要子句的主詞。",
+            "category": "單複數"
+          },
+          {
+            "word": "around",
+            "text": "介係詞，表示「在...圍繞/周圍」（around the table 圍繞餐桌）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "leave",
+            "text": "情態助動詞 can 後接原形動詞 leave，意為「使...處於某種狀態」。",
+            "category": "時態"
+          },
+          {
+            "word": "feeling",
+            "text": "現在分詞，作受詞補語（leave the family feeling...）。",
+            "category": "其他"
+          },
+          {
+            "word": "on",
+            "text": "介係詞，與 edge 組成片語「on edge」（緊張不安的、神經緊繃的）。",
             "category": "介係詞"
           }
         ]
       }
     },
     {
-      "en": "How one grandma’s toy store has touched the hearts of millions",
-      "url": "https://edition.cnn.com/2026/12/24/us/video/how-one-grandmas-toy-store-has-touched-the-hearts-of-millions",
+      "en": "‘What the actual heck?’: US superstores surprise international visitors",
+      "url": "https://edition.cnn.com/2026/12/25/travel/us-superstores-international-tourists",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "How one grandma’s toy store has touched the hearts of millions",
-        "sourceUrl": "https://edition.cnn.com/2026/12/24/us/video/how-one-grandmas-toy-store-has-touched-the-hearts-of-millions",
-        "zh": "一位祖母的玩具店如何觸動了數百萬人的心",
+        "sourceEn": "‘What the actual heck?’: US superstores surprise international visitors",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/travel/us-superstores-international-tourists",
+        "zh": "「到底搞什麼鬼？」：美國大型超市讓國際遊客感到驚訝",
         "accepted": [
           [
-            "How",
-            "one",
-            "grandma’s",
-            "toy",
-            "store",
-            "has",
-            "touched",
+            "‘",
+            "What",
             "the",
-            "hearts",
-            "of",
-            "millions"
+            "actual",
+            "heck",
+            "?",
+            "’",
+            ":",
+            "US",
+            "superstores",
+            "surprise",
+            "international",
+            "visitors"
           ]
         ],
         "distractors": [
-          "have",
-          "touching",
-          "heart",
-          "million"
+          "a",
+          "superstore",
+          "surprises",
+          "an",
+          "visiting"
         ],
         "notes": [
           {
-            "word": "grandma’s",
-            "text": "名詞所有格，加上 's 表示「祖母的」。",
+            "word": "‘",
+            "text": "前單引號標點符號，必須獨立作為一個標籤。",
             "category": "其他"
           },
           {
-            "word": "has",
-            "text": "單數主詞 store 搭配助動詞 has，構成現在完成式。 ",
-            "category": "時態"
+            "word": "actual",
+            "text": "形容詞，用於加強感嘆語氣（What the actual...）。",
+            "category": "其他"
           },
           {
-            "word": "touched",
-            "text": "動詞過去分詞，與 has 結合（has touched）表示「已經觸動；感染」。",
-            "category": "時態"
+            "word": "heck",
+            "text": "名詞/感嘆詞，為 hell 的委婉說法。",
+            "category": "其他"
           },
           {
-            "word": "hearts",
-            "text": "可數名詞複數，指「多人的心靈」。",
+            "word": "?",
+            "text": "問號標點符號，位於引號內部。",
+            "category": "其他"
+          },
+          {
+            "word": "’",
+            "text": "後單引號標點符號。",
+            "category": "其他"
+          },
+          {
+            "word": ":",
+            "text": "冒號標點符號，用於分隔引言與主題報導。",
+            "category": "其他"
+          },
+          {
+            "word": "superstores",
+            "text": "複數名詞「大型超市、超級賣場」。",
             "category": "單複數"
           },
           {
-            "word": "millions",
-            "text": "複數名詞，of millions 意為「數百萬人」。",
+            "word": "surprise",
+            "text": "複數動詞現在式，意為「使...驚訝」。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Why ‘Home Alone 2’ nostalgia will feel different this year",
+      "url": "https://edition.cnn.com/2026/12/25/entertainment/home-alone-2-emotional-catherine-ohara",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Why ‘Home Alone 2’ nostalgia will feel different this year",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/entertainment/home-alone-2-emotional-catherine-ohara",
+        "zh": "為什麼《小鬼當家 2》的懷舊之情今年感覺會有所不同",
+        "accepted": [
+          [
+            "Why",
+            "‘",
+            "Home",
+            "Alone",
+            "2",
+            "’",
+            "nostalgia",
+            "will",
+            "feel",
+            "different",
+            "this",
+            "year"
+          ]
+        ],
+        "distractors": [
+          "would",
+          "feels",
+          "differently",
+          "these",
+          "years"
+        ],
+        "notes": [
+          {
+            "word": "Why",
+            "text": "疑問副詞，引導名詞子句（為什麼...）。",
+            "category": "其他"
+          },
+          {
+            "word": "‘",
+            "text": "前單引號標點符號，標示電影名稱開頭。",
+            "category": "其他"
+          },
+          {
+            "word": "’",
+            "text": "後單引號標點符號，標示電影名稱結尾。",
+            "category": "其他"
+          },
+          {
+            "word": "nostalgia",
+            "text": "不可數名詞「懷舊感、思鄉情結」，為子句的主詞。",
             "category": "單複數"
+          },
+          {
+            "word": "will",
+            "text": "未來式助動詞，後接原形動詞 feel。",
+            "category": "時態"
+          },
+          {
+            "word": "feel",
+            "text": "連綴動詞原形，後接形容詞 different 作補語。",
+            "category": "時態"
+          },
+          {
+            "word": "different",
+            "text": "形容詞「不同的」，作為連綴動詞 feel 的主詞補語。",
+            "category": "其他"
+          },
+          {
+            "word": "this",
+            "text": "指示代名詞/形容詞，修飾單數名詞 year（今年）。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Pope Leo’s Christmas warning for a world transformed by AI",
+      "url": "https://edition.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Pope Leo’s Christmas warning for a world transformed by AI",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+        "zh": "教宗利奧給這個被人工智慧改變的世界的聖誕警告",
+        "accepted": [
+          [
+            "Pope",
+            "Leo’s",
+            "Christmas",
+            "warning",
+            "for",
+            "a",
+            "world",
+            "transformed",
+            "by",
+            "AI"
+          ]
+        ],
+        "distractors": [
+          "Leo",
+          "warnings",
+          "in",
+          "the",
+          "transforming",
+          "with"
+        ],
+        "notes": [
+          {
+            "word": "Leo’s",
+            "text": "專有名詞所有格，撇號與 s 結合為單一標籤。",
+            "category": "其他"
+          },
+          {
+            "word": "warning",
+            "text": "單數名詞「警告、告誡」。",
+            "category": "單複數"
+          },
+          {
+            "word": "for",
+            "text": "介係詞，表示警告所針對的對象「給...、針對...」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "a",
+            "text": "不定冠詞，修飾單數名詞 world。",
+            "category": "冠詞"
+          },
+          {
+            "word": "transformed",
+            "text": "過去分詞片語作後位修飾，表示「被...所改變的」。",
+            "category": "時態"
+          },
+          {
+            "word": "by",
+            "text": "介係詞，引出被動動作的施加者（被 AI）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "AI",
+            "text": "專有名詞縮寫（Artificial Intelligence，人工智慧）。",
+            "category": "其他"
           }
         ]
       }
