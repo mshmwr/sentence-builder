@@ -1,785 +1,673 @@
 {
-  "date": "2026-12-25",
-  "fetchedAt": "2026-12-25T23:49:00.537Z",
+  "date": "2026-12-26",
+  "fetchedAt": "2026-12-26T23:31:05.412Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "Meet the new generation of Mexico’s criminal underworld",
-      "url": "https://edition.cnn.com/2026/12/25/americas/mexico-drug-cartels-new-generation-intl-latam",
+      "en": "US flexes military muscle as Trump weighs potential Cuba attack",
+      "url": "https://edition.cnn.com/2026/12/26/politics/us-military-cuba",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Meet the new generation of Mexico’s criminal underworld",
-        "sourceUrl": "https://edition.cnn.com/2026/12/25/americas/mexico-drug-cartels-new-generation-intl-latam",
-        "zh": "認識墨西哥犯罪地下世界的新一代",
+        "sourceEn": "US flexes military muscle as Trump weighs potential Cuba attack",
+        "sourceUrl": "https://edition.cnn.com/2026/12/26/politics/us-military-cuba",
+        "zh": "美軍展現軍事力量，川普正在考量對古巴發動潛在攻擊",
         "accepted": [
           [
-            "Meet",
-            "the",
-            "new",
-            "generation",
-            "of",
-            "Mexico’s",
-            "criminal",
-            "underworld"
-          ]
-        ],
-        "distractors": [
-          "Meets",
-          "a",
-          "generations",
-          "in",
-          "criminals"
-        ],
-        "notes": [
-          {
-            "word": "Meet",
-            "text": "祈使句動詞原形開頭，用於邀請或引導讀者去認識、了解某人或事物。",
-            "category": "時態"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，修飾特定名詞「generation」（這一代）。",
-            "category": "冠詞"
-          },
-          {
-            "word": "generation",
-            "text": "名詞「世代/一代人」，此處為單數型態。",
-            "category": "單複數"
-          },
-          {
-            "word": "of",
-            "text": "介係詞，表示「屬於...的」限定關係。",
-            "category": "介係詞"
-          },
-          {
-            "word": "Mexico’s",
-            "text": "專有名詞的所有格形式，縮寫撇號連同 s 視為單一標籤。",
-            "category": "其他"
-          },
-          {
-            "word": "criminal",
-            "text": "形容詞，修飾名詞 underworld，意為「犯罪的、刑事的」。",
-            "category": "其他"
-          },
-          {
-            "word": "underworld",
-            "text": "名詞，指「地下社會、黑道」，此處指犯罪組織網。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Finland says it shot down a Russian cruise missile that violated its airspace",
-      "url": "https://edition.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Finland says it shot down a Russian cruise missile that violated its airspace",
-        "sourceUrl": "https://edition.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl",
-        "zh": "芬蘭表示擊落了一枚侵犯其領空的俄羅斯巡弋飛彈",
-        "accepted": [
-          [
-            "Finland",
-            "says",
-            "it",
-            "shot",
-            "down",
-            "a",
-            "Russian",
-            "cruise",
-            "missile",
-            "that",
-            "violated",
-            "its",
-            "airspace"
-          ]
-        ],
-        "distractors": [
-          "say",
-          "shoot",
-          "an",
-          "violates",
-          "their"
-        ],
-        "notes": [
-          {
-            "word": "says",
-            "text": "第三人稱單數現在式動詞，用於引述報導內容。",
-            "category": "時態"
-          },
-          {
-            "word": "shot",
-            "text": "過去式動詞，與 down 組成動詞片語「shot down」（擊落）。",
-            "category": "時態"
-          },
-          {
-            "word": "a",
-            "text": "不定冠詞，用於單數可數名詞「cruise missile」前。",
-            "category": "冠詞"
-          },
-          {
-            "word": "cruise",
-            "text": "修飾語名詞「巡弋」，與 missile 組成「巡弋飛彈」。",
-            "category": "其他"
-          },
-          {
-            "word": "that",
-            "text": "關係代名詞，引導關係子句修飾前面的「Russian cruise missile」。",
-            "category": "其他"
-          },
-          {
-            "word": "violated",
-            "text": "過去式動詞，意為「侵犯、違反」。",
-            "category": "時態"
-          },
-          {
-            "word": "its",
-            "text": "代名詞所有格，指代前述國家 Finland 的領空。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Brief truce provides welcome respite for Ukrainians, despite some breaches",
-      "url": "https://edition.cnn.com/2026/12/24/europe/ceasefire-ukraine-russia-hope-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Brief truce provides welcome respite for Ukrainians, despite some breaches",
-        "sourceUrl": "https://edition.cnn.com/2026/12/24/europe/ceasefire-ukraine-russia-hope-intl",
-        "zh": "儘管有一些違規行為，短暫的停火為烏克蘭人提供了難得的喘息機會",
-        "accepted": [
-          [
-            "Brief",
-            "truce",
-            "provides",
-            "welcome",
-            "respite",
-            "for",
-            "Ukrainians",
-            ",",
-            "despite",
-            "some",
-            "breaches"
-          ]
-        ],
-        "distractors": [
-          "provide",
-          "a",
-          "to",
-          "although",
-          "breach"
-        ],
-        "notes": [
-          {
-            "word": "truce",
-            "text": "單數名詞「停火、協定」，在新聞標題中常省略冠詞。",
-            "category": "冠詞"
-          },
-          {
-            "word": "provides",
-            "text": "第三人稱單數現在式動詞，表示「提供」。",
-            "category": "時態"
-          },
-          {
-            "word": "welcome",
-            "text": "形容詞「受歡迎的、令人欣慰的」，此處修飾 respite。",
-            "category": "其他"
-          },
-          {
-            "word": "respite",
-            "text": "名詞「喘息、暫時休戰」，為不可數或單數抽象名詞。",
-            "category": "其他"
-          },
-          {
-            "word": "for",
-            "text": "介係詞，表示受益對象「對...而言、給...」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "Ukrainians",
-            "text": "專有名詞複數，指「烏克蘭人」。",
-            "category": "單複數"
-          },
-          {
-            "word": ",",
-            "text": "逗號標點符號，分隔主要子句與介係詞片語。",
-            "category": "其他"
-          },
-          {
-            "word": "despite",
-            "text": "介係詞「儘管」，後面接名詞片語 some breaches，不能接子句。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "No reports of major strikes amid holiday ceasefire",
-      "url": "https://edition.cnn.com/2026/12/24/world/video/ukraine-russia-holiday-ceasefire-pozzebon-12242p-cnni-fast",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "No reports of major strikes amid holiday ceasefire",
-        "sourceUrl": "https://edition.cnn.com/2026/12/24/world/video/ukraine-russia-holiday-ceasefire-pozzebon-12242p-cnni-fast",
-        "zh": "節日停火期間未收到重大襲擊報告",
-        "accepted": [
-          [
-            "No",
-            "reports",
-            "of",
-            "major",
-            "strikes",
-            "amid",
-            "holiday",
-            "ceasefire"
-          ]
-        ],
-        "distractors": [
-          "report",
-          "on",
-          "in",
-          "strike",
-          "ceasefires"
-        ],
-        "notes": [
-          {
-            "word": "No",
-            "text": "否定形容詞，修飾複數名詞 reports，表示「沒有任何...」。",
-            "category": "其他"
-          },
-          {
-            "word": "reports",
-            "text": "複數名詞「報告、報導」。",
-            "category": "單複數"
-          },
-          {
-            "word": "of",
-            "text": "介係詞，用於連結「reports」與其內容「major strikes」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "strikes",
-            "text": "複數名詞「襲擊、空襲」。",
-            "category": "單複數"
-          },
-          {
-            "word": "amid",
-            "text": "介係詞「在...之中、在...期間」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "ceasefire",
-            "text": "名詞「停火」，與 holiday 組成複合名詞。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas",
-      "url": "https://edition.cnn.com/2026/12/25/politics/epstein-files-democrats-justice-trump-christmas-eve",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas",
-        "sourceUrl": "https://edition.cnn.com/2026/12/25/politics/epstein-files-democrats-justice-trump-christmas-eve",
-        "zh": "隨著愛潑斯坦檔案爭議蔓延至聖誕節，民主黨人與司法部互相指責",
-        "accepted": [
-          [
-            "Democrats",
-            "trade",
-            "barbs",
-            "with",
-            "DOJ",
+            "US",
+            "flexes",
+            "military",
+            "muscle",
             "as",
-            "Epstein",
-            "files",
-            "fight",
-            "spills",
-            "into",
-            "Christmas"
+            "Trump",
+            "weighs",
+            "potential",
+            "Cuba",
+            "attack"
           ]
         ],
         "distractors": [
-          "trades",
-          "barb",
-          "to",
-          "spill",
-          "on"
+          "flex",
+          "weighing",
+          "a",
+          "mechanic"
         ],
         "notes": [
           {
-            "word": "Democrats",
-            "text": "複數專有名詞「民主黨人」，作為句子的主詞。",
-            "category": "單複數"
-          },
-          {
-            "word": "trade",
-            "text": "複數主詞對應的現在式動詞，trade barbs 意為「針鋒相對、互相指責」。",
+            "word": "flexes",
+            "text": "第三人稱單數主詞 US 搭配現在時態動詞 flexes，在標題中意為「展示、炫耀（力量）」。",
             "category": "時態"
           },
           {
-            "word": "barbs",
-            "text": "複數名詞「尖銳言詞、諷刺話」。",
-            "category": "單複數"
-          },
-          {
-            "word": "with",
-            "text": "介係詞，表示與...交鋒或互動。",
-            "category": "介係詞"
+            "word": "muscle",
+            "text": "不可數名詞，在此指「軍事實力」或「力量」。",
+            "category": "其他"
           },
           {
             "word": "as",
-            "text": "連接詞「隨著、當...之際」，引導時間或因果子句。",
+            "text": "從屬連接詞，表示「當……之際」或「隨著」。",
             "category": "其他"
           },
           {
-            "word": "spills",
-            "text": "單數動詞（主詞為 fight），spill into 意為「溢出至、蔓延到」。",
+            "word": "weighs",
+            "text": "動詞表示「權衡、斟酌考量」，主詞為單數的 Trump，故加 s。",
+            "category": "時態"
+          },
+          {
+            "word": "potential",
+            "text": "形容詞，修飾攻擊（attack），意為「潛在的、可能的」。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Rocky US-Cuba relationship comes into focus",
+      "url": "https://edition.cnn.com/2026/12/23/americas/us-cuba-relationship-history-amid-tensions-latam-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Rocky US-Cuba relationship comes into focus",
+        "sourceUrl": "https://edition.cnn.com/2026/12/23/americas/us-cuba-relationship-history-amid-tensions-latam-intl",
+        "zh": "動盪不安的美古關係成為關注焦點",
+        "accepted": [
+          [
+            "Rocky",
+            "US-Cuba",
+            "relationship",
+            "comes",
+            "into",
+            "focus"
+          ]
+        ],
+        "distractors": [
+          "come",
+          "in",
+          "the",
+          "rocking"
+        ],
+        "notes": [
+          {
+            "word": "Rocky",
+            "text": "形容詞，字面為「多石的」，在此比喻「艱難的、動盪不安的」。",
+            "category": "其他"
+          },
+          {
+            "word": "relationship",
+            "text": "主詞為單數名詞「關係」，搭配單數動詞 comes。",
+            "category": "單複數"
+          },
+          {
+            "word": "comes",
+            "text": "主詞為第三人稱單數（relationship），動詞使用單數現在式。 ",
             "category": "時態"
           },
           {
             "word": "into",
-            "text": "介係詞，表示進入某個時間點或狀態。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
-      "url": "https://edition.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
-        "sourceUrl": "https://edition.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam",
-        "zh": "被解職的孟加拉總理謝赫·哈西娜計劃不顧風險於週一返回",
-        "accepted": [
-          [
-            "Ousted",
-            "Bangladeshi",
-            "PM",
-            "Sheikh",
-            "Hasina",
-            "plans",
-            "to",
-            "return",
-            "on",
-            "Monday",
-            "despite",
-            "risks"
-          ]
-        ],
-        "distractors": [
-          "Oust",
-          "plan",
-          "returning",
-          "at",
-          "risk"
-        ],
-        "notes": [
-          {
-            "word": "Ousted",
-            "text": "分詞當形容詞使用，意為「被驅逐的、被罷黜的」。",
-            "category": "時態"
-          },
-          {
-            "word": "plans",
-            "text": "第三人稱單數現在式動詞，後面接不定詞 to return。",
-            "category": "時態"
-          },
-          {
-            "word": "to",
-            "text": "不定詞符號，後接原形動詞 return。",
-            "category": "其他"
-          },
-          {
-            "word": "on",
-            "text": "介係詞，用於具體的星期或日期（on Monday）。",
+            "text": "介係詞，與 come 搭配形成「come into focus（成為焦點）」的固定搭配。",
             "category": "介係詞"
           },
           {
-            "word": "despite",
-            "text": "介係詞「儘管」，後接名詞 risks。",
-            "category": "介係詞"
-          },
-          {
-            "word": "risks",
-            "text": "複數名詞「風險」。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Family seeks answers after Oregon police officer fatally shoots a young woman",
-      "url": "https://edition.cnn.com/2026/12/25/us/oregon-police-shooting",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Family seeks answers after Oregon police officer fatally shoots a young woman",
-        "sourceUrl": "https://edition.cnn.com/2026/12/25/us/oregon-police-shooting",
-        "zh": "俄勒岡州警官致命槍殺一名年輕女子後，家屬尋求答案",
-        "accepted": [
-          [
-            "Family",
-            "seeks",
-            "answers",
-            "after",
-            "Oregon",
-            "police",
-            "officer",
-            "fatally",
-            "shoots",
-            "a",
-            "young",
-            "woman"
-          ]
-        ],
-        "distractors": [
-          "seek",
-          "answer",
-          "before",
-          "shot",
-          "an"
-        ],
-        "notes": [
-          {
-            "word": "seeks",
-            "text": "單數動詞（集合名詞 Family 視為單體），意為「尋求」。",
-            "category": "時態"
-          },
-          {
-            "word": "answers",
-            "text": "複數名詞「解答、說明」。",
-            "category": "單複數"
-          },
-          {
-            "word": "after",
-            "text": "從屬連接詞「在...之後」，引導時間子句。",
-            "category": "其他"
-          },
-          {
-            "word": "fatally",
-            "text": "副詞，修飾動詞 shoots，意為「致命地」。",
-            "category": "其他"
-          },
-          {
-            "word": "shoots",
-            "text": "新聞標題常以現在式代替過去發生的事件（槍擊）。",
-            "category": "時態"
-          },
-          {
-            "word": "a",
-            "text": "不定冠詞，修飾單數名詞「young woman」。",
+            "word": "focus",
+            "text": "名詞，在此指「焦點」，前不加冠詞。 ",
             "category": "冠詞"
           }
         ]
       }
     },
     {
-      "en": "When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge",
-      "url": "https://edition.cnn.com/2026/12/25/health/misophonia-conversation-partner",
+      "en": "Cubans face anxious Christmas season amid US pressure",
+      "url": "https://edition.cnn.com/2026/12/25/world/video/cuba-christmas-us-pressure-digvid-vrtc",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge",
-        "sourceUrl": "https://edition.cnn.com/2026/12/25/health/misophonia-conversation-partner",
-        "zh": "當摯愛的人患有恐音症時，餐桌旁的節日聚會可能會讓全家人感到神經緊張",
+        "sourceEn": "Cubans face anxious Christmas season amid US pressure",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/world/video/cuba-christmas-us-pressure-digvid-vrtc",
+        "zh": "在美國壓力下，古巴人面臨不安的聖誕假期",
         "accepted": [
           [
-            "When",
-            "a",
-            "loved",
-            "one",
-            "has",
-            "misophonia",
-            ",",
-            "holiday",
-            "gatherings",
-            "around",
-            "the",
-            "table",
-            "can",
-            "leave",
-            "the",
-            "whole",
-            "family",
-            "feeling",
-            "on",
-            "edge"
-          ]
-        ],
-        "distractors": [
-          "have",
-          "a",
-          "gathering",
-          "leaves",
-          "feel",
-          "in"
-        ],
-        "notes": [
-          {
-            "word": "When",
-            "text": "時間連接詞，引導條件/時間子句「當...時」。",
-            "category": "其他"
-          },
-          {
-            "word": "loved",
-            "text": "過去分詞作形容詞，loved one 意為「摯愛的人、家人」。",
-            "category": "其他"
-          },
-          {
-            "word": "has",
-            "text": "第三人稱單數現在式動詞（主詞為 loved one）。",
-            "category": "時態"
-          },
-          {
-            "word": "misophonia",
-            "text": "不可數專有名詞「恐音症」（對特定聲音產生厭惡或焦慮的症狀）。",
-            "category": "其他"
-          },
-          {
-            "word": "gatherings",
-            "text": "複數名詞「聚會」，為主要子句的主詞。",
-            "category": "單複數"
-          },
-          {
-            "word": "around",
-            "text": "介係詞，表示「在...圍繞/周圍」（around the table 圍繞餐桌）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "leave",
-            "text": "情態助動詞 can 後接原形動詞 leave，意為「使...處於某種狀態」。",
-            "category": "時態"
-          },
-          {
-            "word": "feeling",
-            "text": "現在分詞，作受詞補語（leave the family feeling...）。",
-            "category": "其他"
-          },
-          {
-            "word": "on",
-            "text": "介係詞，與 edge 組成片語「on edge」（緊張不安的、神經緊繃的）。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "‘What the actual heck?’: US superstores surprise international visitors",
-      "url": "https://edition.cnn.com/2026/12/25/travel/us-superstores-international-tourists",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "‘What the actual heck?’: US superstores surprise international visitors",
-        "sourceUrl": "https://edition.cnn.com/2026/12/25/travel/us-superstores-international-tourists",
-        "zh": "「到底搞什麼鬼？」：美國大型超市讓國際遊客感到驚訝",
-        "accepted": [
-          [
-            "‘",
-            "What",
-            "the",
-            "actual",
-            "heck",
-            "?",
-            "’",
-            ":",
-            "US",
-            "superstores",
-            "surprise",
-            "international",
-            "visitors"
-          ]
-        ],
-        "distractors": [
-          "a",
-          "superstore",
-          "surprises",
-          "an",
-          "visiting"
-        ],
-        "notes": [
-          {
-            "word": "‘",
-            "text": "前單引號標點符號，必須獨立作為一個標籤。",
-            "category": "其他"
-          },
-          {
-            "word": "actual",
-            "text": "形容詞，用於加強感嘆語氣（What the actual...）。",
-            "category": "其他"
-          },
-          {
-            "word": "heck",
-            "text": "名詞/感嘆詞，為 hell 的委婉說法。",
-            "category": "其他"
-          },
-          {
-            "word": "?",
-            "text": "問號標點符號，位於引號內部。",
-            "category": "其他"
-          },
-          {
-            "word": "’",
-            "text": "後單引號標點符號。",
-            "category": "其他"
-          },
-          {
-            "word": ":",
-            "text": "冒號標點符號，用於分隔引言與主題報導。",
-            "category": "其他"
-          },
-          {
-            "word": "superstores",
-            "text": "複數名詞「大型超市、超級賣場」。",
-            "category": "單複數"
-          },
-          {
-            "word": "surprise",
-            "text": "複數動詞現在式，意為「使...驚訝」。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Why ‘Home Alone 2’ nostalgia will feel different this year",
-      "url": "https://edition.cnn.com/2026/12/25/entertainment/home-alone-2-emotional-catherine-ohara",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Why ‘Home Alone 2’ nostalgia will feel different this year",
-        "sourceUrl": "https://edition.cnn.com/2026/12/25/entertainment/home-alone-2-emotional-catherine-ohara",
-        "zh": "為什麼《小鬼當家 2》的懷舊之情今年感覺會有所不同",
-        "accepted": [
-          [
-            "Why",
-            "‘",
-            "Home",
-            "Alone",
-            "2",
-            "’",
-            "nostalgia",
-            "will",
-            "feel",
-            "different",
-            "this",
-            "year"
-          ]
-        ],
-        "distractors": [
-          "would",
-          "feels",
-          "differently",
-          "these",
-          "years"
-        ],
-        "notes": [
-          {
-            "word": "Why",
-            "text": "疑問副詞，引導名詞子句（為什麼...）。",
-            "category": "其他"
-          },
-          {
-            "word": "‘",
-            "text": "前單引號標點符號，標示電影名稱開頭。",
-            "category": "其他"
-          },
-          {
-            "word": "’",
-            "text": "後單引號標點符號，標示電影名稱結尾。",
-            "category": "其他"
-          },
-          {
-            "word": "nostalgia",
-            "text": "不可數名詞「懷舊感、思鄉情結」，為子句的主詞。",
-            "category": "單複數"
-          },
-          {
-            "word": "will",
-            "text": "未來式助動詞，後接原形動詞 feel。",
-            "category": "時態"
-          },
-          {
-            "word": "feel",
-            "text": "連綴動詞原形，後接形容詞 different 作補語。",
-            "category": "時態"
-          },
-          {
-            "word": "different",
-            "text": "形容詞「不同的」，作為連綴動詞 feel 的主詞補語。",
-            "category": "其他"
-          },
-          {
-            "word": "this",
-            "text": "指示代名詞/形容詞，修飾單數名詞 year（今年）。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Pope Leo’s Christmas warning for a world transformed by AI",
-      "url": "https://edition.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Pope Leo’s Christmas warning for a world transformed by AI",
-        "sourceUrl": "https://edition.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
-        "zh": "教宗利奧給這個被人工智慧改變的世界的聖誕警告",
-        "accepted": [
-          [
-            "Pope",
-            "Leo’s",
+            "Cubans",
+            "face",
+            "anxious",
             "Christmas",
-            "warning",
-            "for",
-            "a",
-            "world",
-            "transformed",
-            "by",
-            "AI"
+            "season",
+            "amid",
+            "US",
+            "pressure"
           ]
         ],
         "distractors": [
-          "Leo",
-          "warnings",
-          "in",
-          "the",
-          "transforming",
+          "faces",
+          "anxiously",
+          "under",
+          "pressures"
+        ],
+        "notes": [
+          {
+            "word": "Cubans",
+            "text": "複數專有名詞主詞「古巴人們」，搭配複數動詞 face。",
+            "category": "單複數"
+          },
+          {
+            "word": "face",
+            "text": "動詞「面臨」，主詞為複數，故使用原形動詞。",
+            "category": "時態"
+          },
+          {
+            "word": "anxious",
+            "text": "形容詞，修飾名詞 season，表示「令人焦慮不安的」。",
+            "category": "其他"
+          },
+          {
+            "word": "amid",
+            "text": "介係詞，意為「在……之中」或「在……情況下」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "pressure",
+            "text": "不可數名詞，意為「壓力」。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Zelensky warns of more Russian attacks after strikes on Kyiv leave large swaths without water, power",
+      "url": "https://edition.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Zelensky warns of more Russian attacks after strikes on Kyiv leave large swaths without water, power",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk",
+        "zh": "澤倫斯基警告俄羅斯將發動更多襲擊；先前對基輔的打擊造成大範圍停水停電",
+        "accepted": [
+          [
+            "Zelensky",
+            "warns",
+            "of",
+            "more",
+            "Russian",
+            "attacks",
+            "after",
+            "strikes",
+            "on",
+            "Kyiv",
+            "leave",
+            "large",
+            "swaths",
+            "without",
+            "water",
+            ",",
+            "power"
+          ]
+        ],
+        "distractors": [
+          "warned",
+          "leaves",
+          "swath",
           "with"
         ],
         "notes": [
           {
-            "word": "Leo’s",
-            "text": "專有名詞所有格，撇號與 s 結合為單一標籤。",
-            "category": "其他"
-          },
-          {
-            "word": "warning",
-            "text": "單數名詞「警告、告誡」。",
-            "category": "單複數"
-          },
-          {
-            "word": "for",
-            "text": "介係詞，表示警告所針對的對象「給...、針對...」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "a",
-            "text": "不定冠詞，修飾單數名詞 world。",
-            "category": "冠詞"
-          },
-          {
-            "word": "transformed",
-            "text": "過去分詞片語作後位修飾，表示「被...所改變的」。",
+            "word": "warns",
+            "text": "新聞標題常以現在式表示最近發生的動作，主詞單數故加 s。",
             "category": "時態"
           },
           {
-            "word": "by",
-            "text": "介係詞，引出被動動作的施加者（被 AI）。",
+            "word": "of",
+            "text": "warn 可搭配介係詞 of，表示「就……發出警告」。",
             "category": "介係詞"
           },
           {
-            "word": "AI",
-            "text": "專有名詞縮寫（Artificial Intelligence，人工智慧）。",
+            "word": "strikes",
+            "text": "複數名詞，指「空襲、軍事打擊」。",
+            "category": "單複數"
+          },
+          {
+            "word": "leave",
+            "text": "複數主詞 strikes 搭配的原形動詞，在此表示「導致……處於某種狀態」。",
+            "category": "時態"
+          },
+          {
+            "word": "swaths",
+            "text": "名詞複數，大片區域，常與 large 連用（large swaths of...）。",
             "category": "其他"
+          },
+          {
+            "word": "without",
+            "text": "介係詞，表示「沒有、缺乏」。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "See the aftermath of attacks on Ukraine",
+      "url": "https://edition.cnn.com/2026/12/26/world/video/russia-unleashes-attacks-on-ukraine-as-christmas-truce-ends-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "See the aftermath of attacks on Ukraine",
+        "sourceUrl": "https://edition.cnn.com/2026/12/26/world/video/russia-unleashes-attacks-on-ukraine-as-christmas-truce-ends-vrtc",
+        "zh": "看看烏克蘭遭受襲擊後的景況",
+        "accepted": [
+          [
+            "See",
+            "the",
+            "aftermath",
+            "of",
+            "attacks",
+            "on",
+            "Ukraine"
+          ]
+        ],
+        "distractors": [
+          "Saw",
+          "a",
+          "aftermaths",
+          "in"
+        ],
+        "notes": [
+          {
+            "word": "See",
+            "text": "祈使句動詞原形開頭，邀請或命令讀者觀看。",
+            "category": "時態"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，指定特定的「餘波、餘震狀況（aftermath）」。",
+            "category": "冠詞"
+          },
+          {
+            "word": "aftermath",
+            "text": "名詞，指（不幸事件、戰爭後的）餘波、災後景況。",
+            "category": "其他"
+          },
+          {
+            "word": "of",
+            "text": "介係詞，表示「……的（後果）」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "on",
+            "text": "攻擊（attacks）對象前習慣搭配介係詞 on。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
+      "url": "https://edition.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
+        "sourceUrl": "https://edition.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
+        "zh": "如果你擔心人工智慧會消滅人文學位，那你會討厭中國正在發生的事情",
+        "accepted": [
+          [
+            "If",
+            "you",
+            "fear",
+            "AI",
+            "will",
+            "kill",
+            "arts",
+            "degrees",
+            ",",
+            "you’ll",
+            "hate",
+            "what’s",
+            "happening",
+            "in",
+            "China"
+          ]
+        ],
+        "distractors": [
+          "fears",
+          "killed",
+          "hated",
+          "happen"
+        ],
+        "notes": [
+          {
+            "word": "fear",
+            "text": "條件句（If）的現在式動詞，主詞為 you。",
+            "category": "時態"
+          },
+          {
+            "word": "will",
+            "text": "助動詞，用於賓語從句中表示將來發生的威脅。",
+            "category": "時態"
+          },
+          {
+            "word": "degrees",
+            "text": "可數名詞複數，指「學位」。",
+            "category": "單複數"
+          },
+          {
+            "word": "you’ll",
+            "text": "you will 的縮寫，主要子句的未來時態。",
+            "category": "時態"
+          },
+          {
+            "word": "what’s",
+            "text": "what is 的縮寫，引導名詞子句當作 hate 的受詞。",
+            "category": "其他"
+          },
+          {
+            "word": "happening",
+            "text": "進行式分詞，與 is（縮寫於 what's 中）組成現在進行式。 ",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Pope Leo issues ‘wake-up call’ over AI during Christmas message",
+      "url": "https://edition.cnn.com/2026/12/25/world/video/pope-leos-wake-up-call-needed-on-ai-during-christmas-message",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Pope Leo issues ‘wake-up call’ over AI during Christmas message",
+        "sourceUrl": "https://edition.cnn.com/2026/12/25/world/video/pope-leos-wake-up-call-needed-on-ai-during-christmas-message",
+        "zh": "教宗利奧在聖誕訊息中就人工智慧發出「警鐘」",
+        "accepted": [
+          [
+            "Pope",
+            "Leo",
+            "issues",
+            "‘wake-up",
+            "call’",
+            "over",
+            "AI",
+            "during",
+            "Christmas",
+            "message"
+          ]
+        ],
+        "distractors": [
+          "issued",
+          "issue",
+          "under",
+          "a"
+        ],
+        "notes": [
+          {
+            "word": "issues",
+            "text": "動詞「發佈、發出」，主詞為單數教宗 Pope Leo，故加 s。",
+            "category": "時態"
+          },
+          {
+            "word": "‘wake-up",
+            "text": "組合形容詞「警醒的」，在單號內與 call 組成「警鐘、警訊」。",
+            "category": "其他"
+          },
+          {
+            "word": "over",
+            "text": "介係詞，在此表示「關於、針對（AI 議題）」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "during",
+            "text": "介係詞，表示「在……期間」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "message",
+            "text": "名詞，在此指「文告、致詞、訊息」。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+      "url": "https://edition.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+        "sourceUrl": "https://edition.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl",
+        "zh": "以色列表示，其在六月以來首次對貝魯特附近的襲擊中 targeting 真主黨軍事首領",
+        "accepted": [
+          [
+            "Israel",
+            "says",
+            "it",
+            "targeted",
+            "Hezbollah",
+            "military",
+            "chief",
+            "in",
+            "first",
+            "strike",
+            "near",
+            "Beirut",
+            "since",
+            "June"
+          ]
+        ],
+        "distractors": [
+          "say",
+          "targeting",
+          "a",
+          "for"
+        ],
+        "notes": [
+          {
+            "word": "says",
+            "text": "主要子句動詞，現在式表示報導現狀。",
+            "category": "時態"
+          },
+          {
+            "word": "targeted",
+            "text": "從屬子句動詞，過去式表示已執行的瞄準打擊動作。",
+            "category": "時態"
+          },
+          {
+            "word": "chief",
+            "text": "名詞，指「首領、領袖」。",
+            "category": "其他"
+          },
+          {
+            "word": "in",
+            "text": "介係詞，表示「在……（行動/襲擊）之中」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "first",
+            "text": "序數，修飾打擊（strike）。",
+            "category": "冠詞"
+          },
+          {
+            "word": "since",
+            "text": "介係詞，表示「自從（六月）」。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Potent nor’easter threatens heavy rain, snow and wind across Northeast US",
+      "url": "https://edition.cnn.com/2026/12/26/weather/developing-noreaster-after-christmas-climate",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Potent nor’easter threatens heavy rain, snow and wind across Northeast US",
+        "sourceUrl": "https://edition.cnn.com/2026/12/26/weather/developing-noreaster-after-christmas-climate",
+        "zh": "強勁的東北風暴威脅著美國東北部，帶來大雨、大雪與強風",
+        "accepted": [
+          [
+            "Potent",
+            "nor’easter",
+            "threatens",
+            "heavy",
+            "rain",
+            ",",
+            "snow",
+            "and",
+            "wind",
+            "across",
+            "Northeast",
+            "US"
+          ]
+        ],
+        "distractors": [
+          "threaten",
+          "heavily",
+          "through",
+          "winds"
+        ],
+        "notes": [
+          {
+            "word": "Potent",
+            "text": "形容詞，意為「強效的、強烈的、強勁的」。",
+            "category": "其他"
+          },
+          {
+            "word": "nor’easter",
+            "text": "美東特有的專有名詞「東北風暴」，包含縮寫撇號。",
+            "category": "其他"
+          },
+          {
+            "word": "threatens",
+            "text": "動詞「威脅要帶來」，主詞為單數風暴，故加 s。",
+            "category": "時態"
+          },
+          {
+            "word": "rain",
+            "text": "不可數名詞，意為「降雨」。",
+            "category": "單複數"
+          },
+          {
+            "word": "across",
+            "text": "介係詞，表示「橫跨、遍及（某地區）」。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "New heart disease guidelines change how doctors calculate risk — and how you can lower it",
+      "url": "https://edition.cnn.com/2026/12/26/health/heart-disease-risk-conversation-partner",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "New heart disease guidelines change how doctors calculate risk — and how you can lower it",
+        "sourceUrl": "https://edition.cnn.com/2026/12/26/health/heart-disease-risk-conversation-partner",
+        "zh": "新版心髒病指南改變了醫生計算風險的方式，也改變了你降低風險的方法",
+        "accepted": [
+          [
+            "New",
+            "heart",
+            "disease",
+            "guidelines",
+            "change",
+            "how",
+            "doctors",
+            "calculate",
+            "risk",
+            "—",
+            "and",
+            "how",
+            "you",
+            "can",
+            "lower",
+            "it"
+          ]
+        ],
+        "distractors": [
+          "changes",
+          "calculates",
+          "lowering",
+          "a"
+        ],
+        "notes": [
+          {
+            "word": "guidelines",
+            "text": "複數主詞「指南」，搭配複數原形動詞 change。",
+            "category": "單複數"
+          },
+          {
+            "word": "change",
+            "text": "現在式動詞，主詞為複數名詞 guidelines。",
+            "category": "時態"
+          },
+          {
+            "word": "how",
+            "text": "疑問副詞引導名詞子句，表示「如何、方式」。",
+            "category": "其他"
+          },
+          {
+            "word": "calculate",
+            "text": "動詞「計算」，主詞為複數 doctors。",
+            "category": "時態"
+          },
+          {
+            "word": "lower",
+            "text": "助動詞 can 後方接原形動詞，表示「降低」。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Jet Li reveals why ‘Romeo Must Die’ was the $25 million ‘sh*t burger’ that changed his life",
+      "url": "https://edition.cnn.com/2026/12/26/entertainment/video/jet-li-romeo-must-die-aaliyah-ilyw-ftrs-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Jet Li reveals why ‘Romeo Must Die’ was the $25 million ‘sh*t burger’ that changed his life",
+        "sourceUrl": "https://edition.cnn.com/2026/12/26/entertainment/video/jet-li-romeo-must-die-aaliyah-ilyw-ftrs-vrtc",
+        "zh": "李連杰透露為什麼《致命羅密歐》這部價值 2500 萬美元的「爛片」改變了他的生活",
+        "accepted": [
+          [
+            "Jet",
+            "Li",
+            "reveals",
+            "why",
+            "‘Romeo",
+            "Must",
+            "Die’",
+            "was",
+            "the",
+            "$25",
+            "million",
+            "‘sh*t",
+            "burger’",
+            "that",
+            "changed",
+            "his",
+            "life"
+          ]
+        ],
+        "distractors": [
+          "revealed",
+          "is",
+          "changing",
+          "a"
+        ],
+        "notes": [
+          {
+            "word": "reveals",
+            "text": "主要子句動詞，現在式表示揭露的動作或內容。",
+            "category": "時態"
+          },
+          {
+            "word": "Must",
+            "text": "情態助動詞，用於電影名稱內表示「必須」。",
+            "category": "時態"
+          },
+          {
+            "word": "was",
+            "text": "名詞子句過去式動詞，指當年的事實狀況。",
+            "category": "時態"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，修飾特定的 2500 萬美元電影。 ",
+            "category": "冠詞"
+          },
+          {
+            "word": "that",
+            "text": "關係代名詞，引導形容詞子句修飾這部電影/形容詞名詞組。",
+            "category": "其他"
+          },
+          {
+            "word": "changed",
+            "text": "過去式動詞，指已經改變了他的生活。",
+            "category": "時態"
           }
         ]
       }
