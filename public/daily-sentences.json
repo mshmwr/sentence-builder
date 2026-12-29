@@ -1,714 +1,805 @@
 {
-  "date": "2026-12-27",
-  "fetchedAt": "2026-12-27T23:37:14.111Z",
+  "date": "2026-12-29",
+  "fetchedAt": "2026-12-29T02:52:21.972Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "Trump says he won’t sign chip export bill, but will allow it to take effect",
-      "url": "https://edition.cnn.com/2026/12/27/politics/trump-ai-chip-bill",
+      "en": "CNN reports from Cuban attack site",
+      "url": "https://edition.cnn.com/2026/12/28/world/video/havana-cuba-us-strike-location-digvid-vrtc",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Trump says he won’t sign chip export bill, but will allow it to take effect",
-        "sourceUrl": "https://edition.cnn.com/2026/12/27/politics/trump-ai-chip-bill",
-        "zh": "川普表示他不會簽署晶片出口法案，但會允許其生效",
+        "sourceEn": "CNN reports from Cuban attack site",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/havana-cuba-us-strike-location-digvid-vrtc",
+        "zh": "CNN 從古巴遇襲地點帶來報導",
         "accepted": [
           [
-            "Trump",
-            "says",
-            "he",
-            "won’t",
-            "sign",
-            "chip",
-            "export",
-            "bill",
-            ",",
-            "but",
-            "will",
-            "allow",
-            "it",
-            "to",
-            "take",
-            "effect"
+            "CNN",
+            "reports",
+            "from",
+            "Cuban",
+            "attack",
+            "site"
           ]
         ],
         "distractors": [
-          "sign",
-          "signing",
-          "taking",
-          "effects",
-          "to"
+          "reporting",
+          "report",
+          "at",
+          "to",
+          "attacks"
         ],
         "notes": [
           {
-            "word": "says",
-            "text": "主要動詞使用現在簡單式，報導傳達目前的立場或聲明。",
+            "word": "CNN",
+            "text": "美國有線電視新聞網，為專有名詞，在此作為單數主詞。",
+            "category": "單複數"
+          },
+          {
+            "word": "reports",
+            "text": "頭條新聞常採用現在簡單式（第三人稱單數動詞加 -s）來表現新聞的即時性與現場感。",
             "category": "時態"
           },
           {
-            "word": "won’t",
-            "text": "will not 的縮寫，後面接原形動詞 sign，表示未來的意願或決定。",
-            "category": "時態"
+            "word": "from",
+            "text": "介係詞，表示「從……（地點）」，指報導的發出地點。",
+            "category": "介係詞"
           },
           {
-            "word": "chip",
-            "text": "此處作為名詞修飾語（名詞當形容詞用），修飾後面的 export bill。",
+            "word": "Cuban",
+            "text": "Cuba（古巴）的形容詞形式，意為「古巴的」。",
             "category": "其他"
           },
           {
-            "word": "will",
-            "text": "情態助動詞，後面同樣搭配原形動詞 allow。",
-            "category": "時態"
-          },
-          {
-            "word": "allow",
-            "text": "常用句型為 allow + 莫人/物 + to + 原形動詞，表示「允許某事物去做某事」。",
+            "word": "attack",
+            "text": "在此作名詞修飾語（名詞轉形容詞使用），修飾地點 site，意為「遭受攻擊的」。",
             "category": "其他"
           },
           {
-            "word": "effect",
-            "text": "片語 take effect 表示「生效」或「開始起作用」，在此 effect 為單數不可數名詞用法。",
-            "category": "其他"
+            "word": "site",
+            "text": "名詞，意為「地點、現場」，前面無冠詞為頭條標題省去冠詞的常見風格。",
+            "category": "冠詞"
           }
         ]
       }
     },
     {
-      "en": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
-      "url": "https://edition.cnn.com/2026/12/27/europe/ukraine-russia-ballistic-missile-intl",
+      "en": "Dancing couple who went viral share why they are celebrating US strikes on Cuba",
+      "url": "https://edition.cnn.com/2026/12/28/world/video/dancing-couple-viral-celebrating-us-strikes-cuba-digvid-vrtc",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
-        "sourceUrl": "https://edition.cnn.com/2026/12/27/europe/ukraine-russia-ballistic-missile-intl",
-        "zh": "澤倫斯基表示，烏克蘭首次使用國產彈道飛彈打擊俄羅斯境內目標",
+        "sourceEn": "Dancing couple who went viral share why they are celebrating US strikes on Cuba",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/dancing-couple-viral-celebrating-us-strikes-cuba-digvid-vrtc",
+        "zh": "爆紅的跳舞情侶分享他們為何慶祝美國對古巴的打擊",
         "accepted": [
           [
-            "Ukraine",
+            "Dancing",
+            "couple",
+            "who",
+            "went",
+            "viral",
+            "share",
+            "why",
+            "they",
+            "are",
+            "celebrating",
+            "US",
             "strikes",
-            "inside",
-            "Russia",
-            "using",
-            "its",
-            "own",
-            "ballistic",
-            "missile",
-            "for",
-            "first",
-            "time",
-            ",",
-            "Zelensky",
-            "says"
+            "on",
+            "Cuba"
           ]
         ],
         "distractors": [
-          "struck",
-          "used",
-          "a",
-          "the",
-          "times"
+          "go",
+          "shares",
+          "celebrate",
+          "in",
+          "striking",
+          "which"
         ],
         "notes": [
+          {
+            "word": "Dancing",
+            "text": "現在分詞作形容詞修飾 couple，意為「跳舞中的」。",
+            "category": "其他"
+          },
+          {
+            "word": "couple",
+            "text": "主詞「情侶/夫婦」，在此被視為複數主詞（指兩個人），故後面動詞搭配 share（複數形式）。",
+            "category": "單複數"
+          },
+          {
+            "word": "who",
+            "text": "關係代名詞，引導形容詞子句修飾先行詞 couple（指人）。",
+            "category": "其他"
+          },
+          {
+            "word": "went",
+            "text": "動詞 go 的過去式；片語 go viral 意為「在網路上爆紅/瘋傳」。",
+            "category": "時態"
+          },
+          {
+            "word": "share",
+            "text": "主要動詞，對應複數主詞 couple，用原型動詞。",
+            "category": "時態"
+          },
+          {
+            "word": "are celebrating",
+            "text": "現在進行式，強調當前正在進行的慶祝行為。",
+            "category": "時態"
+          },
           {
             "word": "strikes",
-            "text": "新聞標題常使用現在簡單式代替過去式，以增加事件的即時感與現場感。",
-            "category": "時態"
+            "text": "名詞複數形，意為「軍事打擊、空襲」。",
+            "category": "單複數"
           },
           {
-            "word": "inside",
-            "text": "介係詞，表示「在……內部」或「在……境內」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "using",
-            "text": "現在分詞短語引導的伴隨狀語，表示進行打擊時所使用的手段或工具。",
-            "category": "其他"
-          },
-          {
-            "word": "its",
-            "text": "所有格代名詞，指代前面的烏克蘭（Ukraine）。",
-            "category": "其他"
-          },
-          {
-            "word": "ballistic",
-            "text": "形容詞「彈道的」，常與 missile（飛彈）連用組成專有名詞短語。",
-            "category": "其他"
-          },
-          {
-            "word": "for",
-            "text": "用於固定介係詞短語 for [the] first time，表示「第一次」。",
+            "word": "on",
+            "text": "介係詞，strike on ... 表示「對……進行打擊/攻擊」。",
             "category": "介係詞"
           }
         ]
       }
     },
     {
-      "en": "Caribbean bloc offers to mediate, warns of ‘serious impact’ from possible US action in Cuba",
-      "url": "https://edition.cnn.com/2026/12/27/americas/caricom-mediation-us-cuba-tensions-intl-latam",
+      "en": "Protests flare up around the world",
+      "url": "https://edition.cnn.com/2026/12/28/world/video/cuba-us-strikes-protest-vrtc",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Caribbean bloc offers to mediate, warns of ‘serious impact’ from possible US action in Cuba",
-        "sourceUrl": "https://edition.cnn.com/2026/12/27/americas/caricom-mediation-us-cuba-tensions-intl-latam",
-        "zh": "加勒比海共同體提供斡旋，並警告美國對古巴可能採取的行動將帶來「嚴重影響」",
+        "sourceEn": "Protests flare up around the world",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/cuba-us-strikes-protest-vrtc",
+        "zh": "世界各地爆發抗議活動",
         "accepted": [
           [
-            "Caribbean",
-            "bloc",
-            "offers",
-            "to",
-            "mediate",
-            ",",
-            "warns",
-            "of",
-            "‘",
-            "serious",
-            "impact",
-            "’",
-            "from",
-            "possible",
+            "Protests",
+            "flare",
+            "up",
+            "around",
+            "the",
+            "world"
+          ]
+        ],
+        "distractors": [
+          "flares",
+          "flaring",
+          "in",
+          "a",
+          "protest"
+        ],
+        "notes": [
+          {
+            "word": "Protests",
+            "text": "複數名詞作主詞，意為「抗議活動」。",
+            "category": "單複數"
+          },
+          {
+            "word": "flare",
+            "text": "動詞，搭配複數主詞用原型。片語 flare up 意為「突然爆發、加劇」。",
+            "category": "時態"
+          },
+          {
+            "word": "up",
+            "text": "副詞粒子，與 flare 組成動詞片語 flare up。",
+            "category": "其他"
+          },
+          {
+            "word": "around",
+            "text": "介係詞，around the world 意為「全世界各地/環繞全球」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，the world 為固定用法，指我們所處的這個世界。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Trump: US may ‘go all the way’",
+      "url": "https://edition.cnn.com/2026/12/28/politics/video/trump-cuba-further-action-collapse-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Trump: US may ‘go all the way’",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/video/trump-cuba-further-action-collapse-digvid-vrtc",
+        "zh": "川普：美國可能會「走到底」",
+        "accepted": [
+          [
+            ":",
+            "may",
             "US",
-            "action",
+            "Trump",
+            "all",
+            "the",
+            "way",
+            "‘",
+            "go",
+            "’"
+          ],
+          [
+            "Trump",
+            ":",
+            "US",
+            "may",
+            "‘",
+            "go",
+            "all",
+            "the",
+            "way",
+            "’"
+          ]
+        ],
+        "distractors": [
+          "might",
+          "goes",
+          "to",
+          "a",
+          "went"
+        ],
+        "notes": [
+          {
+            "word": "Trump",
+            "text": "專有名詞，指川普。新聞標題常用「人名:」省略 said（說）。",
+            "category": "其他"
+          },
+          {
+            "word": ":",
+            "text": "冒號在新聞標題中常代表引用某人的言論。",
+            "category": "其他"
+          },
+          {
+            "word": "US",
+            "text": "專有名詞簡寫，指美國（United States），標題中常省略前面的定冠詞 the。",
+            "category": "冠詞"
+          },
+          {
+            "word": "may",
+            "text": "情態助動詞，表示可能性「可能」，後接原型動詞 go。",
+            "category": "時態"
+          },
+          {
+            "word": "‘",
+            "text": "單引號開頭，用於標題中標示直接引語或強調用語。",
+            "category": "其他"
+          },
+          {
+            "word": "go",
+            "text": "助動詞 may 後面的原型動詞。go all the way 意為「堅持到底、採取最極端/徹底的行動」。",
+            "category": "時態"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，all the way 為固定片語，不可省略 the。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "How Rubio engineered the admin’s policy",
+      "url": "https://edition.cnn.com/2026/12/28/politics/video/marco-rubio-trump-strike-cuba-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "How Rubio engineered the admin’s policy",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/video/marco-rubio-trump-strike-cuba-vrtc",
+        "zh": "魯比歐是如何一手策劃政府的政策",
+        "accepted": [
+          [
+            "How",
+            "Rubio",
+            "engineered",
+            "the",
+            "admin’s",
+            "policy"
+          ]
+        ],
+        "distractors": [
+          "engineers",
+          "engineering",
+          "a",
+          "policies",
+          "admin"
+        ],
+        "notes": [
+          {
+            "word": "How",
+            "text": "疑問副詞，引導間接問句或專題報導標題，意為「如何/怎樣」。",
+            "category": "其他"
+          },
+          {
+            "word": "Rubio",
+            "text": "人名（魯比歐），專有名詞。",
+            "category": "其他"
+          },
+          {
+            "word": "engineered",
+            "text": "動詞過去式，原意為「工程設計」，在此引申為「精心策劃、主導」。",
+            "category": "時態"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，修飾特定政府的政策。",
+            "category": "冠詞"
+          },
+          {
+            "word": "admin’s",
+            "text": "administration（行政當局/政府）的縮寫加所有格 's，視為單一標籤。",
+            "category": "單複數"
+          },
+          {
+            "word": "policy",
+            "text": "單數不可數/可數名詞，在此指整體「政策」。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Viral Cuban dancing couple joins celebrations",
+      "url": "https://edition.cnn.com/2026/12/28/us/video/cuba-us-strikes-viral-dancing-couple-miami-little-havana-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Viral Cuban dancing couple joins celebrations",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/us/video/cuba-us-strikes-viral-dancing-couple-miami-little-havana-digvid-vrtc",
+        "zh": "爆紅的古巴跳舞情侶加入慶祝行列",
+        "accepted": [
+          [
+            "Viral",
+            "Cuban",
+            "dancing",
+            "couple",
+            "joins",
+            "celebrations"
+          ]
+        ],
+        "distractors": [
+          "joined",
+          "join",
+          "a",
+          "celebration",
+          "virally"
+        ],
+        "notes": [
+          {
+            "word": "Viral",
+            "text": "形容詞，原指「病毒的」，在網路時代指「爆紅的、瘋傳的」。",
+            "category": "其他"
+          },
+          {
+            "word": "Cuban",
+            "text": "形容詞「古巴的」，修飾 couple。",
+            "category": "其他"
+          },
+          {
+            "word": "dancing",
+            "text": "現在分詞作形容詞修飾 couple。",
+            "category": "其他"
+          },
+          {
+            "word": "couple",
+            "text": "主詞「情侶/對」，在此被視為單一整體單位，故搭配第三人稱單數動詞 joins。",
+            "category": "單複數"
+          },
+          {
+            "word": "joins",
+            "text": "新聞標題用現在簡單式加 -s，代表最新發生的動作。",
+            "category": "時態"
+          },
+          {
+            "word": "celebrations",
+            "text": "名詞複數形，意為「慶祝活動/慶祝行列」。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Sheriff urges calm in Florida Keys",
+      "url": "https://edition.cnn.com/2026/12/28/politics/video/monroe-county-sheriff-us-strikes-cuba-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Sheriff urges calm in Florida Keys",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/video/monroe-county-sheriff-us-strikes-cuba-vrtc",
+        "zh": "警長呼籲佛羅里達礁島群保持冷靜",
+        "accepted": [
+          [
+            "Sheriff",
+            "urges",
+            "calm",
+            "in",
+            "Florida",
+            "Keys"
+          ]
+        ],
+        "distractors": [
+          "urged",
+          "urging",
+          "at",
+          "on",
+          "calms"
+        ],
+        "notes": [
+          {
+            "word": "Sheriff",
+            "text": "名詞「警長」，標題中省去了定冠詞 The。",
+            "category": "冠詞"
+          },
+          {
+            "word": "urges",
+            "text": "現在簡單式動詞（第三人稱單數），意為「呼籲、敦促」。",
+            "category": "時態"
+          },
+          {
+            "word": "calm",
+            "text": "在此作不可數名詞，意為「平靜、冷靜」。",
+            "category": "其他"
+          },
+          {
+            "word": "in",
+            "text": "介係詞，用於較大地理區域或群島範圍前（in Florida Keys）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "Florida Keys",
+            "text": "專有名詞，美國佛羅里達州南部的「佛羅里達礁島群」。Keys 永遠用複數。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Family members react to US strikes in Cuba",
+      "url": "https://edition.cnn.com/2026/12/28/world/video/relatives-react-to-us-strikes-in-cuba",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Family members react to US strikes in Cuba",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/relatives-react-to-us-strikes-in-cuba",
+        "zh": "家屬對美國在古巴的打擊行動做出反應",
+        "accepted": [
+          [
+            "Family",
+            "members",
+            "react",
+            "to",
+            "US",
+            "strikes",
             "in",
             "Cuba"
           ]
         ],
         "distractors": [
-          "offering",
-          "mediating",
-          "warned",
+          "reacts",
+          "reacted",
           "on",
-          "actions"
-        ],
-        "notes": [
-          {
-            "word": "offers",
-            "text": "動詞 offer 後接不定詞 to mediate，表示「主動提出要……」。",
-            "category": "其他"
-          },
-          {
-            "word": "warns",
-            "text": "動詞 warn 常與介係詞 of 或 about 連用，表示「對……發出警告」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "impact",
-            "text": "名詞「影響」或「衝擊」，此處指潛在行動帶來的嚴重的後果。",
-            "category": "其他"
-          },
-          {
-            "word": "from",
-            "text": "介係詞，標示出影響的來源或起因（源自美國可能採取的行動）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，表示地點或範圍「在古巴」。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Rocky US-Cuba relationship comes into focus",
-      "url": "https://edition.cnn.com/2026/12/23/americas/us-cuba-relationship-history-amid-tensions-latam-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Rocky US-Cuba relationship comes into focus",
-        "sourceUrl": "https://edition.cnn.com/2026/12/23/americas/us-cuba-relationship-history-amid-tensions-latam-intl",
-        "zh": "動盪不安的美古關係成為關注焦點",
-        "accepted": [
-          [
-            "Rocky",
-            "US-Cuba",
-            "relationship",
-            "comes",
-            "into",
-            "focus"
-          ]
-        ],
-        "distractors": [
-          "Rocking",
-          "relationships",
-          "came",
-          "to",
-          "focuses"
-        ],
-        "notes": [
-          {
-            "word": "Rocky",
-            "text": "形容詞，原意為「多石的」，引申為「動盪不安的、搖搖欲墜的」。",
-            "category": "其他"
-          },
-          {
-            "word": "relationship",
-            "text": "單數可數名詞，指美國與古巴雙方之間的整體外交關係。",
-            "category": "單複數"
-          },
-          {
-            "word": "comes",
-            "text": "現在簡單式，主詞為單數名詞 relationship，故動詞字尾加 s。",
-            "category": "時態"
-          },
-          {
-            "word": "into",
-            "text": "介係詞，搭配 come into focus 組成固定動詞短語，表示「成為焦點、變得清晰」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "focus",
-            "text": "不可數名詞，在此指關注的中心或焦點。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
-      "url": "https://edition.cnn.com/2026/12/27/middleeast/eisenkot-firm-hand-netanyahu-protests-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
-        "sourceUrl": "https://edition.cnn.com/2026/12/27/middleeast/eisenkot-firm-hand-netanyahu-protests-intl",
-        "zh": "在反政府抗議活動爆發新一輪暴力事件後，艾森科特誓言將採取「鐵腕手段」",
-        "accepted": [
-          [
-            "Eisenkot",
-            "vows",
-            "‘",
-            "firm",
-            "hand",
-            "’",
-            "after",
-            "fresh",
-            "violence",
-            "erupts",
-            "at",
-            "anti-government",
-            "protests"
-          ]
-        ],
-        "distractors": [
-          "vowed",
-          "a",
-          "erupted",
-          "on",
-          "protest"
-        ],
-        "notes": [
-          {
-            "word": "vows",
-            "text": "動詞「發誓、誓言」，標題常客，用於表達政府或領導人的強硬宣示。",
-            "category": "時態"
-          },
-          {
-            "word": "firm",
-            "text": "形容詞「堅定的、強硬的」，firm hand 意指「鐵腕手段」或「嚴厲管理」。",
-            "category": "其他"
-          },
-          {
-            "word": "violence",
-            "text": "不可數名詞「暴力行動」，前面搭配形容詞 fresh 表示「新發生的」。",
-            "category": "單複數"
-          },
-          {
-            "word": "erupts",
-            "text": "動詞「爆發」，常用於形容衝突、火山或暴力事件突發。",
-            "category": "時態"
-          },
-          {
-            "word": "at",
-            "text": "介係詞，用於指示事件發生的地點或場合（在抗議活動中）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "protests",
-            "text": "複數名詞「抗議活動」，指多起或持續發生的抗爭事件。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Israel carries out more strikes in Lebanon a day after killing Hezbollah commander",
-      "url": "https://edition.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Israel carries out more strikes in Lebanon a day after killing Hezbollah commander",
-        "sourceUrl": "https://edition.cnn.com/2026/12/26/middleeast/idf-lebanon-hezbollah-strike-latam-intl",
-        "zh": "在擊斃真主黨指揮官一天後，以色列在黎巴嫩發動了更多空襲",
-        "accepted": [
-          [
-            "Israel",
-            "carries",
-            "out",
-            "more",
-            "strikes",
-            "in",
-            "Lebanon",
-            "a",
-            "day",
-            "after",
-            "killing",
-            "Hezbollah",
-            "commander"
-          ]
-        ],
-        "distractors": [
-          "carried",
-          "strike",
           "at",
-          "killed",
-          "a"
+          "striking"
         ],
         "notes": [
           {
-            "word": "carries",
-            "text": "與 out 構成動詞短語 carry out（執行、發動），主詞為 Israel 故用單數型。",
+            "word": "Family",
+            "text": "名詞作形容詞修飾 members，意為「家庭的/親屬的」。",
+            "category": "其他"
+          },
+          {
+            "word": "members",
+            "text": "複數名詞主詞「成員們」，與 Family 合稱「家屬們」。",
+            "category": "單複數"
+          },
+          {
+            "word": "react",
+            "text": "動詞原型（對應複數主詞），新聞標題現在式。意為「做出反應」。",
             "category": "時態"
+          },
+          {
+            "word": "to",
+            "text": "介係詞，搭配 react，固定組合 react to ...（對……做出反應）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "US",
+            "text": "專有名詞，美國。",
+            "category": "其他"
           },
           {
             "word": "strikes",
-            "text": "可數名詞複數型，在此指「空襲」或「軍事打擊」。",
+            "text": "名詞複數，意為「軍事打擊」。",
             "category": "單複數"
           },
           {
             "word": "in",
-            "text": "介係詞，表示地點「在黎巴嫩境內」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "a",
-            "text": "不定冠詞，與 day 連用，a day after 表示「在……的一天之後」。",
-            "category": "冠詞"
-          },
-          {
-            "word": "killing",
-            "text": "介係詞 after 後面接動名詞（V-ing），表示動作「擊斃、殺害」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Violent protests in Tel Aviv prompt ‘firm’ response from PM Eisenkot",
-      "url": "https://edition.cnn.com/2026/12/27/world/video/violent-protests-tel-aviv-prompt-firm-response-from-eisenkot-digvid-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Violent protests in Tel Aviv prompt ‘firm’ response from PM Eisenkot",
-        "sourceUrl": "https://edition.cnn.com/2026/12/27/world/video/violent-protests-tel-aviv-prompt-firm-response-from-eisenkot-digvid-vrtc",
-        "zh": "德拉夫特發生的暴力抗議活動引發總理艾森科特的「強硬」回應",
-        "accepted": [
-          [
-            "Violent",
-            "protests",
-            "in",
-            "Tel",
-            "Aviv",
-            "prompt",
-            "‘",
-            "firm",
-            "’",
-            "response",
-            "from",
-            "PM",
-            "Eisenkot"
-          ]
-        ],
-        "distractors": [
-          "protest",
-          "prompts",
-          "a",
-          "the",
-          "by"
-        ],
-        "notes": [
-          {
-            "word": "protests",
-            "text": "複數主詞「暴力抗議活動」，因此後方的動詞 prompt 使用複數形（原形動詞）。",
-            "category": "單複數"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，標示都市或地名「在特拉維夫」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "prompt",
-            "text": "動詞「促成、引起、引發」，在此為現在簡單式。",
-            "category": "時態"
-          },
-          {
-            "word": "response",
-            "text": "名詞「回應」或「反應」，標題中常省略冠詞 a/the。",
-            "category": "冠詞"
-          },
-          {
-            "word": "from",
-            "text": "介係詞，表示來源「來自於總理艾森科特」。",
+            "text": "介係詞，表示地點「在古巴境內」。",
             "category": "介係詞"
           }
         ]
       }
     },
     {
-      "en": "Family of Oregon school shooting survivor sues gunman’s mother in the latest push to hold parents of shooters accountable",
-      "url": "https://edition.cnn.com/2026/12/27/us/bend-school-shooting-lawsuit-parent",
+      "en": "Rubio: US had ‘obligation’ to act",
+      "url": "https://edition.cnn.com/2026/12/28/politics/video/rubio-us-obligation-strike-cuba",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Family of Oregon school shooting survivor sues gunman’s mother in the latest push to hold parents of shooters accountable",
-        "sourceUrl": "https://edition.cnn.com/2026/12/27/us/bend-school-shooting-lawsuit-parent",
-        "zh": "奧勒岡州校園槍擊案倖存者家屬起訴槍手母親，這是要求槍手父母承擔責任的最新行動",
+        "sourceEn": "Rubio: US had ‘obligation’ to act",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/video/rubio-us-obligation-strike-cuba",
+        "zh": "魯比歐：美國有「義務」採取行動",
         "accepted": [
           [
-            "Family",
-            "of",
-            "Oregon",
-            "school",
-            "shooting",
-            "survivor",
-            "sues",
-            "gunman’s",
-            "mother",
-            "in",
-            "the",
-            "latest",
-            "push",
-            "to",
-            "hold",
-            "parents",
-            "of",
-            "shooters",
-            "accountable"
-          ]
-        ],
-        "distractors": [
-          "sued",
-          "gunman",
-          "later",
-          "holding",
-          "parent"
-        ],
-        "notes": [
-          {
-            "word": "sues",
-            "text": "動詞「起訴、控告」，主詞為單數名詞 Family，動詞加 s。",
-            "category": "時態"
-          },
-          {
-            "word": "gunman’s",
-            "text": "名詞所有格（單數槍手的），加 ’s 表示「槍手的」。",
-            "category": "其他"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，與最高級形容詞 latest（最新的）連用。",
-            "category": "冠詞"
-          },
-          {
-            "word": "latest",
-            "text": "形容詞最高級，修飾名詞 push（推動、努力、行動）。",
-            "category": "其他"
-          },
-          {
-            "word": "hold",
-            "text": "搭配 hold + 人 + accountable 表示「要求某人承擔責任」或「追究責任」。",
-            "category": "其他"
-          },
-          {
-            "word": "shooters",
-            "text": "複數名詞「槍手們」，此處指泛指所有此類案件的槍手。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Student movement says Radomir Saicic has won Serbia’s presidential election in wake of deadly factory blasts",
-      "url": "https://edition.cnn.com/2026/12/27/europe/serbia-presidential-election-munitions-factory-explosion-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Student movement says Radomir Saicic has won Serbia’s presidential election in wake of deadly factory blasts",
-        "sourceUrl": "https://edition.cnn.com/2026/12/27/europe/serbia-presidential-election-munitions-factory-explosion-intl",
-        "zh": "學生運動聲稱，在致命工廠爆炸案發生後，拉多米爾·賽契奇贏得了塞爾維亞總統大選",
-        "accepted": [
-          [
-            "Student",
-            "movement",
-            "says",
-            "Radomir",
-            "Saicic",
-            "has",
-            "won",
-            "Serbia’s",
-            "presidential",
-            "election",
-            "in",
-            "wake",
-            "of",
-            "deadly",
-            "factory",
-            "blasts"
-          ]
-        ],
-        "distractors": [
-          "say",
-          "have",
-          "win",
-          "the",
-          "blast"
-        ],
-        "notes": [
-          {
-            "word": "says",
-            "text": "主詞 Student movement 為單數名詞，動詞搭配單數現在式 says。",
-            "category": "時態"
-          },
-          {
-            "word": "has",
-            "text": "助動詞，與過去分詞 won 構成現在完成式 has won，強調已發生的事實或結果。",
-            "category": "時態"
-          },
-          {
-            "word": "Serbia’s",
-            "text": "國家名稱的所有格，加 ’s 修飾總統大選（presidential election）。",
-            "category": "其他"
-          },
-          {
-            "word": "in",
-            "text": "搭配短語 in [the] wake of，意為「在……之後」或「隨……而來」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "blasts",
-            "text": "複數名詞「爆炸事件」，前面由形容詞 deadly（致命的）修飾。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Who had the best — and the worst — 2026 in Hollywood?",
-      "url": "https://edition.cnn.com/2026/12/27/entertainment/best-worst-year-entertainers",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Who had the best — and the worst — 2026 in Hollywood?",
-        "sourceUrl": "https://edition.cnn.com/2026/12/27/entertainment/best-worst-year-entertainers",
-        "zh": "誰在2026年的好萊塢過得最好——又誰過得最慘？",
-        "accepted": [
-          [
-            "Who",
+            "Rubio",
+            ":",
+            "US",
             "had",
-            "the",
-            "best",
-            "—",
-            "and",
-            "the",
-            "worst",
-            "—",
-            "2026",
-            "in",
-            "Hollywood",
-            "?"
+            "‘",
+            "obligation",
+            "’",
+            "to",
+            "act"
           ]
         ],
         "distractors": [
+          "have",
           "has",
-          "a",
-          "bad",
-          "at",
-          "on"
+          "an",
+          "acting",
+          "obligations"
         ],
         "notes": [
           {
-            "word": "Who",
-            "text": "疑問代名詞「誰」，做句子的主詞。",
+            "word": "Rubio",
+            "text": "專有名詞人名。標題用冒號引出說話內容。",
             "category": "其他"
+          },
+          {
+            "word": "US",
+            "text": "專有名詞（美國），標題省略冠詞 the。",
+            "category": "冠詞"
           },
           {
             "word": "had",
-            "text": "動詞 have 的過去式，在此表示「度過、經歷（某種年份或時光）」。",
+            "text": "動詞 have 的過去式，在此指「當時擁有/具備」。",
             "category": "時態"
           },
           {
-            "word": "the",
-            "text": "定冠詞，最高級形容詞 best 和 worst 前面皆須加上 the。",
+            "word": "‘",
+            "text": "引號開頭，強調特定詞彙（obligation）。",
+            "category": "其他"
+          },
+          {
+            "word": "obligation",
+            "text": "名詞「義務、責任」。標題中省略了不定冠詞 an。",
             "category": "冠詞"
           },
           {
-            "word": "best",
-            "text": "good 的最高級形容詞「最好的」，後面省略了 year。 ",
+            "word": "to",
+            "text": "不定詞符號 to + 動詞原型 act，修飾名詞 obligation（採取的義務）。",
             "category": "其他"
           },
           {
-            "word": "worst",
-            "text": "bad 的最高級形容詞「最壞的、最慘的」。",
-            "category": "其他"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，用於表示地點或領域「在好萊塢」。",
-            "category": "介係詞"
+            "word": "act",
+            "text": "動詞原型，意為「採取行動」。",
+            "category": "時態"
           }
         ]
       }
     },
     {
-      "en": "New Harry Potter television series sparks full range of emotions",
-      "url": "https://edition.cnn.com/2026/12/26/entertainment/video/harry-potter-series-reviews-emotion-rowling-digvid-vrtc",
+      "en": "US attacks Cuba with ‘precision strike’",
+      "url": "https://edition.cnn.com/2026/12/28/world/video/us-attacks-cuba-with-precision-strike-vrtc",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "New Harry Potter television series sparks full range of emotions",
-        "sourceUrl": "https://edition.cnn.com/2026/12/26/entertainment/video/harry-potter-series-reviews-emotion-rowling-digvid-vrtc",
-        "zh": "全新的哈利波特電視影集引發了各種不同的情感共鳴",
+        "sourceEn": "US attacks Cuba with ‘precision strike’",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/us-attacks-cuba-with-precision-strike-vrtc",
+        "zh": "美國以「精準打擊」襲擊古巴",
         "accepted": [
           [
-            "New",
-            "Harry",
-            "Potter",
-            "television",
-            "series",
-            "sparks",
-            "full",
-            "range",
-            "of",
-            "emotions"
+            "US",
+            "attacks",
+            "Cuba",
+            "with",
+            "‘",
+            "precision",
+            "strike",
+            "’"
           ]
         ],
         "distractors": [
-          "sparked",
-          "a",
-          "the",
-          "ranges",
-          "emotion"
+          "attacked",
+          "attacking",
+          "by",
+          "in",
+          "strikes"
         ],
         "notes": [
           {
-            "word": "series",
-            "text": "單複數同形的名詞，在此指「電視影集」（單數概念）。",
-            "category": "單複數"
+            "word": "US",
+            "text": "主詞「美國」，標題中省略定冠詞 The。",
+            "category": "冠詞"
           },
           {
-            "word": "sparks",
-            "text": "動詞「引發、點燃」，標題中用現在簡單式表達新作品帶來的反應。",
+            "word": "attacks",
+            "text": "現在簡單式動詞（第三人稱單數），意為「發動攻擊/襲擊」。",
             "category": "時態"
           },
           {
-            "word": "full",
-            "text": "形容詞「完整的、全面的」，修飾 range。",
+            "word": "Cuba",
+            "text": "受詞，專有名詞古巴。",
             "category": "其他"
           },
           {
-            "word": "range",
-            "text": "名詞「範圍」，搭配 full range of 表示「各種各樣的、全方位的」。",
-            "category": "其他"
-          },
-          {
-            "word": "of",
-            "text": "介係詞，連接 range 與其說明的內容（emotions）。",
+            "word": "with",
+            "text": "介係詞，表示「使用某种工具或手段」（用/憑藉……）。",
             "category": "介係詞"
           },
           {
-            "word": "emotions",
-            "text": "複數名詞「情緒、情感」，表示包含喜怒哀樂等豐富的情緒。",
+            "word": "precision",
+            "text": "名詞作形容詞修飾 strike，意為「精準的、精密的」。",
+            "category": "其他"
+          },
+          {
+            "word": "strike",
+            "text": "單數名詞「打擊/襲擊」，標題省略不定冠詞 a。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "‘Warning shot’: Inside Trump’s decision to attack Cuba, and what might come next",
+      "url": "https://edition.cnn.com/2026/12/28/politics/trump-cuba-us-attack",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "‘Warning shot’: Inside Trump’s decision to attack Cuba, and what might come next",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/trump-cuba-us-attack",
+        "zh": "「警告的一槍」：深入解讀川普決定襲擊古巴的背後，以及接下來可能會發生什麼",
+        "accepted": [
+          [
+            "‘",
+            "Warning",
+            "shot",
+            "’",
+            ":",
+            "Inside",
+            "Trump’s",
+            "decision",
+            "to",
+            "attack",
+            "Cuba",
+            ",",
+            "and",
+            "what",
+            "might",
+            "come",
+            "next"
+          ]
+        ],
+        "distractors": [
+          "Warning's",
+          "decide",
+          "attacking",
+          "may",
+          "comes",
+          "in"
+        ],
+        "notes": [
+          {
+            "word": "Warning",
+            "text": "現在分詞作形容詞，warning shot 為固定用語，意為「警告彈/警示槍/警告信號」。",
+            "category": "其他"
+          },
+          {
+            "word": "shot",
+            "text": "名詞「射擊/開槍」。",
+            "category": "其他"
+          },
+          {
+            "word": "Inside",
+            "text": "介係詞/副詞，在新聞標題中常指「深入報導/揭秘/內部秘辛」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "Trump’s",
+            "text": "專有名詞所有格「川普的」，整體視為單一標籤。",
             "category": "單複數"
+          },
+          {
+            "word": "decision",
+            "text": "名詞「決定」，後接不定詞 to attack。",
+            "category": "其他"
+          },
+          {
+            "word": "to",
+            "text": "不定詞符號，修飾名詞 decision（襲擊的決定）。",
+            "category": "其他"
+          },
+          {
+            "word": "attack",
+            "text": "動詞原型，意為「攻擊/襲擊」。",
+            "category": "時態"
+          },
+          {
+            "word": ",",
+            "text": "標點符號逗號，分隔前文與後續的名詞子句。",
+            "category": "其他"
+          },
+          {
+            "word": "might",
+            "text": "情態助動詞，表示不確定的推測「可能」，後接原型動詞 come。",
+            "category": "時態"
+          },
+          {
+            "word": "come",
+            "text": "原型動詞，come next 意為「接下來發生/到來」。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "What we know about the US strikes on Cuba",
+      "url": "https://edition.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "What we know about the US strikes on Cuba",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+        "zh": "我們目前所掌握關於美國對古巴進行打擊的資訊",
+        "accepted": [
+          [
+            "What",
+            "we",
+            "know",
+            "about",
+            "the",
+            "US",
+            "strikes",
+            "on",
+            "Cuba"
+          ]
+        ],
+        "distractors": [
+          "knows",
+          "knew",
+          "in",
+          "a",
+          "striking",
+          "which"
+        ],
+        "notes": [
+          {
+            "word": "What",
+            "text": "疑問代名詞，引導名詞子句（What we know ... 意為「我們所知道的事物/資訊」）。",
+            "category": "其他"
+          },
+          {
+            "word": "we",
+            "text": "第一人稱複數代名詞主詞「我們」。",
+            "category": "單複數"
+          },
+          {
+            "word": "know",
+            "text": "現在簡單式動詞，對應主詞 we 使用原型。",
+            "category": "時態"
+          },
+          {
+            "word": "about",
+            "text": "介係詞，意為「關於……」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，特定指稱這次的軍事打擊。",
+            "category": "冠詞"
+          },
+          {
+            "word": "US",
+            "text": "名詞作形容詞，修飾 strikes（美國的打擊）。",
+            "category": "其他"
+          },
+          {
+            "word": "strikes",
+            "text": "複數名詞「打擊行動」。",
+            "category": "單複數"
+          },
+          {
+            "word": "on",
+            "text": "介係詞，strikes on Cuba 意為「對古巴進行的打擊」。",
+            "category": "介係詞"
           }
         ]
       }
