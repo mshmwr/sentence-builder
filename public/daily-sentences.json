@@ -1,8 +1,71 @@
 {
-  "date": "2026-12-29",
-  "fetchedAt": "2026-12-29T02:52:21.972Z",
+  "date": "2026-12-30",
+  "fetchedAt": "2026-12-30T01:15:50.026Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
+    {
+      "en": "Visual analysis appears to contradict Trump’s claim of Cuban drone threat",
+      "url": "https://edition.cnn.com/2026/12/28/world/video/visual-analysis-appears-to-contradict-trump-claim-of-cuban-drone-threat-invs-latam",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Visual analysis appears to contradict Trump’s claim of Cuban drone threat",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/visual-analysis-appears-to-contradict-trump-claim-of-cuban-drone-threat-invs-latam",
+        "zh": "視覺分析似乎駁斥了川普關於古巴無人機威脅的說法",
+        "accepted": [
+          [
+            "Visual",
+            "analysis",
+            "appears",
+            "to",
+            "contradict",
+            "Trump’s",
+            "claim",
+            "of",
+            "Cuban",
+            "drone",
+            "threat"
+          ]
+        ],
+        "distractors": [
+          "appearing",
+          "contradicts",
+          "Trump",
+          "in"
+        ],
+        "notes": [
+          {
+            "word": "analysis",
+            "text": "單數名詞「分析」，其複數形式為 analyses。",
+            "category": "單複數"
+          },
+          {
+            "word": "appears",
+            "text": "主詞為單數名詞 analysis，故動詞使用第三人稱單數現在式 appears。",
+            "category": "時態"
+          },
+          {
+            "word": "to",
+            "text": "appear 後接不定詞（to + 原形動詞），表示「似乎要…」。",
+            "category": "其他"
+          },
+          {
+            "word": "contradict",
+            "text": "接在 to 之後，使用原形動詞 contradict（駁斥；與…矛盾）。",
+            "category": "時態"
+          },
+          {
+            "word": "Trump’s",
+            "text": "所有格形式，表示「川普的」，屬於單一標籤。現今常簡化冠詞，故前無 the。",
+            "category": "其他"
+          },
+          {
+            "word": "of",
+            "text": "介係詞 of 在此用於補充說明 claim（主張/聲明）的具體內容。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
     {
       "en": "CNN reports from Cuban attack site",
       "url": "https://edition.cnn.com/2026/12/28/world/video/havana-cuba-us-strike-location-digvid-vrtc",
@@ -10,7 +73,7 @@
         "theme": "今日新聞",
         "sourceEn": "CNN reports from Cuban attack site",
         "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/havana-cuba-us-strike-location-digvid-vrtc",
-        "zh": "CNN 從古巴遇襲地點帶來報導",
+        "zh": "CNN 在古巴受襲地點進行現場報導",
         "accepted": [
           [
             "CNN",
@@ -22,66 +85,171 @@
           ]
         ],
         "distractors": [
-          "reporting",
           "report",
-          "at",
-          "to",
-          "attacks"
+          "in",
+          "attraction",
+          "site’s"
         ],
         "notes": [
           {
             "word": "CNN",
-            "text": "美國有線電視新聞網，為專有名詞，在此作為單數主詞。",
-            "category": "單複數"
+            "text": "專有名詞縮寫，在標題中作為單數主詞。",
+            "category": "其他"
           },
           {
             "word": "reports",
-            "text": "頭條新聞常採用現在簡單式（第三人稱單數動詞加 -s）來表現新聞的即時性與現場感。",
+            "text": "新聞標題常以現在式（reports）來描述正在發生或近期的報導動作。",
             "category": "時態"
           },
           {
             "word": "from",
-            "text": "介係詞，表示「從……（地點）」，指報導的發出地點。",
+            "text": "介係詞 from 表示報導發出的地點來源，即「從…地點報導」。",
             "category": "介係詞"
           },
           {
             "word": "Cuban",
-            "text": "Cuba（古巴）的形容詞形式，意為「古巴的」。",
+            "text": "形容詞「古巴的」，用來修飾後面的名詞片語 attack site。",
             "category": "其他"
           },
           {
             "word": "attack",
-            "text": "在此作名詞修飾語（名詞轉形容詞使用），修飾地點 site，意為「遭受攻擊的」。",
+            "text": "在此作名詞修飾語（noun adjunct），修飾地點 site，組合為「受襲地點」。",
             "category": "其他"
           },
           {
             "word": "site",
-            "text": "名詞，意為「地點、現場」，前面無冠詞為頭條標題省去冠詞的常見風格。",
+            "text": "可數名詞「地點/現場」。標題省略了定冠詞 the。",
             "category": "冠詞"
           }
         ]
       }
     },
     {
-      "en": "Dancing couple who went viral share why they are celebrating US strikes on Cuba",
-      "url": "https://edition.cnn.com/2026/12/28/world/video/dancing-couple-viral-celebrating-us-strikes-cuba-digvid-vrtc",
+      "en": "‘Full combat readiness’, Cuba envoy says",
+      "url": "https://edition.cnn.com/2026/12/29/world/video/cuban-forces-in-state-of-full-combat-readiness-un-envoy-says-digvid-vrtc",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Dancing couple who went viral share why they are celebrating US strikes on Cuba",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/dancing-couple-viral-celebrating-us-strikes-cuba-digvid-vrtc",
-        "zh": "爆紅的跳舞情侶分享他們為何慶祝美國對古巴的打擊",
+        "sourceEn": "‘Full combat readiness’, Cuba envoy says",
+        "sourceUrl": "https://edition.cnn.com/2026/12/29/world/video/cuban-forces-in-state-of-full-combat-readiness-un-envoy-says-digvid-vrtc",
+        "zh": "「完全進入備戰狀態」，古巴特使表示",
         "accepted": [
           [
-            "Dancing",
-            "couple",
-            "who",
-            "went",
-            "viral",
-            "share",
-            "why",
-            "they",
-            "are",
-            "celebrating",
+            "‘",
+            "Full",
+            "combat",
+            "readiness",
+            "’",
+            ",",
+            "Cuba",
+            "envoy",
+            "says"
+          ]
+        ],
+        "distractors": [
+          "say",
+          "in",
+          "ready",
+          "envoy’s"
+        ],
+        "notes": [
+          {
+            "word": "‘",
+            "text": "單引號開頭標點符號，須獨立為一個標籤。",
+            "category": "其他"
+          },
+          {
+            "word": "combat",
+            "text": "名詞「戰鬥」，在此作形容詞修飾 readiness，組成「戰備」之意。",
+            "category": "其他"
+          },
+          {
+            "word": "readiness",
+            "text": "不可數抽象名詞，意為「準備就緒狀態」。",
+            "category": "單複數"
+          },
+          {
+            "word": "’",
+            "text": "單引號結尾標點符號，須獨立為一個標籤。",
+            "category": "其他"
+          },
+          {
+            "word": ",",
+            "text": "逗號用於分隔引述語與主句，必須單獨成為一個標籤。",
+            "category": "其他"
+          },
+          {
+            "word": "says",
+            "text": "新聞標題引述語常使用現在式 says 表示說明。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Cuba orders US diplomats to leave",
+      "url": "https://edition.cnn.com/2026/12/29/politics/video/cuban-government-orders-us-diplomats-to-leave-the-embassy-in-havana-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Cuba orders US diplomats to leave",
+        "sourceUrl": "https://edition.cnn.com/2026/12/29/politics/video/cuban-government-orders-us-diplomats-to-leave-the-embassy-in-havana-digvid-vrtc",
+        "zh": "古巴下令美國外交官離境",
+        "accepted": [
+          [
+            "Cuba",
+            "orders",
+            "US",
+            "diplomats",
+            "to",
+            "leave"
+          ]
+        ],
+        "distractors": [
+          "ordered",
+          "diplomat",
+          "leaving",
+          "for"
+        ],
+        "notes": [
+          {
+            "word": "Cuba",
+            "text": "國家名稱作為單數主詞。",
+            "category": "其他"
+          },
+          {
+            "word": "orders",
+            "text": "句型 order sb to do sth（下令某人做某事），主詞為單數故動詞加 s。",
+            "category": "時態"
+          },
+          {
+            "word": "diplomats",
+            "text": "複數可數名詞，指「多位外交官」，故使用複數形式。",
+            "category": "單複數"
+          },
+          {
+            "word": "to",
+            "text": "不定詞符號，配合 order sb to + 原形動詞。",
+            "category": "介係詞"
+          },
+          {
+            "word": "leave",
+            "text": "動詞「離開/離境」，接在不定詞 to 之後使用原形。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Moment of US strikes on Cuba",
+      "url": "https://edition.cnn.com/2026/12/28/world/video/cuba-strike-video-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Moment of US strikes on Cuba",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/cuba-strike-video-vrtc",
+        "zh": "美國空襲古巴的瞬間",
+        "accepted": [
+          [
+            "Moment",
+            "of",
             "US",
             "strikes",
             "on",
@@ -89,53 +257,148 @@
           ]
         ],
         "distractors": [
-          "go",
-          "shares",
-          "celebrate",
           "in",
-          "striking",
-          "which"
+          "struck",
+          "at",
+          "a"
         ],
         "notes": [
           {
-            "word": "Dancing",
-            "text": "現在分詞作形容詞修飾 couple，意為「跳舞中的」。",
-            "category": "其他"
+            "word": "Moment",
+            "text": "名詞「時刻/瞬間」，標題簡略省略了句首的定冠詞 The。",
+            "category": "冠詞"
           },
           {
-            "word": "couple",
-            "text": "主詞「情侶/夫婦」，在此被視為複數主詞（指兩個人），故後面動詞搭配 share（複數形式）。",
-            "category": "單複數"
-          },
-          {
-            "word": "who",
-            "text": "關係代名詞，引導形容詞子句修飾先行詞 couple（指人）。",
-            "category": "其他"
-          },
-          {
-            "word": "went",
-            "text": "動詞 go 的過去式；片語 go viral 意為「在網路上爆紅/瘋傳」。",
-            "category": "時態"
-          },
-          {
-            "word": "share",
-            "text": "主要動詞，對應複數主詞 couple，用原型動詞。",
-            "category": "時態"
-          },
-          {
-            "word": "are celebrating",
-            "text": "現在進行式，強調當前正在進行的慶祝行為。",
-            "category": "時態"
+            "word": "of",
+            "text": "介係詞 of 用於表達「…的瞬間」，引導後面的事件說明。",
+            "category": "介係詞"
           },
           {
             "word": "strikes",
-            "text": "名詞複數形，意為「軍事打擊、空襲」。",
+            "text": "在此作複數名詞，意為「多次空襲/打擊」。",
             "category": "單複數"
           },
           {
             "word": "on",
-            "text": "介係詞，strike on ... 表示「對……進行打擊/攻擊」。",
+            "text": "介係詞 on 常用於表達針對某地或某目標的「攻擊/打擊」（strikes on...）。",
             "category": "介係詞"
+          },
+          {
+            "word": "Cuba",
+            "text": "專有名詞，受打擊的目標地點。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Fire and damage at military facility",
+      "url": "https://edition.cnn.com/2026/12/29/world/video/fire-and-damage-seen-at-cuban-military-facility-after-us-strikes-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Fire and damage at military facility",
+        "sourceUrl": "https://edition.cnn.com/2026/12/29/world/video/fire-and-damage-seen-at-cuban-military-facility-after-us-strikes-vrtc",
+        "zh": "軍事設施發生大火與損毀",
+        "accepted": [
+          [
+            "Fire",
+            "and",
+            "damage",
+            "at",
+            "military",
+            "facility"
+          ]
+        ],
+        "distractors": [
+          "damages",
+          "in",
+          "a",
+          "facilities"
+        ],
+        "notes": [
+          {
+            "word": "Fire",
+            "text": "在此作為不可數名詞，指「火災/火勢」。",
+            "category": "單複數"
+          },
+          {
+            "word": "damage",
+            "text": "不可數名詞「損害/損毀」。注意加 s 的 damages 通常指「賠償金」。",
+            "category": "單複數"
+          },
+          {
+            "word": "at",
+            "text": "介係詞 at 用於指特定地點（在軍事設施處）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "military",
+            "text": "形容詞「軍事的」，修飾設施 facility。",
+            "category": "其他"
+          },
+          {
+            "word": "facility",
+            "text": "單數名詞「設施/機構」，新聞標題常省去冠詞 a。",
+            "category": "冠詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "MTG on Cuba strike impact on GOP",
+      "url": "https://edition.cnn.com/2026/12/29/politics/video/marjorie-taylor-greene-trump-cuba-strikes-republicans-2028-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "MTG on Cuba strike impact on GOP",
+        "sourceUrl": "https://edition.cnn.com/2026/12/29/politics/video/marjorie-taylor-greene-trump-cuba-strikes-republicans-2028-digvid-vrtc",
+        "zh": "瑪喬麗·泰勒·格林談古巴襲擊對共和黨的影響",
+        "accepted": [
+          [
+            "MTG",
+            "on",
+            "Cuba",
+            "strike",
+            "impact",
+            "on",
+            "GOP"
+          ]
+        ],
+        "distractors": [
+          "in",
+          "strikes",
+          "at",
+          "the"
+        ],
+        "notes": [
+          {
+            "word": "MTG",
+            "text": "美國政治人物 Marjorie Taylor Greene 的名字首字母縮寫。",
+            "category": "其他"
+          },
+          {
+            "word": "on",
+            "text": "第一個 on 意為「關於/針對…發表看法」（[Person] on [Topic]）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "strike",
+            "text": "單數名詞作修飾語，指「襲擊」。",
+            "category": "單複數"
+          },
+          {
+            "word": "impact",
+            "text": "名詞「影響/衝擊」。",
+            "category": "其他"
+          },
+          {
+            "word": "on",
+            "text": "第二個 on 用於固定搭配 impact on sth（對…產生的影響）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "GOP",
+            "text": "Grand Old Party 的縮寫，指美國共和黨。",
+            "category": "其他"
           }
         ]
       }
@@ -147,7 +410,7 @@
         "theme": "今日新聞",
         "sourceEn": "Protests flare up around the world",
         "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/cuba-us-strikes-protest-vrtc",
-        "zh": "世界各地爆發抗議活動",
+        "zh": "抗議活動在世界各地爆發",
         "accepted": [
           [
             "Protests",
@@ -159,117 +422,41 @@
           ]
         ],
         "distractors": [
+          "Protest",
           "flares",
-          "flaring",
           "in",
-          "a",
-          "protest"
+          "a"
         ],
         "notes": [
           {
             "word": "Protests",
-            "text": "複數名詞作主詞，意為「抗議活動」。",
+            "text": "複數名詞作為主詞，指「多起抗議活動」。",
             "category": "單複數"
           },
           {
             "word": "flare",
-            "text": "動詞，搭配複數主詞用原型。片語 flare up 意為「突然爆發、加劇」。",
+            "text": "片語動詞 flare up 的主動詞，配合複數主詞 Protests 使用原形動詞（現在式）。",
             "category": "時態"
           },
           {
             "word": "up",
-            "text": "副詞粒子，與 flare 組成動詞片語 flare up。",
-            "category": "其他"
+            "text": "與 flare 組成介系詞片語 flare up，意為「突發/加劇」。",
+            "category": "介係詞"
           },
           {
             "word": "around",
-            "text": "介係詞，around the world 意為「全世界各地/環繞全球」。",
+            "text": "介係詞「環繞/在…各地」。",
             "category": "介係詞"
           },
           {
             "word": "the",
-            "text": "定冠詞，the world 為固定用法，指我們所處的這個世界。",
-            "category": "冠詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Trump: US may ‘go all the way’",
-      "url": "https://edition.cnn.com/2026/12/28/politics/video/trump-cuba-further-action-collapse-digvid-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Trump: US may ‘go all the way’",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/video/trump-cuba-further-action-collapse-digvid-vrtc",
-        "zh": "川普：美國可能會「走到底」",
-        "accepted": [
-          [
-            ":",
-            "may",
-            "US",
-            "Trump",
-            "all",
-            "the",
-            "way",
-            "‘",
-            "go",
-            "’"
-          ],
-          [
-            "Trump",
-            ":",
-            "US",
-            "may",
-            "‘",
-            "go",
-            "all",
-            "the",
-            "way",
-            "’"
-          ]
-        ],
-        "distractors": [
-          "might",
-          "goes",
-          "to",
-          "a",
-          "went"
-        ],
-        "notes": [
-          {
-            "word": "Trump",
-            "text": "專有名詞，指川普。新聞標題常用「人名:」省略 said（說）。",
-            "category": "其他"
-          },
-          {
-            "word": ":",
-            "text": "冒號在新聞標題中常代表引用某人的言論。",
-            "category": "其他"
-          },
-          {
-            "word": "US",
-            "text": "專有名詞簡寫，指美國（United States），標題中常省略前面的定冠詞 the。",
+            "text": "定冠詞，用於專有名詞片語 the world（全世界）。",
             "category": "冠詞"
           },
           {
-            "word": "may",
-            "text": "情態助動詞，表示可能性「可能」，後接原型動詞 go。",
-            "category": "時態"
-          },
-          {
-            "word": "‘",
-            "text": "單引號開頭，用於標題中標示直接引語或強調用語。",
+            "word": "world",
+            "text": "名詞「世界」。",
             "category": "其他"
-          },
-          {
-            "word": "go",
-            "text": "助動詞 may 後面的原型動詞。go all the way 意為「堅持到底、採取最極端/徹底的行動」。",
-            "category": "時態"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，all the way 為固定片語，不可省略 the。",
-            "category": "冠詞"
           }
         ]
       }
@@ -281,7 +468,7 @@
         "theme": "今日新聞",
         "sourceEn": "How Rubio engineered the admin’s policy",
         "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/video/marco-rubio-trump-strike-cuba-vrtc",
-        "zh": "魯比歐是如何一手策劃政府的政策",
+        "zh": "魯比歐是如何主導政府政策的",
         "accepted": [
           [
             "How",
@@ -294,512 +481,253 @@
         ],
         "distractors": [
           "engineers",
-          "engineering",
+          "admin",
           "a",
-          "policies",
-          "admin"
+          "policies"
         ],
         "notes": [
           {
             "word": "How",
-            "text": "疑問副詞，引導間接問句或專題報導標題，意為「如何/怎樣」。",
+            "text": "疑問副詞，在此引導名詞子句「如何…」。",
             "category": "其他"
           },
           {
             "word": "Rubio",
-            "text": "人名（魯比歐），專有名詞。",
+            "text": "人名，作為子句的主詞。",
             "category": "其他"
           },
           {
             "word": "engineered",
-            "text": "動詞過去式，原意為「工程設計」，在此引申為「精心策劃、主導」。",
+            "text": "過去式動詞，意為「精心策劃/主導」。",
             "category": "時態"
           },
           {
             "word": "the",
-            "text": "定冠詞，修飾特定政府的政策。",
+            "text": "定冠詞，限定後面的政府（admin’s）。",
             "category": "冠詞"
           },
           {
             "word": "admin’s",
-            "text": "administration（行政當局/政府）的縮寫加所有格 's，視為單一標籤。",
-            "category": "單複數"
+            "text": "administration 的簡稱加上所有格 's，作為一個標籤，表示「政府的」。",
+            "category": "其他"
           },
           {
             "word": "policy",
-            "text": "單數不可數/可數名詞，在此指整體「政策」。",
+            "text": "不可數或單數名詞「政策」。",
             "category": "單複數"
           }
         ]
       }
     },
     {
-      "en": "Viral Cuban dancing couple joins celebrations",
-      "url": "https://edition.cnn.com/2026/12/28/us/video/cuba-us-strikes-viral-dancing-couple-miami-little-havana-digvid-vrtc",
+      "en": "As Trump strikes Cuba, is he also sending a message to China on Taiwan?",
+      "url": "https://edition.cnn.com/2026/12/29/china/china-cuba-taiwan-trump-intl-hnk",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Viral Cuban dancing couple joins celebrations",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/us/video/cuba-us-strikes-viral-dancing-couple-miami-little-havana-digvid-vrtc",
-        "zh": "爆紅的古巴跳舞情侶加入慶祝行列",
+        "sourceEn": "As Trump strikes Cuba, is he also sending a message to China on Taiwan?",
+        "sourceUrl": "https://edition.cnn.com/2026/12/29/china/china-cuba-taiwan-trump-intl-hnk",
+        "zh": "隨著川普空襲古巴，他是否也在向中國就臺灣問題發出訊號？",
         "accepted": [
           [
-            "Viral",
-            "Cuban",
-            "dancing",
-            "couple",
-            "joins",
-            "celebrations"
-          ]
-        ],
-        "distractors": [
-          "joined",
-          "join",
-          "a",
-          "celebration",
-          "virally"
-        ],
-        "notes": [
-          {
-            "word": "Viral",
-            "text": "形容詞，原指「病毒的」，在網路時代指「爆紅的、瘋傳的」。",
-            "category": "其他"
-          },
-          {
-            "word": "Cuban",
-            "text": "形容詞「古巴的」，修飾 couple。",
-            "category": "其他"
-          },
-          {
-            "word": "dancing",
-            "text": "現在分詞作形容詞修飾 couple。",
-            "category": "其他"
-          },
-          {
-            "word": "couple",
-            "text": "主詞「情侶/對」，在此被視為單一整體單位，故搭配第三人稱單數動詞 joins。",
-            "category": "單複數"
-          },
-          {
-            "word": "joins",
-            "text": "新聞標題用現在簡單式加 -s，代表最新發生的動作。",
-            "category": "時態"
-          },
-          {
-            "word": "celebrations",
-            "text": "名詞複數形，意為「慶祝活動/慶祝行列」。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Sheriff urges calm in Florida Keys",
-      "url": "https://edition.cnn.com/2026/12/28/politics/video/monroe-county-sheriff-us-strikes-cuba-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Sheriff urges calm in Florida Keys",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/video/monroe-county-sheriff-us-strikes-cuba-vrtc",
-        "zh": "警長呼籲佛羅里達礁島群保持冷靜",
-        "accepted": [
-          [
-            "Sheriff",
-            "urges",
-            "calm",
-            "in",
-            "Florida",
-            "Keys"
-          ]
-        ],
-        "distractors": [
-          "urged",
-          "urging",
-          "at",
-          "on",
-          "calms"
-        ],
-        "notes": [
-          {
-            "word": "Sheriff",
-            "text": "名詞「警長」，標題中省去了定冠詞 The。",
-            "category": "冠詞"
-          },
-          {
-            "word": "urges",
-            "text": "現在簡單式動詞（第三人稱單數），意為「呼籲、敦促」。",
-            "category": "時態"
-          },
-          {
-            "word": "calm",
-            "text": "在此作不可數名詞，意為「平靜、冷靜」。",
-            "category": "其他"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，用於較大地理區域或群島範圍前（in Florida Keys）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "Florida Keys",
-            "text": "專有名詞，美國佛羅里達州南部的「佛羅里達礁島群」。Keys 永遠用複數。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Family members react to US strikes in Cuba",
-      "url": "https://edition.cnn.com/2026/12/28/world/video/relatives-react-to-us-strikes-in-cuba",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Family members react to US strikes in Cuba",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/relatives-react-to-us-strikes-in-cuba",
-        "zh": "家屬對美國在古巴的打擊行動做出反應",
-        "accepted": [
-          [
-            "Family",
-            "members",
-            "react",
-            "to",
-            "US",
+            "As",
+            "Trump",
             "strikes",
-            "in",
-            "Cuba"
+            "Cuba",
+            ",",
+            "is",
+            "he",
+            "also",
+            "sending",
+            "a",
+            "message",
+            "to",
+            "China",
+            "on",
+            "Taiwan",
+            "?"
           ]
         ],
         "distractors": [
-          "reacts",
-          "reacted",
-          "on",
-          "at",
-          "striking"
+          "struck",
+          "send",
+          "for",
+          "in",
+          "the"
         ],
         "notes": [
           {
-            "word": "Family",
-            "text": "名詞作形容詞修飾 members，意為「家庭的/親屬的」。",
-            "category": "其他"
-          },
-          {
-            "word": "members",
-            "text": "複數名詞主詞「成員們」，與 Family 合稱「家屬們」。",
-            "category": "單複數"
-          },
-          {
-            "word": "react",
-            "text": "動詞原型（對應複數主詞），新聞標題現在式。意為「做出反應」。",
-            "category": "時態"
-          },
-          {
-            "word": "to",
-            "text": "介係詞，搭配 react，固定組合 react to ...（對……做出反應）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "US",
-            "text": "專有名詞，美國。",
+            "word": "As",
+            "text": "連接詞，意為「當…之際 / 隨著…」。",
             "category": "其他"
           },
           {
             "word": "strikes",
-            "text": "名詞複數，意為「軍事打擊」。",
-            "category": "單複數"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，表示地點「在古巴境內」。",
-            "category": "介係詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Rubio: US had ‘obligation’ to act",
-      "url": "https://edition.cnn.com/2026/12/28/politics/video/rubio-us-obligation-strike-cuba",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Rubio: US had ‘obligation’ to act",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/video/rubio-us-obligation-strike-cuba",
-        "zh": "魯比歐：美國有「義務」採取行動",
-        "accepted": [
-          [
-            "Rubio",
-            ":",
-            "US",
-            "had",
-            "‘",
-            "obligation",
-            "’",
-            "to",
-            "act"
-          ]
-        ],
-        "distractors": [
-          "have",
-          "has",
-          "an",
-          "acting",
-          "obligations"
-        ],
-        "notes": [
-          {
-            "word": "Rubio",
-            "text": "專有名詞人名。標題用冒號引出說話內容。",
-            "category": "其他"
-          },
-          {
-            "word": "US",
-            "text": "專有名詞（美國），標題省略冠詞 the。",
-            "category": "冠詞"
-          },
-          {
-            "word": "had",
-            "text": "動詞 have 的過去式，在此指「當時擁有/具備」。",
-            "category": "時態"
-          },
-          {
-            "word": "‘",
-            "text": "引號開頭，強調特定詞彙（obligation）。",
-            "category": "其他"
-          },
-          {
-            "word": "obligation",
-            "text": "名詞「義務、責任」。標題中省略了不定冠詞 an。",
-            "category": "冠詞"
-          },
-          {
-            "word": "to",
-            "text": "不定詞符號 to + 動詞原型 act，修飾名詞 obligation（採取的義務）。",
-            "category": "其他"
-          },
-          {
-            "word": "act",
-            "text": "動詞原型，意為「採取行動」。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "US attacks Cuba with ‘precision strike’",
-      "url": "https://edition.cnn.com/2026/12/28/world/video/us-attacks-cuba-with-precision-strike-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "US attacks Cuba with ‘precision strike’",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/us-attacks-cuba-with-precision-strike-vrtc",
-        "zh": "美國以「精準打擊」襲擊古巴",
-        "accepted": [
-          [
-            "US",
-            "attacks",
-            "Cuba",
-            "with",
-            "‘",
-            "precision",
-            "strike",
-            "’"
-          ]
-        ],
-        "distractors": [
-          "attacked",
-          "attacking",
-          "by",
-          "in",
-          "strikes"
-        ],
-        "notes": [
-          {
-            "word": "US",
-            "text": "主詞「美國」，標題中省略定冠詞 The。",
-            "category": "冠詞"
-          },
-          {
-            "word": "attacks",
-            "text": "現在簡單式動詞（第三人稱單數），意為「發動攻擊/襲擊」。",
-            "category": "時態"
-          },
-          {
-            "word": "Cuba",
-            "text": "受詞，專有名詞古巴。",
-            "category": "其他"
-          },
-          {
-            "word": "with",
-            "text": "介係詞，表示「使用某种工具或手段」（用/憑藉……）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "precision",
-            "text": "名詞作形容詞修飾 strike，意為「精準的、精密的」。",
-            "category": "其他"
-          },
-          {
-            "word": "strike",
-            "text": "單數名詞「打擊/襲擊」，標題省略不定冠詞 a。",
-            "category": "冠詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "‘Warning shot’: Inside Trump’s decision to attack Cuba, and what might come next",
-      "url": "https://edition.cnn.com/2026/12/28/politics/trump-cuba-us-attack",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "‘Warning shot’: Inside Trump’s decision to attack Cuba, and what might come next",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/trump-cuba-us-attack",
-        "zh": "「警告的一槍」：深入解讀川普決定襲擊古巴的背後，以及接下來可能會發生什麼",
-        "accepted": [
-          [
-            "‘",
-            "Warning",
-            "shot",
-            "’",
-            ":",
-            "Inside",
-            "Trump’s",
-            "decision",
-            "to",
-            "attack",
-            "Cuba",
-            ",",
-            "and",
-            "what",
-            "might",
-            "come",
-            "next"
-          ]
-        ],
-        "distractors": [
-          "Warning's",
-          "decide",
-          "attacking",
-          "may",
-          "comes",
-          "in"
-        ],
-        "notes": [
-          {
-            "word": "Warning",
-            "text": "現在分詞作形容詞，warning shot 為固定用語，意為「警告彈/警示槍/警告信號」。",
-            "category": "其他"
-          },
-          {
-            "word": "shot",
-            "text": "名詞「射擊/開槍」。",
-            "category": "其他"
-          },
-          {
-            "word": "Inside",
-            "text": "介係詞/副詞，在新聞標題中常指「深入報導/揭秘/內部秘辛」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "Trump’s",
-            "text": "專有名詞所有格「川普的」，整體視為單一標籤。",
-            "category": "單複數"
-          },
-          {
-            "word": "decision",
-            "text": "名詞「決定」，後接不定詞 to attack。",
-            "category": "其他"
-          },
-          {
-            "word": "to",
-            "text": "不定詞符號，修飾名詞 decision（襲擊的決定）。",
-            "category": "其他"
-          },
-          {
-            "word": "attack",
-            "text": "動詞原型，意為「攻擊/襲擊」。",
+            "text": "動詞現在式，第三人稱單數主詞 Trump 後加 s。",
             "category": "時態"
           },
           {
             "word": ",",
-            "text": "標點符號逗號，分隔前文與後續的名詞子句。",
+            "text": "分隔從屬子句與主要子句的逗號標點。",
             "category": "其他"
           },
           {
-            "word": "might",
-            "text": "情態助動詞，表示不確定的推測「可能」，後接原型動詞 come。",
+            "word": "is",
+            "text": "助動詞移至主詞 he 前形成疑問句倒裝。",
             "category": "時態"
           },
           {
-            "word": "come",
-            "text": "原型動詞，come next 意為「接下來發生/到來」。",
+            "word": "sending",
+            "text": "現在分詞，與 is 構成現在進行式（is he sending）。",
             "category": "時態"
+          },
+          {
+            "word": "a",
+            "text": "不定冠詞，修飾可數名詞 message。",
+            "category": "冠詞"
+          },
+          {
+            "word": "on",
+            "text": "介係詞 on 表示「關於/在…議題上」（on Taiwan）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "?",
+            "text": "問號標點符號，須獨立為單一標籤。",
+            "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "What we know about the US strikes on Cuba",
-      "url": "https://edition.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
+      "en": "Who runs Cuba? Inside the island’s power structure",
+      "url": "https://edition.cnn.com/2026/12/28/americas/who-runs-cuba-leadership-latam-intl",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "What we know about the US strikes on Cuba",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
-        "zh": "我們目前所掌握關於美國對古巴進行打擊的資訊",
+        "sourceEn": "Who runs Cuba? Inside the island’s power structure",
+        "sourceUrl": "https://edition.cnn.com/2026/12/28/americas/who-runs-cuba-leadership-latam-intl",
+        "zh": "誰在統治古巴？揭秘這座島嶼的權力結構",
         "accepted": [
           [
-            "What",
-            "we",
-            "know",
-            "about",
+            "Who",
+            "runs",
+            "Cuba",
+            "?",
+            "Inside",
             "the",
-            "US",
-            "strikes",
-            "on",
-            "Cuba"
+            "island’s",
+            "power",
+            "structure"
           ]
         ],
         "distractors": [
-          "knows",
-          "knew",
-          "in",
+          "run",
+          "island",
           "a",
-          "striking",
-          "which"
+          "structures"
         ],
         "notes": [
           {
-            "word": "What",
-            "text": "疑問代名詞，引導名詞子句（What we know ... 意為「我們所知道的事物/資訊」）。",
+            "word": "Who",
+            "text": "疑問代名詞，作主詞時通常視為單數。",
             "category": "其他"
           },
           {
-            "word": "we",
-            "text": "第一人稱複數代名詞主詞「我們」。",
-            "category": "單複數"
-          },
-          {
-            "word": "know",
-            "text": "現在簡單式動詞，對應主詞 we 使用原型。",
+            "word": "runs",
+            "text": "動詞意為「經營/管理/統治」，視 Who 為單數故動詞加 s。",
             "category": "時態"
           },
           {
-            "word": "about",
-            "text": "介係詞，意為「關於……」。",
+            "word": "?",
+            "text": "問號標點，分隔兩個標題子句。",
+            "category": "其他"
+          },
+          {
+            "word": "Inside",
+            "text": "介係詞，在此引導介係詞片語，意為「深入了解/揭秘…內部」。",
             "category": "介係詞"
           },
           {
             "word": "the",
-            "text": "定冠詞，特定指稱這次的軍事打擊。",
+            "text": "定冠詞，修飾特定的島嶼（island’s）。",
             "category": "冠詞"
           },
           {
-            "word": "US",
-            "text": "名詞作形容詞，修飾 strikes（美國的打擊）。",
+            "word": "island’s",
+            "text": "名詞所有格「島嶼的」，為單一標籤。",
             "category": "其他"
           },
           {
-            "word": "strikes",
-            "text": "複數名詞「打擊行動」。",
+            "word": "structure",
+            "text": "名詞「結構/體系」，與 power 構成複合名詞 power structure（權力結構）。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "‘200 feet away from hell’: Living next door to a data center",
+      "url": "https://edition.cnn.com/2026/12/29/us/video/data-center-google-allen-county-lima-ohio-elle-reeve-digvid",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "‘200 feet away from hell’: Living next door to a data center",
+        "sourceUrl": "https://edition.cnn.com/2026/12/29/us/video/data-center-google-allen-county-lima-ohio-elle-reeve-digvid",
+        "zh": "「離地獄僅200英尺」：與數據中心為鄰的生活",
+        "accepted": [
+          [
+            "‘",
+            "200",
+            "feet",
+            "away",
+            "from",
+            "hell",
+            "’",
+            ":",
+            "Living",
+            "next",
+            "door",
+            "to",
+            "a",
+            "data",
+            "center"
+          ]
+        ],
+        "distractors": [
+          "foot",
+          "off",
+          "Live",
+          "the",
+          "centers"
+        ],
+        "notes": [
+          {
+            "word": "feet",
+            "text": "可數名詞 foot 的複數不規則變化，200 後需用 feet。",
             "category": "單複數"
           },
           {
-            "word": "on",
-            "text": "介係詞，strikes on Cuba 意為「對古巴進行的打擊」。",
+            "word": "from",
+            "text": "搭配 away from，表示「離…有多遠」。",
             "category": "介係詞"
+          },
+          {
+            "word": ":",
+            "text": "冒號標點符號，獨立為一個標籤，用於引出補充說明的標題主軸。",
+            "category": "其他"
+          },
+          {
+            "word": "Living",
+            "text": "動代詞（V-ing）作句子的主詞，意為「居住/生活」。",
+            "category": "時態"
+          },
+          {
+            "word": "next",
+            "text": "片語 next door to 的一部分，意為「隔壁/相鄰」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "a",
+            "text": "不定冠詞，修飾可數名詞單數 center。",
+            "category": "冠詞"
           }
         ]
       }
