@@ -1,67 +1,381 @@
 {
-  "date": "2026-12-30",
-  "fetchedAt": "2026-12-30T01:15:50.026Z",
+  "date": "2026-12-31",
+  "fetchedAt": "2026-12-31T00:57:27.183Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "Visual analysis appears to contradict Trump’s claim of Cuban drone threat",
-      "url": "https://edition.cnn.com/2026/12/28/world/video/visual-analysis-appears-to-contradict-trump-claim-of-cuban-drone-threat-invs-latam",
+      "en": "CIA recently assessed Cuban drones could not reach US mainland, sources say",
+      "url": "https://edition.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Visual analysis appears to contradict Trump’s claim of Cuban drone threat",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/visual-analysis-appears-to-contradict-trump-claim-of-cuban-drone-threat-invs-latam",
-        "zh": "視覺分析似乎駁斥了川普關於古巴無人機威脅的說法",
+        "sourceEn": "CIA recently assessed Cuban drones could not reach US mainland, sources say",
+        "sourceUrl": "https://edition.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
+        "zh": "消息人士稱，中情局最近評估古巴無人機無法到達美國本土",
         "accepted": [
           [
-            "Visual",
-            "analysis",
-            "appears",
-            "to",
-            "contradict",
-            "Trump’s",
-            "claim",
-            "of",
+            "CIA",
+            "recently",
+            "assessed",
             "Cuban",
-            "drone",
-            "threat"
+            "drones",
+            "could",
+            "not",
+            "reach",
+            "US",
+            "mainland",
+            ",",
+            "sources",
+            "say"
           ]
         ],
         "distractors": [
-          "appearing",
-          "contradicts",
-          "Trump",
-          "in"
+          "assesses",
+          "can",
+          "reaching",
+          "mainlands"
         ],
         "notes": [
           {
-            "word": "analysis",
-            "text": "單數名詞「分析」，其複數形式為 analyses。",
+            "word": "recently",
+            "text": "副詞修飾動詞 assessed，表示「最近」。",
+            "category": "其他"
+          },
+          {
+            "word": "assessed",
+            "text": "主要子句動詞使用過去式，表示過去做出的評估結果。",
+            "category": "時態"
+          },
+          {
+            "word": "drones",
+            "text": "可數名詞複數型，指無人機。",
             "category": "單複數"
           },
           {
-            "word": "appears",
-            "text": "主詞為單數名詞 analysis，故動詞使用第三人稱單數現在式 appears。",
+            "word": "could",
+            "text": "情態助動詞 can 的過去式，配合前方的過去時態 assessed。",
             "category": "時態"
           },
           {
-            "word": "to",
-            "text": "appear 後接不定詞（to + 原形動詞），表示「似乎要…」。",
-            "category": "其他"
-          },
-          {
-            "word": "contradict",
-            "text": "接在 to 之後，使用原形動詞 contradict（駁斥；與…矛盾）。",
+            "word": "reach",
+            "text": "情態助動詞 could 之後接原形動詞。",
             "category": "時態"
           },
           {
-            "word": "Trump’s",
-            "text": "所有格形式，表示「川普的」，屬於單一標籤。現今常簡化冠詞，故前無 the。",
+            "word": "mainland",
+            "text": "不可數名詞，指「本土」或「大陸」。",
+            "category": "單複數"
+          },
+          {
+            "word": "sources",
+            "text": "消息人士，以複數型態表示多個訊息來源。",
+            "category": "單複數"
+          },
+          {
+            "word": "say",
+            "text": "新聞標題常見省略引號，主要引述動詞用現在式。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "US intelligence agencies assess the Cuban government is in no danger of collapse",
+      "url": "https://edition.cnn.com/2026/12/30/politics/us-intel-cuban-govt-remains-deeply-entrenched",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "US intelligence agencies assess the Cuban government is in no danger of collapse",
+        "sourceUrl": "https://edition.cnn.com/2026/12/30/politics/us-intel-cuban-govt-remains-deeply-entrenched",
+        "zh": "美國情報機構評估古巴政府沒有崩潰的危險",
+        "accepted": [
+          [
+            "US",
+            "intelligence",
+            "agencies",
+            "assess",
+            "the",
+            "Cuban",
+            "government",
+            "is",
+            "in",
+            "no",
+            "danger",
+            "of",
+            "collapse"
+          ]
+        ],
+        "distractors": [
+          "assessed",
+          "are",
+          "on",
+          "collapsing"
+        ],
+        "notes": [
+          {
+            "word": "intelligence",
+            "text": "名詞作修飾語，指「情報」。",
             "category": "其他"
+          },
+          {
+            "word": "agencies",
+            "text": "複數主詞「機構」，搭配動詞原形 assess。",
+            "category": "單複數"
+          },
+          {
+            "word": "assess",
+            "text": "現在式動詞，對應複數主詞 agencies。",
+            "category": "時態"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞指定特定的古巴政府。",
+            "category": "冠詞"
+          },
+          {
+            "word": "is",
+            "text": "單數動詞，對應單數主詞 the Cuban government。",
+            "category": "單複數"
+          },
+          {
+            "word": "in",
+            "text": "介係詞短語 in danger of 表示「處於……的危險中」。",
+            "category": "介係詞"
           },
           {
             "word": "of",
-            "text": "介係詞 of 在此用於補充說明 claim（主張/聲明）的具體內容。",
+            "text": "介係詞，接名詞 collapse 表示危險的內容。",
             "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Cuban president says US attack left ‘psychological scars’ on citizens",
+      "url": "https://edition.cnn.com/2026/12/30/world/video/cuban-president-us-attack-psychological-scars-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Cuban president says US attack left ‘psychological scars’ on citizens",
+        "sourceUrl": "https://edition.cnn.com/2026/12/30/world/video/cuban-president-us-attack-psychological-scars-digvid-vrtc",
+        "zh": "古巴總統表示美國的襲擊在公民心中留下了「心理創傷」",
+        "accepted": [
+          [
+            "Cuban",
+            "president",
+            "says",
+            "US",
+            "attack",
+            "left",
+            "‘psychological",
+            "scars’",
+            "on",
+            "citizens"
+          ]
+        ],
+        "distractors": [
+          "said",
+          "leaves",
+          "in",
+          "citizen"
+        ],
+        "notes": [
+          {
+            "word": "president",
+            "text": "單數專有名詞職稱，新聞標題常省略冠詞。",
+            "category": "冠詞"
+          },
+          {
+            "word": "says",
+            "text": "現在式動詞，表示引述陳述內容。",
+            "category": "時態"
+          },
+          {
+            "word": "left",
+            "text": "動詞 leave 的過去式，表示襲擊已發生的影響。",
+            "category": "時態"
+          },
+          {
+            "word": "scars’",
+            "text": "複數名詞，指「傷痕、創傷」，單引號為標題引號的一部分。",
+            "category": "單複數"
+          },
+          {
+            "word": "on",
+            "text": "介係詞 leave... on... 表示「在……留下（印記/影響）」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "citizens",
+            "text": "複數名詞，指廣大「公民、民眾」。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Rubio calls ‘Raulito’ as Cuban government entrenches American efforts",
+      "url": "https://edition.cnn.com/2026/12/30/politics/video/cuba-trump-rubio-raulito-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Rubio calls ‘Raulito’ as Cuban government entrenches American efforts",
+        "sourceUrl": "https://edition.cnn.com/2026/12/30/politics/video/cuba-trump-rubio-raulito-digvid-vrtc",
+        "zh": "隨著古巴政府抵制美國的努力，魯比歐稱其為「小勞爾」",
+        "accepted": [
+          [
+            "Rubio",
+            "calls",
+            "‘Raulito’",
+            "as",
+            "Cuban",
+            "government",
+            "entrenches",
+            "American",
+            "efforts"
+          ]
+        ],
+        "distractors": [
+          "called",
+          "entrench",
+          "for",
+          "effort"
+        ],
+        "notes": [
+          {
+            "word": "calls",
+            "text": "第三人稱單數動詞，表示「稱呼」。",
+            "category": "時態"
+          },
+          {
+            "word": "as",
+            "text": "從屬連接詞，表示「隨著」或「當……之際」。",
+            "category": "其他"
+          },
+          {
+            "word": "entrenches",
+            "text": "動詞 entrench 表示「固守、築防線以抵制」，第三人稱單數現在式加 -es。",
+            "category": "時態"
+          },
+          {
+            "word": "American",
+            "text": "專有名詞形容詞，修飾名詞 efforts。",
+            "category": "其他"
+          },
+          {
+            "word": "efforts",
+            "text": "複數名詞，指美國所做的各項「努力、嘗試」。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Thousands of travelers stranded in Cuba face uncertainty",
+      "url": "https://edition.cnn.com/2026/12/30/world/video/thousands-travelers-stranded-cuba-uncertainty-oppmann-digvid-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Thousands of travelers stranded in Cuba face uncertainty",
+        "sourceUrl": "https://edition.cnn.com/2026/12/30/world/video/thousands-travelers-stranded-cuba-uncertainty-oppmann-digvid-vrtc",
+        "zh": "滯留古巴的數千名旅客面臨不確定性",
+        "accepted": [
+          [
+            "Thousands",
+            "of",
+            "travelers",
+            "stranded",
+            "in",
+            "Cuba",
+            "face",
+            "uncertainty"
+          ]
+        ],
+        "distractors": [
+          "stranding",
+          "faces",
+          "at",
+          "uncertainties"
+        ],
+        "notes": [
+          {
+            "word": "Thousands",
+            "text": "複數數量名詞，與 of 連用表示「數以千計的」。",
+            "category": "單複數"
+          },
+          {
+            "word": "of",
+            "text": "介係詞，用於 thousands of 結構。",
+            "category": "介係詞"
+          },
+          {
+            "word": "stranded",
+            "text": "過去分詞作後位修飾，表示「被困住的、滯留的」。",
+            "category": "時態"
+          },
+          {
+            "word": "in",
+            "text": "介係詞，表示在某個國家內部（Cuba）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "face",
+            "text": "現在式複數動詞，主詞為 Thousands of travelers。",
+            "category": "時態"
+          },
+          {
+            "word": "uncertainty",
+            "text": "抽象不可數名詞，表示「不確定性」。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Cuban dissidents detained, rights groups say",
+      "url": "https://edition.cnn.com/2026/12/30/world/video/cuban-dissidents-detained-after-us-strikes-rights-groups-say-vrtc",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Cuban dissidents detained, rights groups say",
+        "sourceUrl": "https://edition.cnn.com/2026/12/30/world/video/cuban-dissidents-detained-after-us-strikes-rights-groups-say-vrtc",
+        "zh": "人權團體稱，古巴異議人士遭拘留",
+        "accepted": [
+          [
+            "Cuban",
+            "dissidents",
+            "detained",
+            ",",
+            "rights",
+            "groups",
+            "say"
+          ]
+        ],
+        "distractors": [
+          "detaining",
+          "says",
+          "group",
+          "a"
+        ],
+        "notes": [
+          {
+            "word": "dissidents",
+            "text": "複數名詞，指「異議人士」。",
+            "category": "單複數"
+          },
+          {
+            "word": "detained",
+            "text": "新聞標題被動語態省略連身動詞 were，僅保留過去分詞 detained（被拘留）。",
+            "category": "時態"
+          },
+          {
+            "word": "rights",
+            "text": "名詞複數作修飾語，指「人權 (human rights)」。",
+            "category": "單複數"
+          },
+          {
+            "word": "groups",
+            "text": "複數主詞「團體」，搭配動詞原形 say。",
+            "category": "單複數"
+          },
+          {
+            "word": "say",
+            "text": "現在式動詞，主詞為 rights groups。",
+            "category": "時態"
           }
         ]
       }
@@ -73,7 +387,7 @@
         "theme": "今日新聞",
         "sourceEn": "CNN reports from Cuban attack site",
         "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/havana-cuba-us-strike-location-digvid-vrtc",
-        "zh": "CNN 在古巴受襲地點進行現場報導",
+        "zh": "美國有線電視新聞網從古巴受襲地點發回報導",
         "accepted": [
           [
             "CNN",
@@ -86,101 +400,35 @@
         ],
         "distractors": [
           "report",
-          "in",
-          "attraction",
-          "site’s"
+          "at",
+          "sites",
+          "reporting"
         ],
         "notes": [
           {
             "word": "CNN",
-            "text": "專有名詞縮寫，在標題中作為單數主詞。",
+            "text": "專有名詞，新聞機構名稱。",
             "category": "其他"
           },
           {
             "word": "reports",
-            "text": "新聞標題常以現在式（reports）來描述正在發生或近期的報導動作。",
+            "text": "動詞第三人稱單數現在式，表示「報導」。",
             "category": "時態"
           },
           {
             "word": "from",
-            "text": "介係詞 from 表示報導發出的地點來源，即「從…地點報導」。",
+            "text": "介係詞，表示地點的來源發出處。",
             "category": "介係詞"
           },
           {
-            "word": "Cuban",
-            "text": "形容詞「古巴的」，用來修飾後面的名詞片語 attack site。",
-            "category": "其他"
-          },
-          {
             "word": "attack",
-            "text": "在此作名詞修飾語（noun adjunct），修飾地點 site，組合為「受襲地點」。",
+            "text": "名詞作修飾語，修飾地點 site。",
             "category": "其他"
           },
           {
             "word": "site",
-            "text": "可數名詞「地點/現場」。標題省略了定冠詞 the。",
-            "category": "冠詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "‘Full combat readiness’, Cuba envoy says",
-      "url": "https://edition.cnn.com/2026/12/29/world/video/cuban-forces-in-state-of-full-combat-readiness-un-envoy-says-digvid-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "‘Full combat readiness’, Cuba envoy says",
-        "sourceUrl": "https://edition.cnn.com/2026/12/29/world/video/cuban-forces-in-state-of-full-combat-readiness-un-envoy-says-digvid-vrtc",
-        "zh": "「完全進入備戰狀態」，古巴特使表示",
-        "accepted": [
-          [
-            "‘",
-            "Full",
-            "combat",
-            "readiness",
-            "’",
-            ",",
-            "Cuba",
-            "envoy",
-            "says"
-          ]
-        ],
-        "distractors": [
-          "say",
-          "in",
-          "ready",
-          "envoy’s"
-        ],
-        "notes": [
-          {
-            "word": "‘",
-            "text": "單引號開頭標點符號，須獨立為一個標籤。",
-            "category": "其他"
-          },
-          {
-            "word": "combat",
-            "text": "名詞「戰鬥」，在此作形容詞修飾 readiness，組成「戰備」之意。",
-            "category": "其他"
-          },
-          {
-            "word": "readiness",
-            "text": "不可數抽象名詞，意為「準備就緒狀態」。",
+            "text": "名詞，指「現場、地點」。",
             "category": "單複數"
-          },
-          {
-            "word": "’",
-            "text": "單引號結尾標點符號，須獨立為一個標籤。",
-            "category": "其他"
-          },
-          {
-            "word": ",",
-            "text": "逗號用於分隔引述語與主句，必須單獨成為一個標籤。",
-            "category": "其他"
-          },
-          {
-            "word": "says",
-            "text": "新聞標題引述語常使用現在式 says 表示說明。",
-            "category": "時態"
           }
         ]
       }
@@ -192,7 +440,7 @@
         "theme": "今日新聞",
         "sourceEn": "Cuba orders US diplomats to leave",
         "sourceUrl": "https://edition.cnn.com/2026/12/29/politics/video/cuban-government-orders-us-diplomats-to-leave-the-embassy-in-havana-digvid-vrtc",
-        "zh": "古巴下令美國外交官離境",
+        "zh": "古巴下令美國外交官離開",
         "accepted": [
           [
             "Cuba",
@@ -204,7 +452,7 @@
           ]
         ],
         "distractors": [
-          "ordered",
+          "order",
           "diplomat",
           "leaving",
           "for"
@@ -212,27 +460,27 @@
         "notes": [
           {
             "word": "Cuba",
-            "text": "國家名稱作為單數主詞。",
-            "category": "其他"
+            "text": "單數專有名詞（國家）。",
+            "category": "單複數"
           },
           {
             "word": "orders",
-            "text": "句型 order sb to do sth（下令某人做某事），主詞為單數故動詞加 s。",
+            "text": "現在式動詞，單數主詞 Cuba 搭配第三人稱單數 -s。",
             "category": "時態"
           },
           {
             "word": "diplomats",
-            "text": "複數可數名詞，指「多位外交官」，故使用複數形式。",
+            "text": "複數名詞，指「外交官們」。",
             "category": "單複數"
           },
           {
             "word": "to",
-            "text": "不定詞符號，配合 order sb to + 原形動詞。",
+            "text": "不定詞符號，結構為 order sb to do sth。",
             "category": "介係詞"
           },
           {
             "word": "leave",
-            "text": "動詞「離開/離境」，接在不定詞 to 之後使用原形。",
+            "text": "接在不定詞符號 to 後面的原形動詞。",
             "category": "時態"
           }
         ]
@@ -257,477 +505,249 @@
           ]
         ],
         "distractors": [
+          "Moments",
           "in",
-          "struck",
-          "at",
-          "a"
+          "striking",
+          "at"
         ],
         "notes": [
           {
             "word": "Moment",
-            "text": "名詞「時刻/瞬間」，標題簡略省略了句首的定冠詞 The。",
+            "text": "單數名詞，指「時刻、瞬間」，標題常省略冠詞。 ",
             "category": "冠詞"
           },
           {
             "word": "of",
-            "text": "介係詞 of 用於表達「…的瞬間」，引導後面的事件說明。",
+            "text": "介係詞，表示「……的（時刻）」。",
             "category": "介係詞"
           },
           {
             "word": "strikes",
-            "text": "在此作複數名詞，意為「多次空襲/打擊」。",
+            "text": "複數名詞，指「軍事打擊、空襲」。",
             "category": "單複數"
           },
           {
             "word": "on",
-            "text": "介係詞 on 常用於表達針對某地或某目標的「攻擊/打擊」（strikes on...）。",
+            "text": "介係詞，strike on... 表示「對……進行打擊」。",
             "category": "介係詞"
-          },
-          {
-            "word": "Cuba",
-            "text": "專有名詞，受打擊的目標地點。",
-            "category": "其他"
           }
         ]
       }
     },
     {
-      "en": "Fire and damage at military facility",
-      "url": "https://edition.cnn.com/2026/12/29/world/video/fire-and-damage-seen-at-cuban-military-facility-after-us-strikes-vrtc",
+      "en": "New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes",
+      "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Fire and damage at military facility",
-        "sourceUrl": "https://edition.cnn.com/2026/12/29/world/video/fire-and-damage-seen-at-cuban-military-facility-after-us-strikes-vrtc",
-        "zh": "軍事設施發生大火與損毀",
+        "sourceEn": "New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes",
+        "sourceUrl": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
+        "zh": "在俄羅斯與烏克蘭發生致命襲擊數小時後，新年停火協議生效",
         "accepted": [
           [
-            "Fire",
-            "and",
-            "damage",
-            "at",
-            "military",
-            "facility"
+            "New",
+            "Year",
+            "ceasefire",
+            "takes",
+            "effect",
+            "hours",
+            "after",
+            "deadly",
+            "Russia-Ukraine",
+            "strikes"
           ]
         ],
         "distractors": [
-          "damages",
-          "in",
-          "a",
-          "facilities"
+          "took",
+          "effects",
+          "hour",
+          "before"
         ],
         "notes": [
           {
-            "word": "Fire",
-            "text": "在此作為不可數名詞，指「火災/火勢」。",
+            "word": "ceasefire",
+            "text": "名詞「停火協議」，作為句子的單數主詞。",
             "category": "單複數"
           },
           {
-            "word": "damage",
-            "text": "不可數名詞「損害/損毀」。注意加 s 的 damages 通常指「賠償金」。",
-            "category": "單複數"
-          },
-          {
-            "word": "at",
-            "text": "介係詞 at 用於指特定地點（在軍事設施處）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "military",
-            "text": "形容詞「軍事的」，修飾設施 facility。",
-            "category": "其他"
-          },
-          {
-            "word": "facility",
-            "text": "單數名詞「設施/機構」，新聞標題常省去冠詞 a。",
-            "category": "冠詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "MTG on Cuba strike impact on GOP",
-      "url": "https://edition.cnn.com/2026/12/29/politics/video/marjorie-taylor-greene-trump-cuba-strikes-republicans-2028-digvid-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "MTG on Cuba strike impact on GOP",
-        "sourceUrl": "https://edition.cnn.com/2026/12/29/politics/video/marjorie-taylor-greene-trump-cuba-strikes-republicans-2028-digvid-vrtc",
-        "zh": "瑪喬麗·泰勒·格林談古巴襲擊對共和黨的影響",
-        "accepted": [
-          [
-            "MTG",
-            "on",
-            "Cuba",
-            "strike",
-            "impact",
-            "on",
-            "GOP"
-          ]
-        ],
-        "distractors": [
-          "in",
-          "strikes",
-          "at",
-          "the"
-        ],
-        "notes": [
-          {
-            "word": "MTG",
-            "text": "美國政治人物 Marjorie Taylor Greene 的名字首字母縮寫。",
-            "category": "其他"
-          },
-          {
-            "word": "on",
-            "text": "第一個 on 意為「關於/針對…發表看法」（[Person] on [Topic]）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "strike",
-            "text": "單數名詞作修飾語，指「襲擊」。",
-            "category": "單複數"
-          },
-          {
-            "word": "impact",
-            "text": "名詞「影響/衝擊」。",
-            "category": "其他"
-          },
-          {
-            "word": "on",
-            "text": "第二個 on 用於固定搭配 impact on sth（對…產生的影響）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "GOP",
-            "text": "Grand Old Party 的縮寫，指美國共和黨。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Protests flare up around the world",
-      "url": "https://edition.cnn.com/2026/12/28/world/video/cuba-us-strikes-protest-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Protests flare up around the world",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/world/video/cuba-us-strikes-protest-vrtc",
-        "zh": "抗議活動在世界各地爆發",
-        "accepted": [
-          [
-            "Protests",
-            "flare",
-            "up",
-            "around",
-            "the",
-            "world"
-          ]
-        ],
-        "distractors": [
-          "Protest",
-          "flares",
-          "in",
-          "a"
-        ],
-        "notes": [
-          {
-            "word": "Protests",
-            "text": "複數名詞作為主詞，指「多起抗議活動」。",
-            "category": "單複數"
-          },
-          {
-            "word": "flare",
-            "text": "片語動詞 flare up 的主動詞，配合複數主詞 Protests 使用原形動詞（現在式）。",
+            "word": "takes",
+            "text": "動詞片語 take effect（生效），主詞為單數故加 -s。",
             "category": "時態"
           },
           {
-            "word": "up",
-            "text": "與 flare 組成介系詞片語 flare up，意為「突發/加劇」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "around",
-            "text": "介係詞「環繞/在…各地」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，用於專有名詞片語 the world（全世界）。",
-            "category": "冠詞"
-          },
-          {
-            "word": "world",
-            "text": "名詞「世界」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "How Rubio engineered the admin’s policy",
-      "url": "https://edition.cnn.com/2026/12/28/politics/video/marco-rubio-trump-strike-cuba-vrtc",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "How Rubio engineered the admin’s policy",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/politics/video/marco-rubio-trump-strike-cuba-vrtc",
-        "zh": "魯比歐是如何主導政府政策的",
-        "accepted": [
-          [
-            "How",
-            "Rubio",
-            "engineered",
-            "the",
-            "admin’s",
-            "policy"
-          ]
-        ],
-        "distractors": [
-          "engineers",
-          "admin",
-          "a",
-          "policies"
-        ],
-        "notes": [
-          {
-            "word": "How",
-            "text": "疑問副詞，在此引導名詞子句「如何…」。",
+            "word": "effect",
+            "text": "不可數名詞，與 take 組成固定搭配 take effect。",
             "category": "其他"
           },
           {
-            "word": "Rubio",
-            "text": "人名，作為子句的主詞。",
-            "category": "其他"
-          },
-          {
-            "word": "engineered",
-            "text": "過去式動詞，意為「精心策劃/主導」。",
-            "category": "時態"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，限定後面的政府（admin’s）。",
-            "category": "冠詞"
-          },
-          {
-            "word": "admin’s",
-            "text": "administration 的簡稱加上所有格 's，作為一個標籤，表示「政府的」。",
-            "category": "其他"
-          },
-          {
-            "word": "policy",
-            "text": "不可數或單數名詞「政策」。",
+            "word": "hours",
+            "text": "複數時間名詞，表示「數小時」。",
             "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "As Trump strikes Cuba, is he also sending a message to China on Taiwan?",
-      "url": "https://edition.cnn.com/2026/12/29/china/china-cuba-taiwan-trump-intl-hnk",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "As Trump strikes Cuba, is he also sending a message to China on Taiwan?",
-        "sourceUrl": "https://edition.cnn.com/2026/12/29/china/china-cuba-taiwan-trump-intl-hnk",
-        "zh": "隨著川普空襲古巴，他是否也在向中國就臺灣問題發出訊號？",
-        "accepted": [
-          [
-            "As",
-            "Trump",
-            "strikes",
-            "Cuba",
-            ",",
-            "is",
-            "he",
-            "also",
-            "sending",
-            "a",
-            "message",
-            "to",
-            "China",
-            "on",
-            "Taiwan",
-            "?"
-          ]
-        ],
-        "distractors": [
-          "struck",
-          "send",
-          "for",
-          "in",
-          "the"
-        ],
-        "notes": [
+          },
           {
-            "word": "As",
-            "text": "連接詞，意為「當…之際 / 隨著…」。",
+            "word": "after",
+            "text": "介係詞，表示時間上的「在……之後」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "deadly",
+            "text": "形容詞，修飾後方的襲擊，意為「致命的」。",
             "category": "其他"
           },
           {
             "word": "strikes",
-            "text": "動詞現在式，第三人稱單數主詞 Trump 後加 s。",
-            "category": "時態"
-          },
-          {
-            "word": ",",
-            "text": "分隔從屬子句與主要子句的逗號標點。",
-            "category": "其他"
-          },
-          {
-            "word": "is",
-            "text": "助動詞移至主詞 he 前形成疑問句倒裝。",
-            "category": "時態"
-          },
-          {
-            "word": "sending",
-            "text": "現在分詞，與 is 構成現在進行式（is he sending）。",
-            "category": "時態"
-          },
-          {
-            "word": "a",
-            "text": "不定冠詞，修飾可數名詞 message。",
-            "category": "冠詞"
-          },
-          {
-            "word": "on",
-            "text": "介係詞 on 表示「關於/在…議題上」（on Taiwan）。",
-            "category": "介係詞"
-          },
-          {
-            "word": "?",
-            "text": "問號標點符號，須獨立為單一標籤。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Who runs Cuba? Inside the island’s power structure",
-      "url": "https://edition.cnn.com/2026/12/28/americas/who-runs-cuba-leadership-latam-intl",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Who runs Cuba? Inside the island’s power structure",
-        "sourceUrl": "https://edition.cnn.com/2026/12/28/americas/who-runs-cuba-leadership-latam-intl",
-        "zh": "誰在統治古巴？揭秘這座島嶼的權力結構",
-        "accepted": [
-          [
-            "Who",
-            "runs",
-            "Cuba",
-            "?",
-            "Inside",
-            "the",
-            "island’s",
-            "power",
-            "structure"
-          ]
-        ],
-        "distractors": [
-          "run",
-          "island",
-          "a",
-          "structures"
-        ],
-        "notes": [
-          {
-            "word": "Who",
-            "text": "疑問代名詞，作主詞時通常視為單數。",
-            "category": "其他"
-          },
-          {
-            "word": "runs",
-            "text": "動詞意為「經營/管理/統治」，視 Who 為單數故動詞加 s。",
-            "category": "時態"
-          },
-          {
-            "word": "?",
-            "text": "問號標點，分隔兩個標題子句。",
-            "category": "其他"
-          },
-          {
-            "word": "Inside",
-            "text": "介係詞，在此引導介係詞片語，意為「深入了解/揭秘…內部」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，修飾特定的島嶼（island’s）。",
-            "category": "冠詞"
-          },
-          {
-            "word": "island’s",
-            "text": "名詞所有格「島嶼的」，為單一標籤。",
-            "category": "其他"
-          },
-          {
-            "word": "structure",
-            "text": "名詞「結構/體系」，與 power 構成複合名詞 power structure（權力結構）。",
+            "text": "複數名詞，指「軍事襲擊」。",
             "category": "單複數"
           }
         ]
       }
     },
     {
-      "en": "‘200 feet away from hell’: Living next door to a data center",
-      "url": "https://edition.cnn.com/2026/12/29/us/video/data-center-google-allen-county-lima-ohio-elle-reeve-digvid",
+      "en": "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure",
+      "url": "https://edition.cnn.com/2026/12/29/europe/putin-finland-missile-response-intl",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "‘200 feet away from hell’: Living next door to a data center",
-        "sourceUrl": "https://edition.cnn.com/2026/12/29/us/video/data-center-google-allen-county-lima-ohio-elle-reeve-digvid",
-        "zh": "「離地獄僅200英尺」：與數據中心為鄰的生活",
+        "sourceEn": "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure",
+        "sourceUrl": "https://edition.cnn.com/2026/12/29/europe/putin-finland-missile-response-intl",
+        "zh": "蒲亭堅持越境進入芬蘭的巡弋飛彈是發生故障；分析人士對此不太確定",
         "accepted": [
           [
-            "‘",
-            "200",
-            "feet",
-            "away",
-            "from",
-            "hell",
-            "’",
-            ":",
-            "Living",
-            "next",
-            "door",
-            "to",
+            "Putin",
+            "insists",
+            "cruise",
+            "missile",
+            "that",
+            "crossed",
+            "into",
+            "Finland",
+            "malfunctioned",
+            ";",
+            "analysts",
+            "are",
+            "less",
+            "sure"
+          ]
+        ],
+        "distractors": [
+          "insist",
+          "crosses",
+          "in",
+          "analyst",
+          "is"
+        ],
+        "notes": [
+          {
+            "word": "insists",
+            "text": "第三人稱單數現在式動詞，表示「堅持認為」。",
+            "category": "時態"
+          },
+          {
+            "word": "missile",
+            "text": "單數名詞「飛彈」，前有 cruise 修飾。",
+            "category": "單複數"
+          },
+          {
+            "word": "that",
+            "text": "關係代名詞，引導關係子句修飾 cruise missile。",
+            "category": "其他"
+          },
+          {
+            "word": "crossed",
+            "text": "關係子句中的過去式動詞，表示「越過」。",
+            "category": "時態"
+          },
+          {
+            "word": "into",
+            "text": "介係詞，表示進入到某空間/國境內部。",
+            "category": "介係詞"
+          },
+          {
+            "word": "malfunctioned",
+            "text": "過去式動詞，表示「發生故障」。",
+            "category": "時態"
+          },
+          {
+            "word": "analysts",
+            "text": "複數名詞，指「分析師們」。",
+            "category": "單複數"
+          },
+          {
+            "word": "are",
+            "text": "複數聯繫動詞，對應複數主詞 analysts。",
+            "category": "單複數"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+      "url": "https://edition.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+        "sourceUrl": "https://edition.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+        "zh": "Meta 的人工智慧主管在公開使用侮辱性詞彙形容「愚蠢的」人類後道歉",
+        "accepted": [
+          [
+            "Meta",
+            "AI",
+            "chief",
+            "apologizes",
+            "after",
+            "using",
             "a",
-            "data",
-            "center"
+            "slur",
+            "to",
+            "describe",
+            "‘stupid’",
+            "humans"
           ]
         ],
         "distractors": [
-          "foot",
-          "off",
-          "Live",
-          "the",
-          "centers"
+          "apologized",
+          "used",
+          "an",
+          "describing"
         ],
         "notes": [
           {
-            "word": "feet",
-            "text": "可數名詞 foot 的複數不規則變化，200 後需用 feet。",
+            "word": "chief",
+            "text": "單數名詞，指「主管、首長」。",
             "category": "單複數"
           },
           {
-            "word": "from",
-            "text": "搭配 away from，表示「離…有多遠」。",
-            "category": "介係詞"
-          },
-          {
-            "word": ":",
-            "text": "冒號標點符號，獨立為一個標籤，用於引出補充說明的標題主軸。",
-            "category": "其他"
-          },
-          {
-            "word": "Living",
-            "text": "動代詞（V-ing）作句子的主詞，意為「居住/生活」。",
+            "word": "apologizes",
+            "text": "第三人稱單數現在式動詞，表示「道歉」。",
             "category": "時態"
           },
           {
-            "word": "next",
-            "text": "片語 next door to 的一部分，意為「隔壁/相鄰」。",
+            "word": "after",
+            "text": "介係詞，後接動名詞 using。",
             "category": "介係詞"
           },
           {
+            "word": "using",
+            "text": "動名詞形式，放在介係詞 after 之後。",
+            "category": "時態"
+          },
+          {
             "word": "a",
-            "text": "不定冠詞，修飾可數名詞單數 center。",
+            "text": "不定冠詞，修飾以輔音開頭的單數可數名詞 slur。",
             "category": "冠詞"
+          },
+          {
+            "word": "slur",
+            "text": "單數可數名詞，指「誹謗、侮辱性字眼」。",
+            "category": "單複數"
+          },
+          {
+            "word": "to",
+            "text": "不定詞符號，表示目的「為了去描述」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "humans",
+            "text": "複數名詞，指「人類」。",
+            "category": "單複數"
           }
         ]
       }
