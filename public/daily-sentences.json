@@ -1,764 +1,833 @@
 {
-  "date": "2027-01-01",
-  "fetchedAt": "2027-01-01T01:18:37.600Z",
+  "date": "2027-01-02",
+  "fetchedAt": "2027-01-02T01:13:38.474Z",
   "source": "https://edition.cnn.com/",
   "sentences": [
     {
-      "en": "Why Trump is considering new strikes on Iran",
-      "url": "https://edition.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
+      "en": "CNN witnesses air raid sirens sounding in Tel Aviv",
+      "url": "https://edition.cnn.com/2027/01/01/world/video/israel-us-iran-strike-tel-aviv-air-raid-siren-robertson",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Why Trump is considering new strikes on Iran",
-        "sourceUrl": "https://edition.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
-        "zh": "為甚麼川普正在考慮對伊朗發動新一輪打擊",
+        "sourceEn": "CNN witnesses air raid sirens sounding in Tel Aviv",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/world/video/israel-us-iran-strike-tel-aviv-air-raid-siren-robertson",
+        "zh": "美國有線電視新聞網（CNN）目擊者聽見特拉維夫響起空襲警報",
         "accepted": [
           [
-            "Why",
-            "Trump",
-            "is",
-            "considering",
-            "new",
-            "strikes",
-            "on",
-            "Iran"
+            "CNN",
+            "witnesses",
+            "air",
+            "raid",
+            "sirens",
+            "sounding",
+            "in",
+            "Tel",
+            "Aviv"
           ]
         ],
         "distractors": [
-          "are",
-          "consider",
-          "strikes'",
-          "in",
-          "to"
+          "witnessed",
+          "sounded",
+          "at",
+          "on"
         ],
         "notes": [
           {
-            "word": "Why",
-            "text": "引導名詞子句或疑問句的疑問詞，此處為標題中引導敘述主題的結構。",
+            "word": "CNN",
+            "text": "專有名詞，美國有線電視新聞網。",
             "category": "其他"
           },
           {
-            "word": "is",
-            "text": "主詞 Trump 為單數第三人稱，因此現在進行式助動詞使用 is。",
+            "word": "witnesses",
+            "text": "這裡作為動詞，意為「目擊」或「親眼看見」，在此處指特派員/目擊者在現場。",
             "category": "時態"
           },
           {
-            "word": "considering",
-            "text": "動詞 consider 之後接動名詞或名詞，此處配合前方的 is 組成現在進行式 (is considering)。",
-            "category": "時態"
+            "word": "air",
+            "text": "與 raid 連用組成複合名詞 air raid，意為「空襲」。",
+            "category": "其他"
           },
           {
-            "word": "strikes",
-            "text": "strike 在此作名詞表示「軍事打擊」，使用複數形 strikes 表示多次或多項打擊行動。",
+            "word": "sirens",
+            "text": "警報聲、警報器，此處使用複數形式 sirens。",
             "category": "單複數"
           },
           {
-            "word": "on",
-            "text": "名詞 strike 搭配介係詞 on，用以指定打擊或攻擊的對象（strike on Iran）。",
+            "word": "sounding",
+            "text": "現在分詞短語，修飾前面的 sirens，表示警報正在響起。",
+            "category": "時態"
+          },
+          {
+            "word": "in",
+            "text": "表示在某個城市或大區域內，介係詞使用 in。",
             "category": "介係詞"
           }
         ]
       }
     },
     {
-      "en": "Iran threatens ‘painful’ Middle East war as Trump mulls new strikes",
-      "url": "https://edition.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump",
+      "en": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says",
+      "url": "https://edition.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Iran threatens ‘painful’ Middle East war as Trump mulls new strikes",
-        "sourceUrl": "https://edition.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump",
-        "zh": "隨著川普考慮發動新一輪打擊，伊朗威脅將爆發「痛苦的」中東戰爭",
+        "sourceEn": "29 dead or wounded as Colombia strikes ‘narco-terrorist’ targets, president says",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl",
+        "zh": "總統表示，哥倫比亞打擊「毒品恐怖分子」目標，造成29人死亡或受傷",
         "accepted": [
           [
-            "Iran",
-            "threatens",
-            "‘",
-            "painful",
-            "’",
-            "Middle",
-            "East",
-            "war",
+            "29",
+            "dead",
+            "or",
+            "wounded",
             "as",
-            "Trump",
-            "mulls",
-            "new",
-            "strikes"
+            "Colombia",
+            "strikes",
+            "‘narco-terrorist’",
+            "targets",
+            ",",
+            "president",
+            "says"
           ]
         ],
         "distractors": [
-          "threaten",
-          "mull",
+          "and",
+          "strike",
           "a",
-          "on",
-          "in"
+          "said"
         ],
         "notes": [
           {
-            "word": "threatens",
-            "text": "主詞 Iran 為單數名詞，新聞標題使用現在簡單式表達最近發生的事件，動詞加 s。",
-            "category": "時態"
+            "word": "dead",
+            "text": "形容詞用作名詞概念，指「死亡的人數/狀態」。",
+            "category": "其他"
           },
           {
-            "word": "Middle",
-            "text": "專有名詞 Middle East（中東）的一部分，形容詞專有名詞首字大寫。",
+            "word": "wounded",
+            "text": "受傷的，常用於戰爭或暴力事件的傷亡統計。",
             "category": "其他"
           },
           {
             "word": "as",
-            "text": "從屬連接詞，在此處表示「隨著……」或「當……之際」，連接兩個同時發生的動作。",
+            "text": "連接詞，表示「當…之際」或「隨著」，引導時間/原因從句。",
             "category": "其他"
-          },
-          {
-            "word": "mulls",
-            "text": "mull 為新聞常用動詞，意為「仔細考慮/斟酌」。主詞 Trump 為單數，動詞需加 s。",
-            "category": "時態"
           },
           {
             "word": "strikes",
-            "text": "名詞複數形，意為「軍事打擊」，前飾形容詞 new。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "CIA recently assessed Cuban drones could not reach US mainland, sources say",
-      "url": "https://edition.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "CIA recently assessed Cuban drones could not reach US mainland, sources say",
-        "sourceUrl": "https://edition.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
-        "zh": "消息人士稱，中情局近期評估古巴無人機無法到達美國本土",
-        "accepted": [
-          [
-            "CIA",
-            "recently",
-            "assessed",
-            "Cuban",
-            "drones",
-            "could",
-            "not",
-            "reach",
-            "US",
-            "mainland",
-            ",",
-            "sources",
-            "say"
-          ]
-        ],
-        "distractors": [
-          "assesses",
-          "drone",
-          "can",
-          "to",
-          "saying"
-        ],
-        "notes": [
+            "text": "單數主詞 Colombia 對應的第三人稱單數動詞形態。",
+            "category": "時態"
+          },
           {
-            "word": "recently",
-            "text": "副詞，意為「最近；近來」，修飾過去式動詞 assessed。",
+            "word": "targets",
+            "text": "目標，此處使用複數名詞 targets。",
+            "category": "單複數"
+          },
+          {
+            "word": ",",
+            "text": "標點符號逗點，分割主要句與補充說明的引語來源。",
             "category": "其他"
           },
           {
-            "word": "assessed",
-            "text": "過去式動詞，表示中情局已完成的「評估」動作。",
+            "word": "says",
+            "text": "新聞標題常以現在簡單式 says 來引述說法。",
             "category": "時態"
-          },
-          {
-            "word": "drones",
-            "text": "名詞複數形，指「無人機」。主詞使用複數形表示泛指或多架無人機。",
-            "category": "單複數"
-          },
-          {
-            "word": "could",
-            "text": "情態助動詞 can 的過去式，用於配合主句的過去時態 (assessed)，表達對能力的推估。",
-            "category": "時態"
-          },
-          {
-            "word": "reach",
-            "text": "及物動詞，意為「到達、抵達」，後面直接接受詞 US mainland，不需要加介係詞 to。",
-            "category": "介係詞"
-          },
-          {
-            "word": "sources",
-            "text": "名詞複數形，指新聞的「消息來源；消息人士」。",
-            "category": "單複數"
           }
         ]
       }
     },
     {
-      "en": "Cuba gets combat-ready in anticipation of any further US strikes",
-      "url": "https://edition.cnn.com/2026/12/31/world/video/havana-cuba-military-vehicles-digvid-vrtc",
+      "en": "Inside the Cuban military drone facility hit by US airstrikes",
+      "url": "https://edition.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "Cuba gets combat-ready in anticipation of any further US strikes",
-        "sourceUrl": "https://edition.cnn.com/2026/12/31/world/video/havana-cuba-military-vehicles-digvid-vrtc",
-        "zh": "預期美國可能發動進一步打擊，古巴進入備戰狀態",
+        "sourceEn": "Inside the Cuban military drone facility hit by US airstrikes",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam",
+        "zh": "直擊遭美軍空襲的古巴軍事無人機設施內部",
         "accepted": [
           [
-            "Cuba",
-            "gets",
-            "combat-ready",
-            "in",
-            "anticipation",
-            "of",
-            "any",
-            "further",
+            "Inside",
+            "the",
+            "Cuban",
+            "military",
+            "drone",
+            "facility",
+            "hit",
+            "by",
             "US",
+            "airstrikes"
+          ]
+        ],
+        "distractors": [
+          "a",
+          "hitting",
+          "with",
+          "airstrike"
+        ],
+        "notes": [
+          {
+            "word": "Inside",
+            "text": "介係詞，表示「在…內部」或「深入探訪…」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "the",
+            "text": "定冠詞，指定特定被空襲的該座軍事設施。",
+            "category": "冠詞"
+          },
+          {
+            "word": "drone",
+            "text": "無人機，此處作為修飾語修飾設施 (facility)。",
+            "category": "其他"
+          },
+          {
+            "word": "facility",
+            "text": "設施、機構，此處為單數名詞。",
+            "category": "單複數"
+          },
+          {
+            "word": "hit",
+            "text": "過去分詞 (past participle)，修飾前面的 facility，意為「被襲擊的」。",
+            "category": "時態"
+          },
+          {
+            "word": "by",
+            "text": "介係詞，用於被動結構中引出動作的執行者 (US airstrikes)。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "CNN examines bomb shrapnel and drones that Cuba says survived the strikes",
+      "url": "https://edition.cnn.com/2027/01/01/world/video/cuba-strikes-drone",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "CNN examines bomb shrapnel and drones that Cuba says survived the strikes",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/world/video/cuba-strikes-drone",
+        "zh": "CNN檢視了古巴聲稱在空襲中倖存的炸彈碎片與無人機",
+        "accepted": [
+          [
+            "CNN",
+            "examines",
+            "bomb",
+            "shrapnel",
+            "and",
+            "drones",
+            "that",
+            "Cuba",
+            "says",
+            "survived",
+            "the",
             "strikes"
           ]
         ],
         "distractors": [
-          "get",
-          "on",
-          "for",
-          "farther",
-          "strike"
-        ],
-        "notes": [
-          {
-            "word": "gets",
-            "text": "主詞 Cuba 為單數名詞，新聞標題以現在式表達當前狀態或動作，動詞加上 s。",
-            "category": "時態"
-          },
-          {
-            "word": "combat-ready",
-            "text": "複合形容詞，意為「做好戰鬥準備的/進入備戰狀態的」。",
-            "category": "其他"
-          },
-          {
-            "word": "in",
-            "text": "片語 in anticipation of（預料……；期望……）的固定介係詞搭配。",
-            "category": "介係詞"
-          },
-          {
-            "word": "anticipation",
-            "text": "名詞，意為「預期；預料」，用於片語 in anticipation of 中。",
-            "category": "其他"
-          },
-          {
-            "word": "further",
-            "text": "形容詞，意為「進一步的；額外的」。注意與 farther（距離更遠）區別。",
-            "category": "其他"
-          },
-          {
-            "word": "strikes",
-            "text": "名詞複數形，意為「軍事打擊」，受 any 修飾。",
-            "category": "單複數"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Trump’s claim of Cuban funding for US protests rests on thin evidence",
-      "url": "https://edition.cnn.com/2026/12/31/politics/trumps-claim-cuban-funding-us-protests",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Trump’s claim of Cuban funding for US protests rests on thin evidence",
-        "sourceUrl": "https://edition.cnn.com/2026/12/31/politics/trumps-claim-cuban-funding-us-protests",
-        "zh": "川普關於古巴資助美國抗議活動的說法缺乏充分證據",
-        "accepted": [
-          [
-            "Trump’s",
-            "claim",
-            "of",
-            "Cuban",
-            "funding",
-            "for",
-            "US",
-            "protests",
-            "rests",
-            "on",
-            "thin",
-            "evidence"
-          ]
-        ],
-        "distractors": [
-          "claims",
-          "rest",
-          "in",
-          "evidences",
+          "examined",
+          "drone",
+          "survive",
           "a"
         ],
         "notes": [
           {
-            "word": "Trump’s",
-            "text": "名詞所有格，結合 Trump 與所有格標記 ’s，表示「川普的」。",
-            "category": "其他"
-          },
-          {
-            "word": "claim",
-            "text": "單數名詞，作為全句的主詞，意為「主張；斷言；說法」。",
-            "category": "單複數"
-          },
-          {
-            "word": "funding",
-            "text": "不可數名詞，意為「資金提供；資助」。",
-            "category": "單複數"
-          },
-          {
-            "word": "protests",
-            "text": "名詞複數形，指「抗議活動」。",
-            "category": "單複數"
-          },
-          {
-            "word": "rests",
-            "text": "動詞片語 rest on（基於/建立在……之上），主詞為單數的 claim，故動詞加 s。",
+            "word": "examines",
+            "text": "新聞標題使用現在式描述正在進行或發生的調查檢視動作。",
             "category": "時態"
           },
           {
-            "word": "evidence",
-            "text": "不可數名詞，意為「證據」，前面不可加不定冠詞 a，亦無複數形。",
+            "word": "shrapnel",
+            "text": "彈片、碎片，為不可數名詞。",
+            "category": "單複數"
+          },
+          {
+            "word": "drones",
+            "text": "無人機，為可數名詞，在此使用複數型態。",
+            "category": "單複數"
+          },
+          {
+            "word": "that",
+            "text": "關係代名詞，引導關係子句修飾 shrapnel and drones。",
+            "category": "其他"
+          },
+          {
+            "word": "says",
+            "text": "主詞為單數國家名 Cuba，動詞用第三人稱單數 says。",
+            "category": "時態"
+          },
+          {
+            "word": "survived",
+            "text": "過去式動詞，表示在先前發生的空襲中「倖存下來」。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
+      "url": "https://edition.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
+        "zh": "捷藍航空一架客機在羅德岱堡機場無前起落架降落後，多名乘客受傷",
+        "accepted": [
+          [
+            "Several",
+            "passengers",
+            "injured",
+            "after",
+            "JetBlue",
+            "flight",
+            "lands",
+            "without",
+            "front",
+            "landing",
+            "gear",
+            "at",
+            "Fort",
+            "Lauderdale",
+            "airport"
+          ]
+        ],
+        "distractors": [
+          "passenger",
+          "injure",
+          "landed",
+          "in"
+        ],
+        "notes": [
+          {
+            "word": "Several",
+            "text": "代名詞/形容詞，意為「數個、好幾個」，後面接複數名詞。",
+            "category": "單複數"
+          },
+          {
+            "word": "passengers",
+            "text": "乘客，因前有 Several 故使用複數形式。",
+            "category": "單複數"
+          },
+          {
+            "word": "injured",
+            "text": "過去分詞省略了 be 動詞 (were injured)，標題中常省略助動詞。",
+            "category": "時態"
+          },
+          {
+            "word": "after",
+            "text": "介係詞/連接詞，引導事件發生的時間順序（在…之後）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "lands",
+            "text": "單數主詞 JetBlue flight 使用現在式第三人稱單數動詞。",
+            "category": "時態"
+          },
+          {
+            "word": "without",
+            "text": "介係詞，表示「沒有、缺乏」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "at",
+            "text": "用於指定地點（如機場、車站等具體地點）前使用介係詞 at。",
+            "category": "介係詞"
+          }
+        ]
+      }
+    },
+    {
+      "en": "California firefighters rescue driver trapped in rising water",
+      "url": "https://edition.cnn.com/2027/01/01/weather/video/extreme-weather-swiftwater-rescue-california-digvid",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "California firefighters rescue driver trapped in rising water",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/weather/video/extreme-weather-swiftwater-rescue-california-digvid",
+        "zh": "加州消防員救出受困於上漲水流中的駕駛",
+        "accepted": [
+          [
+            "California",
+            "firefighters",
+            "rescue",
+            "driver",
+            "trapped",
+            "in",
+            "rising",
+            "water"
+          ]
+        ],
+        "distractors": [
+          "rescues",
+          "trapping",
+          "rose",
+          "on"
+        ],
+        "notes": [
+          {
+            "word": "firefighters",
+            "text": "消防員，此處為複數名詞作為主詞。",
+            "category": "單複數"
+          },
+          {
+            "word": "rescue",
+            "text": "主詞為複數 (firefighters)，故動詞使用原形 rescue。",
+            "category": "時態"
+          },
+          {
+            "word": "trapped",
+            "text": "過去分詞短語，後置修飾 driver，意為「被困住的」。",
+            "category": "時態"
+          },
+          {
+            "word": "in",
+            "text": "表示處於某種環境或狀態中，使用介係詞 in。",
+            "category": "介係詞"
+          },
+          {
+            "word": "rising",
+            "text": "現在分詞轉形容詞，修飾 water，意為「正在上漲的」。",
+            "category": "時態"
+          },
+          {
+            "word": "water",
+            "text": "水，在此作為不可數名詞使用。",
             "category": "單複數"
           }
         ]
       }
     },
     {
-      "en": "2027 should be the year the war in Ukraine ends. But it is very far from a done deal",
-      "url": "https://edition.cnn.com/2026/12/31/europe/ukraine-russia-2027-peace-prospects-analysis",
+      "en": "Bernie Taupin tells Anderson Cooper how the iconic duo behind ‘Rocket Man’ first met",
+      "url": "https://edition.cnn.com/2027/01/01/entertainment/video/bernie-taupin-life-music-elton-and-me-introduction-ac",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "2027 should be the year the war in Ukraine ends. But it is very far from a done deal",
-        "sourceUrl": "https://edition.cnn.com/2026/12/31/europe/ukraine-russia-2027-peace-prospects-analysis",
-        "zh": "2027年應當是烏克蘭戰爭結束的一年。但這目前還遠非既成事實",
+        "sourceEn": "Bernie Taupin tells Anderson Cooper how the iconic duo behind ‘Rocket Man’ first met",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/entertainment/video/bernie-taupin-life-music-elton-and-me-introduction-ac",
+        "zh": "伯尼·陶平向安德森·庫珀講述《火箭人》背後這對標誌性搭檔最初是如何相遇的",
         "accepted": [
           [
-            "2027",
-            "should",
-            "be",
+            "Bernie",
+            "Taupin",
+            "tells",
+            "Anderson",
+            "Cooper",
+            "how",
             "the",
-            "year",
-            "the",
-            "war",
-            "in",
-            "Ukraine",
-            "ends",
-            ".",
-            "But",
-            "it",
-            "is",
-            "very",
-            "far",
-            "from",
-            "a",
-            "done",
-            "deal"
+            "iconic",
+            "duo",
+            "behind",
+            "‘Rocket",
+            "Man’",
+            "first",
+            "met"
           ]
         ],
         "distractors": [
-          "would",
-          "ended",
-          "from",
-          "the",
-          "deals"
+          "tell",
+          "a",
+          "meet",
+          "meets"
         ],
         "notes": [
           {
-            "word": "should",
-            "text": "情態助動詞，表推測或期望「應該」，後接原形動詞 be。",
+            "word": "tells",
+            "text": "第三人稱單數主詞 Bernie Taupin 對應的現在式動詞。",
             "category": "時態"
+          },
+          {
+            "word": "how",
+            "text": "疑問副詞引導名詞子句，作為 tells 的直接受詞。",
+            "category": "其他"
           },
           {
             "word": "the",
-            "text": "定冠詞，指定特定的年份 (the year) 與特定的戰爭 (the war)。",
+            "text": "定冠詞，特指《火箭人》這首歌背後的特定雙人組合。",
             "category": "冠詞"
           },
           {
-            "word": "ends",
-            "text": "關係子句中的動詞，主詞為單數的 the war，故動詞加 s。",
-            "category": "時態"
+            "word": "duo",
+            "text": "二重唱、二人組，在此為單數名詞。",
+            "category": "單複數"
           },
           {
-            "word": "far",
-            "text": "副詞，用於片語 far from（遠非；絕非）。",
+            "word": "behind",
+            "text": "介係詞，表示「在…背後/幕後」。",
             "category": "介係詞"
+          },
+          {
+            "word": "met",
+            "text": "過去式動詞，指過去「相遇」的特定歷史時間點。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "I’m a weight loss doctor. Here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
+      "url": "https://edition.cnn.com/2027/01/01/health/weight-loss-myths-wellness",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "I’m a weight loss doctor. Here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/health/weight-loss-myths-wellness",
+        "zh": "我是一名減重醫生。以下是5個我希望我的患者忽略的迷思——以及1個我總是推薦的做法",
+        "accepted": [
+          [
+            "I’m",
+            "a",
+            "weight",
+            "loss",
+            "doctor",
+            ".",
+            "Here",
+            "are",
+            "5",
+            "myths",
+            "I",
+            "wish",
+            "my",
+            "patients",
+            "would",
+            "ignore",
+            "–",
+            "and",
+            "1",
+            "thing",
+            "I",
+            "always",
+            "recommend"
+          ]
+        ],
+        "distractors": [
+          "I",
+          "is",
+          "myth",
+          "wished",
+          "will"
+        ],
+        "notes": [
+          {
+            "word": "I’m",
+            "text": "I am 的縮寫形式，作為一個獨立標記（縮寫不拆開）。",
+            "category": "其他"
           },
           {
             "word": "a",
-            "text": "不定冠詞，修飾單數名詞片語 done deal（既成事實）。",
+            "text": "不定冠詞，修飾單數可數名詞 doctor。",
             "category": "冠詞"
-          },
-          {
-            "word": "done",
-            "text": "分詞作形容詞修飾 deal，done deal 為固定習慣用語，意為「定局；既成事實」。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds",
-      "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "‘Feel the silence,’ Zelensky urges Ukrainians, as ceasefire with Russia largely holds",
-        "sourceUrl": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
-        "zh": "隨著與俄羅斯的停火大致維持，「感受這份寧靜吧，」澤倫斯基呼籲烏克蘭人",
-        "accepted": [
-          [
-            "‘",
-            "Feel",
-            "the",
-            "silence",
-            ",",
-            "’",
-            "Zelensky",
-            "urges",
-            "Ukrainians",
-            ",",
-            "as",
-            "ceasefire",
-            "with",
-            "Russia",
-            "largely",
-            "holds"
-          ]
-        ],
-        "distractors": [
-          "Feeling",
-          "urged",
-          "a",
-          "holding",
-          "hold"
-        ],
-        "notes": [
-          {
-            "word": "Feel",
-            "text": "祈使句動詞原形，放在引號內表示直接引語的命令或呼籲。",
-            "category": "時態"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，指定眼前這份特別的「平靜/寂靜」(silence)。",
-            "category": "冠詞"
-          },
-          {
-            "word": "urges",
-            "text": "現在簡單式動詞，主詞為單數人名 Zelensky，意為「敦促；呼籲」。",
-            "category": "時態"
-          },
-          {
-            "word": "Ukrainians",
-            "text": "專有名詞複數形，指「烏克蘭人民」。",
-            "category": "單複數"
-          },
-          {
-            "word": "holds",
-            "text": "動詞 hold 在此表示「（停火、狀態等）維持/有效」。主詞 ceasefire 為單數，故加 s。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Commission approves Trump’s DC golf course renovation in last-ditch New Year’s Eve meeting",
-      "url": "https://edition.cnn.com/2026/12/31/politics/trump-washington-projects-capital-planning-commission",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Commission approves Trump’s DC golf course renovation in last-ditch New Year’s Eve meeting",
-        "sourceUrl": "https://edition.cnn.com/2026/12/31/politics/trump-washington-projects-capital-planning-commission",
-        "zh": "委員會在跨年夜最後一刻的會議中批准了川普位於華盛頓特區的高爾夫球場翻修案",
-        "accepted": [
-          [
-            "Commission",
-            "approves",
-            "Trump’s",
-            "DC",
-            "golf",
-            "course",
-            "renovation",
-            "in",
-            "last-ditch",
-            "New",
-            "Year’s",
-            "Eve",
-            "meeting"
-          ]
-        ],
-        "distractors": [
-          "approved",
-          "renovations",
-          "on",
-          "a",
-          "meetings"
-        ],
-        "notes": [
-          {
-            "word": "approves",
-            "text": "新聞標題使用現在簡單式代替過去式，主詞 Commission 為單數，動詞加 s。",
-            "category": "時態"
-          },
-          {
-            "word": "Trump’s",
-            "text": "專有名詞所有格，指「川普的」。",
-            "category": "其他"
-          },
-          {
-            "word": "renovation",
-            "text": "名詞，意為「整修；翻新」。",
-            "category": "其他"
-          },
-          {
-            "word": "in",
-            "text": "介係詞，用於表示「在……會議中」(in ... meeting)。",
-            "category": "介係詞"
-          },
-          {
-            "word": "last-ditch",
-            "text": "複合形容詞，意為「最後一搏的；孤注一擲的；最後關頭的」。",
-            "category": "其他"
-          },
-          {
-            "word": "New",
-            "text": "專有名詞 New Year's Eve（除夕/跨年夜）的一部分，字首大寫。",
-            "category": "其他"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
-      "url": "https://edition.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
-        "sourceUrl": "https://edition.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead",
-        "zh": "川普對加拿大課徵35%的汽車關稅。美國人將為此付出代價",
-        "accepted": [
-          [
-            "Trump",
-            "hits",
-            "Canada",
-            "with",
-            "35%",
-            "auto",
-            "tariffs",
-            ".",
-            "Americans",
-            "are",
-            "set",
-            "to",
-            "pay",
-            "the",
-            "price"
-          ]
-        ],
-        "distractors": [
-          "hit",
-          "by",
-          "tariff",
-          "is",
-          "a"
-        ],
-        "notes": [
-          {
-            "word": "hits",
-            "text": "現在簡單式動詞，主詞 Trump 為單數。hit sb with sth 意為「向某人打擊/課徵（稅等）」。",
-            "category": "時態"
-          },
-          {
-            "word": "with",
-            "text": "介係詞，搭配動詞 hit，表示「用/以……（關稅）進行打擊」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "tariffs",
-            "text": "名詞複數形，意為「關稅」。",
-            "category": "單複數"
-          },
-          {
-            "word": "Americans",
-            "text": "專有名詞複數形，代表「美國民眾」，後接複數動詞 are。",
-            "category": "單複數"
           },
           {
             "word": "are",
-            "text": "複數連繫動詞，配合主詞 Americans。be set to ... 意為「預計/必定會……」。",
+            "text": "Here are 倒裝結構，後接複數主詞 5 myths。",
             "category": "時態"
           },
           {
-            "word": "the",
-            "text": "定冠詞，在片語 pay the price（付出代價）中為固定用法。",
-            "category": "冠詞"
-          }
-        ]
-      }
-    },
-    {
-      "en": "Nancy Mace overcharged Congress for housing costs, ethics panel finds",
-      "url": "https://edition.cnn.com/2026/12/31/politics/nancy-mace-congress-ethics-report",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "Nancy Mace overcharged Congress for housing costs, ethics panel finds",
-        "sourceUrl": "https://edition.cnn.com/2026/12/31/politics/nancy-mace-congress-ethics-report",
-        "zh": "倫理委員會調查發現，南希·梅斯向國會超額報銷了住房費用",
-        "accepted": [
-          [
-            "Nancy",
-            "Mace",
-            "overcharged",
-            "Congress",
-            "for",
-            "housing",
-            "costs",
-            ",",
-            "ethics",
-            "panel",
-            "finds"
-          ]
-        ],
-        "distractors": [
-          "overcharges",
-          "to",
-          "cost",
-          "ethics'",
-          "finding"
-        ],
-        "notes": [
+            "word": "myths",
+            "text": "迷思、虛構的事物，因為前有數字 5 故用複數。",
+            "category": "單複數"
+          },
           {
-            "word": "overcharged",
-            "text": "過去式動詞，表示「多收費；超額報銷」，描述已發生的行為。",
+            "word": "would",
+            "text": "用於 wish 後方的與現在/未來事實相反或期望的假設語氣。",
             "category": "時態"
           },
           {
-            "word": "for",
-            "text": "介係詞，搭配 overcharge A for B，表示「因 B 事物向 A 多收費用」。",
-            "category": "介係詞"
-          },
-          {
-            "word": "costs",
-            "text": "名詞複數形，意為「費用；開銷」。",
+            "word": "patients",
+            "text": "病人、患者，使用複數形式。",
             "category": "單複數"
           },
           {
-            "word": "ethics",
-            "text": "名詞作修飾語，固定使用複數形態，意為「道德的；倫理的」（ethics panel 指倫理委員會）。",
-            "category": "單複數"
-          },
-          {
-            "word": "finds",
-            "text": "新聞引述常用的現在簡單式動詞，主詞為單數的 ethics panel，意為「調查發現/認定」。",
+            "word": "recommend",
+            "text": "動詞，意為「推薦」，搭配副詞 always 使用現在簡單式。",
             "category": "時態"
           }
         ]
       }
     },
     {
-      "en": "What I learned from the world’s healthiest people. (It’s not what you think)",
-      "url": "https://edition.cnn.com/2026/12/31/health/blue-zones-longevity-neighborhoods",
+      "en": "Fake shopping sites let you ‘buy’ without paying. A healthy dopamine hit or a recipe for addiction?",
+      "url": "https://edition.cnn.com/2027/01/01/health/dopamine-shopping-fadcheck-wellness",
       "puzzle": {
         "theme": "今日新聞",
-        "sourceEn": "What I learned from the world’s healthiest people. (It’s not what you think)",
-        "sourceUrl": "https://edition.cnn.com/2026/12/31/health/blue-zones-longevity-neighborhoods",
-        "zh": "我從世界上最健康的人群身上學到了什麼。（這並非你所想的那樣）",
+        "sourceEn": "Fake shopping sites let you ‘buy’ without paying. A healthy dopamine hit or a recipe for addiction?",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/health/dopamine-shopping-fadcheck-wellness",
+        "zh": "假的購物網站讓你無需付款即可「購買」。這是健康的多巴胺刺激，還是成癮的處方？",
         "accepted": [
           [
-            "What",
-            "I",
-            "learned",
-            "from",
-            "the",
-            "world’s",
-            "healthiest",
-            "people",
-            ".",
-            "(",
-            "It’s",
-            "not",
-            "what",
+            "Fake",
+            "shopping",
+            "sites",
+            "let",
             "you",
-            "think",
-            ")"
-          ]
-        ],
-        "distractors": [
-          "learn",
-          "healthier",
-          "world",
-          "its",
-          "thinking"
-        ],
-        "notes": [
-          {
-            "word": "learned",
-            "text": "過去式動詞，表達「過去獲得的學習經驗或知識」。",
-            "category": "時態"
-          },
-          {
-            "word": "the",
-            "text": "定冠詞，配合最高級形容詞 healthiest（最健康的）使用。",
-            "category": "冠詞"
-          },
-          {
-            "word": "world’s",
-            "text": "名詞所有格，意為「世界上最……的」。",
-            "category": "其他"
-          },
-          {
-            "word": "healthiest",
-            "text": "形容詞 healthy 的最高級形態，意為「最健康的」。",
-            "category": "其他"
-          },
-          {
-            "word": "people",
-            "text": "集合名詞，指「人們/人群」，視為複數概念。",
-            "category": "單複數"
-          },
-          {
-            "word": "It’s",
-            "text": "It is 的縮約形，單數主詞配合現在式代名詞短語。",
-            "category": "時態"
-          }
-        ]
-      }
-    },
-    {
-      "en": "What’s In and Out for 2027?",
-      "url": "https://edition.cnn.com/2026/12/31/world/video/in-and-out-nye-12318a-cnni-fast",
-      "puzzle": {
-        "theme": "今日新聞",
-        "sourceEn": "What’s In and Out for 2027?",
-        "sourceUrl": "https://edition.cnn.com/2026/12/31/world/video/in-and-out-nye-12318a-cnni-fast",
-        "zh": "2027年流行什麼、過時什麼？",
-        "accepted": [
-          [
-            "What’s",
-            "In",
-            "and",
-            "Out",
+            "‘buy’",
+            "without",
+            "paying",
+            ".",
+            "A",
+            "healthy",
+            "dopamine",
+            "hit",
+            "or",
+            "a",
+            "recipe",
             "for",
-            "2027",
+            "addiction",
             "?"
           ]
         ],
         "distractors": [
-          "What",
-          "on",
-          "in",
-          "at",
-          "2027's"
+          "lets",
+          "pay",
+          "an",
+          "recipes",
+          "in"
         ],
         "notes": [
           {
-            "word": "What’s",
-            "text": "What is 的縮寫，標題簡化結構中的主詞與連繫動詞。",
+            "word": "sites",
+            "text": "網站，主詞使用複數名詞 sites。",
+            "category": "單複數"
+          },
+          {
+            "word": "let",
+            "text": "使役動詞，主詞為複數 sites 故用原形 let，後接原形動詞 buy。",
             "category": "時態"
           },
           {
-            "word": "In",
-            "text": "形容詞/副詞化用法，在時尚流行語中指「時興的；流行的」。",
-            "category": "其他"
+            "word": "without",
+            "text": "介係詞，後接動名詞 (V-ing) paying。",
+            "category": "介係詞"
           },
           {
-            "word": "Out",
-            "text": "形容詞/副詞化用法，與 In 相反，指「過時的；不流行的」。",
+            "word": "paying",
+            "text": "動名詞，跟在介係詞 without 之後。",
+            "category": "時態"
+          },
+          {
+            "word": "recipe",
+            "text": "原意為食譜，在此引申為「導致某結果的因素/處方」，常用搭配 recipe for...",
             "category": "其他"
           },
           {
             "word": "for",
-            "text": "介係詞，用來指「針對/在……（特定年份）」。",
+            "text": "介係詞，用於 recipe for addiction 表示「成癮的因素」。",
             "category": "介係詞"
+          },
+          {
+            "word": "?",
+            "text": "問號，用於句尾表示疑問。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Inside Netanyahu’s plan to bring down the Israeli government that just ousted him",
+      "url": "https://edition.cnn.com/2027/01/01/middleeast/netanyahu-protests-eisenkot-israel-government",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Inside Netanyahu’s plan to bring down the Israeli government that just ousted him",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/middleeast/netanyahu-protests-eisenkot-israel-government",
+        "zh": "直擊納坦雅胡拉下剛罷免他的以色列政府之計畫內幕",
+        "accepted": [
+          [
+            "Inside",
+            "Netanyahu’s",
+            "plan",
+            "to",
+            "bring",
+            "down",
+            "the",
+            "Israeli",
+            "government",
+            "that",
+            "just",
+            "ousted",
+            "him"
+          ]
+        ],
+        "distractors": [
+          "Netanyahu",
+          "brought",
+          "a",
+          "ouster",
+          "ouster's"
+        ],
+        "notes": [
+          {
+            "word": "Inside",
+            "text": "介係詞，用於標題中表示「深入揭密、內部報導」。",
+            "category": "介係詞"
+          },
+          {
+            "word": "Netanyahu’s",
+            "text": "專有名詞的所有格形式，保留撇號與 s 作為單一標記。",
+            "category": "單複數"
+          },
+          {
+            "word": "to",
+            "text": "不定詞符號 (to + v)，修飾名詞 plan（推翻…的計畫）。",
+            "category": "其他"
+          },
+          {
+            "word": "bring",
+            "text": "與 down 組成片語動詞 bring down，意為「擊倒、使倒台」。",
+            "category": "其他"
+          },
+          {
+            "word": "ousted",
+            "text": "過去式動詞，在關係子句中表示「罷免、驅逐了（他）」。",
+            "category": "時態"
+          },
+          {
+            "word": "him",
+            "text": "人稱代名詞受格，指代前述的 Netanyahu。",
+            "category": "其他"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office, health officials say",
+      "url": "https://edition.cnn.com/2027/01/01/middleeast/gaza-eisenkot-new-year-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Israeli strikes kill at least 20 in Gaza in highest daily toll since Eisenkot took office, health officials say",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/middleeast/gaza-eisenkot-new-year-intl",
+        "zh": "衛生官員表示，以色列的襲擊在加薩造成至少20人死亡，這是艾森科特上任以來最高的單日死亡人數",
+        "accepted": [
+          [
+            "Israeli",
+            "strikes",
+            "kill",
+            "at",
+            "least",
+            "20",
+            "in",
+            "Gaza",
+            "in",
+            "highest",
+            "daily",
+            "toll",
+            "since",
+            "Eisenkot",
+            "took",
+            "office",
+            ",",
+            "health",
+            "officials",
+            "say"
+          ]
+        ],
+        "distractors": [
+          "killed",
+          "the",
+          "take",
+          "official",
+          "said"
+        ],
+        "notes": [
+          {
+            "word": "strikes",
+            "text": "軍事打擊、空襲，此處使用複數形式。",
+            "category": "單複數"
+          },
+          {
+            "word": "at",
+            "text": "與 least 組成固定介係詞片語 at least（至少）。",
+            "category": "介係詞"
+          },
+          {
+            "word": "toll",
+            "text": "傷亡人數、損失，在此為單數名詞。",
+            "category": "單複數"
+          },
+          {
+            "word": "since",
+            "text": "連接詞，意為「自從…以來」，後接過去式的時間點子句。",
+            "category": "介係詞"
+          },
+          {
+            "word": "took",
+            "text": "took office 為固定片語（就職、上任），此處以過去式表示發生的時間點。",
+            "category": "時態"
+          },
+          {
+            "word": "officials",
+            "text": "官員，此處為主詞複數名詞。",
+            "category": "單複數"
+          },
+          {
+            "word": "say",
+            "text": "複數主詞 health officials 搭配原形動詞 say 引述訊息。",
+            "category": "時態"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+      "url": "https://edition.cnn.com/2027/01/01/uk/uk-generational-smoking-ban-intl",
+      "puzzle": {
+        "theme": "今日新聞",
+        "sourceEn": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+        "sourceUrl": "https://edition.cnn.com/2027/01/01/uk/uk-generational-smoking-ban-intl",
+        "zh": "今年在英國滿 18 歲嗎？你將永遠無法購買香菸",
+        "accepted": [
+          [
+            "Turning",
+            "18",
+            "in",
+            "the",
+            "UK",
+            "this",
+            "year",
+            "?",
+            "You’ll",
+            "never",
+            "be",
+            "able",
+            "to",
+            "buy",
+            "cigarettes"
+          ]
+        ],
+        "distractors": [
+          "Turned",
+          "at",
+          "You",
+          "can",
+          "cigarette"
+        ],
+        "notes": [
+          {
+            "word": "Turning",
+            "text": "現在分詞開頭的簡略問句結構，意為「達到（某年齡）」。",
+            "category": "時態"
+          },
+          {
+            "word": "in",
+            "text": "表示在某個國家，使用介係詞 in。",
+            "category": "介係詞"
+          },
+          {
+            "word": "UK",
+            "text": "專有名詞，英國的簡稱，前面須加定冠詞 the。",
+            "category": "冠詞"
+          },
+          {
+            "word": "You’ll",
+            "text": "You will 的縮寫形態，合為單一標記。",
+            "category": "時態"
+          },
+          {
+            "word": "be",
+            "text": "助動詞 will 後面必須接原形動詞 (be able to)。",
+            "category": "時態"
+          },
+          {
+            "word": "to",
+            "text": "be able to 結構中的不定詞符號，後接原形動詞 buy。",
+            "category": "其他"
+          },
+          {
+            "word": "cigarettes",
+            "text": "香菸，泛指此類物品時使用複數形式。",
+            "category": "單複數"
           }
         ]
       }
